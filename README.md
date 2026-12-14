@@ -33,9 +33,9 @@ Reading an introduction never launches an app or changes its settings.
 The portrait becomes a short banner below 650sp, the index drops to one
 column, and text scaling is respected. Surfaces follow Adwaita's light, dark
 and high-contrast styles; app icons come from the system, with the official
-icons of AppImage Creator, Build ISO, GitRepo and LangForge bundled for when they are not installed.
-Brazilian Portuguese is included; compile the catalog with `make` before
-running from a checkout.
+icons of AppImage Creator, Build ISO, GitRepo and LangForge bundled for when
+they are not installed. English and 28 translations are included; compile the
+catalogs with `make` before running from a checkout.
 
 ## Help
 

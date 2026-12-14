@@ -90,7 +90,7 @@ accessibility-bus or GNOME-shell integration correctness.
   (`linux-big`, `linux-big73`, `linux-big-lts`); otherwise it names
   the running kernel. ADIOS is listed as built in, not as active: auto-rules-io
   selects Kyber/BFQ.
-- `system_facts.py` reads only files. 72 pytest cases pass, including parsers
+- `system_facts.py` reads only files. The pytest suite covers parsers
   fed with synthetic `/proc` and `/sys` trees and the kernel claim rule.
 - `check_actions.py` adds the three community links, the donation entry and
   the eight topic toggles. 35 Broadway scenarios pass, with help in dark and
