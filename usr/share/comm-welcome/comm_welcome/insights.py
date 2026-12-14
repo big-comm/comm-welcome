@@ -298,7 +298,7 @@ TOPICS = (
         N_("Graphics drivers that follow the kernel"),
         N_(
             "Big Driver Manager installs the graphics drivers your hardware needs. For "
-            "BigCommunity kernels, NVIDIA modules come prebuilt and pinned to their kernel, "
+            "linux-big kernels, NVIDIA modules come prebuilt and pinned to their kernel, "
             "so an update waits for its driver instead of leaving you without graphics."
         ),
         "big-driver-manager · linux-big-nvidia-open: exact kernel and driver versions",
