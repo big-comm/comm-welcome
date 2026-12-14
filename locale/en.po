@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: comm-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/big-comm/comm-welcome/issues\n"
-"POT-Creation-Date: 2026-10-28 20:37-0300\n"
+"POT-Creation-Date: 2026-12-14 15:53-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -46,7 +46,9 @@ msgid "This app is not installed. Its project page explains how to get it."
 msgstr "This app is not installed. Its project page explains how to get it."
 
 # File: usr/share/comm-welcome/comm_welcome/widgets.py, line: 137
-#: usr/share/comm-welcome/comm_welcome/app_preview.py:137 usr/share/comm-welcome/comm_welcome/browser_page.py:124 usr/share/comm-welcome/comm_welcome/browser_page.py:157
+#: usr/share/comm-welcome/comm_welcome/app_preview.py:137
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:124
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:157
 #, python-brace-format
 msgid "Open {app}"
 msgstr "Open {app}"
@@ -55,7 +57,8 @@ msgstr "Open {app}"
 msgid "Open Extensions"
 msgstr "Open Extensions"
 
-#: usr/share/comm-welcome/comm_welcome/app_preview.py:142 usr/share/comm-welcome/comm_welcome/app_preview.py:148
+#: usr/share/comm-welcome/comm_welcome/app_preview.py:142
+#: usr/share/comm-welcome/comm_welcome/app_preview.py:148
 msgid "View project"
 msgstr "View project"
 
@@ -94,13 +97,15 @@ msgid "Your default browser"
 msgstr "Your default browser"
 
 # #-#-#-#-#  comm-welcome.pot (comm-welcome)  #-#-#-#-#
-# 
+#
 # #-#-#-#-#  comm-welcome.pot (comm-welcome)  #-#-#-#-#
-# 
+#
 # File: scripts/check_actions.py, line: 78
 # File: usr/share/comm-welcome/comm_welcome/widgets.py, line: 137
 # File: usr/share/comm-welcome/comm_welcome/browser_page.py, line: 104
-#: usr/share/comm-welcome/comm_welcome/browser_page.py:120 usr/share/comm-welcome/comm_welcome/browser_page.py:155 usr/share/comm-welcome/comm_welcome/donations.py:142
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:120
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:155
+#: usr/share/comm-welcome/comm_welcome/donations.py:142
 msgid "Open"
 msgstr "Open"
 
@@ -114,7 +119,8 @@ msgstr "Set as default"
 msgid "Installed"
 msgstr "Installed"
 
-#: usr/share/comm-welcome/comm_welcome/browser_page.py:162 usr/share/comm-welcome/comm_welcome/browser_page.py:257
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:162
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:257
 msgid "Install"
 msgstr "Install"
 
@@ -123,7 +129,8 @@ msgstr "Install"
 msgid "Install {app}"
 msgstr "Install {app}"
 
-#: usr/share/comm-welcome/comm_welcome/browser_page.py:168 usr/share/comm-welcome/comm_welcome/browser_page.py:258
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:168
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:258
 msgid "Install from the AUR"
 msgstr "Install from the AUR"
 
@@ -155,7 +162,8 @@ msgid "Continue in Pamac"
 msgstr "Continue in Pamac"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 137
-#: usr/share/comm-welcome/comm_welcome/browser_page.py:212 usr/share/comm-welcome/comm_welcome/window.py:177
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:212
+#: usr/share/comm-welcome/comm_welcome/window.py:177
 msgid "The application could not be opened."
 msgstr "The application could not be opened."
 
@@ -183,12 +191,14 @@ msgid "Not in the official repositories; Software can search the AUR"
 msgstr "Not in the official repositories; Software can search the AUR"
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 114
-#: usr/share/comm-welcome/comm_welcome/browser_page.py:255 usr/share/comm-welcome/comm_welcome/installer.py:111
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:255
+#: usr/share/comm-welcome/comm_welcome/installer.py:111
 msgid "Checking available browsers…"
 msgstr "Checking available browsers…"
 
 # File: usr/share/comm-welcome/comm_welcome/browser_page.py, line: 160
-#: usr/share/comm-welcome/comm_welcome/browser_page.py:257 usr/share/comm-welcome/comm_welcome/browser_page.py:258
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:257
+#: usr/share/comm-welcome/comm_welcome/browser_page.py:258
 msgid "Try again"
 msgstr "Try again"
 
@@ -473,353 +483,332 @@ msgid "Voice notes, recorded locally."
 msgstr "Voice notes, recorded locally."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:228
-msgid "Use a phone, USB camera, or DSLR as a webcam."
-msgstr "Use a phone, USB camera, or DSLR as a webcam."
+msgid "Fuller sound on any speaker, and a microphone without noise."
+msgstr "Fuller sound on any speaker, and a microphone without noise."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:231
-msgid "Connect a phone through the browser, Wi-Fi, USB, or AirPlay."
-msgstr "Connect a phone through the browser, Wi-Fi, USB, or AirPlay."
+msgid "Fuller bass and clearer treble, tuned to your speakers or headphones."
+msgstr "Fuller bass and clearer treble, tuned to your speakers or headphones."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:232
-msgid "Send the image to video calls through a virtual camera."
-msgstr "Send the image to video calls through a virtual camera."
+msgid "Remove background noise and echo from your microphone."
+msgstr "Remove background noise and echo from your microphone."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:233
-msgid "Apply real-time effects, take photos, and record videos."
-msgstr "Apply real-time effects, take photos, and record videos."
+msgid "Set each program's volume and output in one window."
+msgstr "Set each program's volume and output in one window."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:237
-msgid "Any camera as your webcam."
-msgstr "Any camera as your webcam."
+msgid "Better sound, clearer voice."
+msgstr "Better sound, clearer voice."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:241
-msgid "Noise filter"
-msgstr "Noise filter"
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:242
-msgid "Reduce noise from your microphone and audio."
-msgstr "Reduce noise from your microphone and audio."
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:245
-msgid "Reduce background noise from your microphone during calls and recordings."
-msgstr "Reduce background noise from your microphone during calls and recordings."
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:246
-msgid "Filter playback audio as well as microphone input."
-msgstr "Filter playback audio as well as microphone input."
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:247
-msgid "Adjust the filters in a dedicated desktop app."
-msgstr "Adjust the filters in a dedicated desktop app."
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:251
-msgid "Less noise in your calls."
-msgstr "Less noise in your calls."
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:255
 msgid "Audio converter"
 msgstr "Audio converter"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:256
+#: usr/share/comm-welcome/comm_welcome/catalog.py:242
 msgid "Convert audio, cut segments, and remove pauses from speech."
 msgstr "Convert audio, cut segments, and remove pauses from speech."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:259
+#: usr/share/comm-welcome/comm_welcome/catalog.py:245
 msgid "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
 msgstr "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:260
+#: usr/share/comm-welcome/comm_welcome/catalog.py:246
 msgid "Mark the parts to keep or remove directly on the waveform."
 msgstr "Mark the parts to keep or remove directly on the waveform."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:261
+#: usr/share/comm-welcome/comm_welcome/catalog.py:247
 msgid "Remove pauses from speech and reduce background noise."
 msgstr "Remove pauses from speech and reduce background noise."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:265
+#: usr/share/comm-welcome/comm_welcome/catalog.py:251
 msgid "Convert and trim your audio."
 msgstr "Convert and trim your audio."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:269
+#: usr/share/comm-welcome/comm_welcome/catalog.py:255
 msgid "Video converter"
 msgstr "Video converter"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:270
+#: usr/share/comm-welcome/comm_welcome/catalog.py:256
 msgid "Convert, trim, and optimize your videos."
 msgstr "Convert, trim, and optimize your videos."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:273
+#: usr/share/comm-welcome/comm_welcome/catalog.py:259
 msgid "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
 msgstr "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:274
+#: usr/share/comm-welcome/comm_welcome/catalog.py:260
 msgid "Trim, crop, and rotate a video, with a preview before exporting."
 msgstr "Trim, crop, and rotate a video, with a preview before exporting."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:275
+#: usr/share/comm-welcome/comm_welcome/catalog.py:261
 msgid "Fit a video under a target size or split it into parts."
 msgstr "Fit a video under a target size or split it into parts."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:279
+#: usr/share/comm-welcome/comm_welcome/catalog.py:265
 msgid "Convert and trim your videos."
 msgstr "Convert and trim your videos."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:285
+#: usr/share/comm-welcome/comm_welcome/catalog.py:271
 msgid "Choose your desktop layout, theme, panels, and effects."
 msgstr "Choose your desktop layout, theme, panels, and effects."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:289
+#: usr/share/comm-welcome/comm_welcome/catalog.py:275
 msgid "Switch the desktop layout and undo the change if needed."
 msgstr "Switch the desktop layout and undo the change if needed."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:290
+#: usr/share/comm-welcome/comm_welcome/catalog.py:276
 msgid "Choose fonts, accent colors, and icon themes."
 msgstr "Choose fonts, accent colors, and icon themes."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:291
+#: usr/share/comm-welcome/comm_welcome/catalog.py:277
 msgid "Find and install GNOME extensions without opening a browser."
 msgstr "Find and install GNOME extensions without opening a browser."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:295
+#: usr/share/comm-welcome/comm_welcome/catalog.py:281
 msgid "Your GNOME, your layout."
 msgstr "Your GNOME, your layout."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:299
+#: usr/share/comm-welcome/comm_welcome/catalog.py:285
 msgid "General settings"
 msgstr "General settings"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:300
+#: usr/share/comm-welcome/comm_welcome/catalog.py:286
 msgid "Adjust power, performance, devices, and services in one place."
 msgstr "Adjust power, performance, devices, and services in one place."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:303
+#: usr/share/comm-welcome/comm_welcome/catalog.py:289
 msgid "Turn common system tweaks on or off with a single switch."
 msgstr "Turn common system tweaks on or off with a single switch."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:304
+#: usr/share/comm-welcome/comm_welcome/catalog.py:290
 msgid "Read what each option does before you change it."
 msgstr "Read what each option does before you change it."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:305
+#: usr/share/comm-welcome/comm_welcome/catalog.py:291
 msgid "Search settings with everyday words and jump straight to them."
 msgstr "Search settings with everyday words and jump straight to them."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:309
+#: usr/share/comm-welcome/comm_welcome/catalog.py:295
 msgid "System tweaks, one switch each."
 msgstr "System tweaks, one switch each."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:313
+#: usr/share/comm-welcome/comm_welcome/catalog.py:299
 msgid "Hardware management"
 msgstr "Hardware management"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:314
+#: usr/share/comm-welcome/comm_welcome/catalog.py:300
 msgid "Install drivers, kernels, and Mesa versions for your hardware."
 msgstr "Install drivers, kernels, and Mesa versions for your hardware."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:317
+#: usr/share/comm-welcome/comm_welcome/catalog.py:303
 msgid "Detect your hardware and install the drivers it needs."
 msgstr "Detect your hardware and install the drivers it needs."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:318
+#: usr/share/comm-welcome/comm_welcome/catalog.py:304
 msgid "Install a kernel together with the modules your system already uses."
 msgstr "Install a kernel together with the modules your system already uses."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:319
+#: usr/share/comm-welcome/comm_welcome/catalog.py:305
 msgid "Switch between Mesa graphics versions, such as stable or legacy."
 msgstr "Switch between Mesa graphics versions, such as stable or legacy."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:323
+#: usr/share/comm-welcome/comm_welcome/catalog.py:309
 msgid "Drivers and kernels for your hardware."
 msgstr "Drivers and kernels for your hardware."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:327
+#: usr/share/comm-welcome/comm_welcome/catalog.py:313
 msgid "Hardware information"
 msgstr "Hardware information"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:328
+#: usr/share/comm-welcome/comm_welcome/catalog.py:314
 msgid "Get to know your computer's components."
 msgstr "Get to know your computer's components."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:331
+#: usr/share/comm-welcome/comm_welcome/catalog.py:317
 msgid "Check the processor, graphics, memory, disks, and sensors in one place."
 msgstr "Check the processor, graphics, memory, disks, and sensors in one place."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:332
+#: usr/share/comm-welcome/comm_welcome/catalog.py:318
 msgid "Save a complete hardware report as an HTML page."
 msgstr "Save a complete hardware report as an HTML page."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:333
+#: usr/share/comm-welcome/comm_welcome/catalog.py:319
 msgid "Share a report online when asking for help on a forum."
 msgstr "Share a report online when asking for help on a forum."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:337
+#: usr/share/comm-welcome/comm_welcome/catalog.py:323
 msgid "Your hardware, in detail."
 msgstr "Your hardware, in detail."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:341
+#: usr/share/comm-welcome/comm_welcome/catalog.py:327
 msgid "Network information"
 msgstr "Network information"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:342
+#: usr/share/comm-welcome/comm_welcome/catalog.py:328
 msgid "Diagnose your connection and find devices on your network."
 msgstr "Diagnose your connection and find devices on your network."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:345
+#: usr/share/comm-welcome/comm_welcome/catalog.py:331
 msgid "Check your connection, gateway, DNS, and internet access."
 msgstr "Check your connection, gateway, DNS, and internet access."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:346
+#: usr/share/comm-welcome/comm_welcome/catalog.py:332
 msgid "Find devices on your network and the services they offer."
 msgstr "Find devices on your network and the services they offer."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:347
+#: usr/share/comm-welcome/comm_welcome/catalog.py:333
 msgid "Compare nearby Wi-Fi networks by signal strength."
 msgstr "Compare nearby Wi-Fi networks by signal strength."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:351
+#: usr/share/comm-welcome/comm_welcome/catalog.py:337
 msgid "Understand your network."
 msgstr "Understand your network."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:355
+#: usr/share/comm-welcome/comm_welcome/catalog.py:341
 msgid "Parental controls"
 msgstr "Parental controls"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:356
+#: usr/share/comm-welcome/comm_welcome/catalog.py:342
 msgid "Set up supervised accounts for children and teenagers."
 msgstr "Set up supervised accounts for children and teenagers."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:359
+#: usr/share/comm-welcome/comm_welcome/catalog.py:345
 msgid "Create a supervised account or add supervision to an existing one."
 msgstr "Create a supervised account or add supervision to an existing one."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:360
+#: usr/share/comm-welcome/comm_welcome/catalog.py:346
 msgid "Set allowed hours and a daily usage limit."
 msgstr "Set allowed hours and a daily usage limit."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:361
+#: usr/share/comm-welcome/comm_welcome/catalog.py:347
 msgid "Choose which apps a child can open and filter websites."
 msgstr "Choose which apps a child can open and filter websites."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:365
+#: usr/share/comm-welcome/comm_welcome/catalog.py:351
 msgid "Safer accounts for children."
 msgstr "Safer accounts for children."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:371
+#: usr/share/comm-welcome/comm_welcome/catalog.py:357
 msgid "Build a portable AppImage from an executable."
 msgstr "Build a portable AppImage from an executable."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:374
+#: usr/share/comm-welcome/comm_welcome/catalog.py:360
 msgid "Pick an executable and let it detect the app type, icon, and files."
 msgstr "Pick an executable and let it detect the app type, icon, and files."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:375
+#: usr/share/comm-welcome/comm_welcome/catalog.py:361
 msgid "Build in a container so the AppImage runs on more systems."
 msgstr "Build in a container so the AppImage runs on more systems."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:376
+#: usr/share/comm-welcome/comm_welcome/catalog.py:362
 msgid "Offer optional update notifications to the people who use your app."
 msgstr "Offer optional update notifications to the people who use your app."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:380
+#: usr/share/comm-welcome/comm_welcome/catalog.py:366
 msgid "Package apps as AppImages."
 msgstr "Package apps as AppImages."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:385
+#: usr/share/comm-welcome/comm_welcome/catalog.py:371
 msgid "Build BigCommunity and BigLinux installation images."
 msgstr "Build BigCommunity and BigLinux installation images."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:388
+#: usr/share/comm-welcome/comm_welcome/catalog.py:374
 msgid "Choose the distribution, desktop edition, and kernel for the image."
 msgstr "Choose the distribution, desktop edition, and kernel for the image."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:389
+#: usr/share/comm-welcome/comm_welcome/catalog.py:375
 msgid "Build the image in an isolated Docker or Podman container."
 msgstr "Build the image in an isolated Docker or Podman container."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:390
+#: usr/share/comm-welcome/comm_welcome/catalog.py:376
 msgid "Review past builds with their outcome, duration, and log."
 msgstr "Review past builds with their outcome, duration, and log."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:395
+#: usr/share/comm-welcome/comm_welcome/catalog.py:381
 msgid "Your own installation image."
 msgstr "Your own installation image."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:400
+#: usr/share/comm-welcome/comm_welcome/catalog.py:386
 msgid "Manage Git repositories and build Linux packages."
 msgstr "Manage Git repositories and build Linux packages."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:403
+#: usr/share/comm-welcome/comm_welcome/catalog.py:389
 msgid "Review changed files and publish a commit to your branch."
 msgstr "Review changed files and publish a commit to your branch."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:404
+#: usr/share/comm-welcome/comm_welcome/catalog.py:390
 msgid "Create, switch, and clean up branches, and open pull requests."
 msgstr "Create, switch, and clean up branches, and open pull requests."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:405
+#: usr/share/comm-welcome/comm_welcome/catalog.py:391
 msgid "Start package builds on GitHub Actions or build one from the AUR."
 msgstr "Start package builds on GitHub Actions or build one from the AUR."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:409
+#: usr/share/comm-welcome/comm_welcome/catalog.py:395
 msgid "Git and packages, step by step."
 msgstr "Git and packages, step by step."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:414
+#: usr/share/comm-welcome/comm_welcome/catalog.py:400
 msgid "Translate gettext projects into 29 languages with AI services."
 msgstr "Translate gettext projects into 29 languages with AI services."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:417
+#: usr/share/comm-welcome/comm_welcome/catalog.py:403
 msgid "Extract a project's translatable strings into a .pot template."
 msgstr "Extract a project's translatable strings into a .pot template."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:418
+#: usr/share/comm-welcome/comm_welcome/catalog.py:404
 msgid "Translate into 29 languages with DeepL, Gemini, Groq, and others."
 msgstr "Translate into 29 languages with DeepL, Gemini, Groq, and others."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:419
+#: usr/share/comm-welcome/comm_welcome/catalog.py:405
 msgid "Compile the translations into .mo files ready to ship."
 msgstr "Compile the translations into .mo files ready to ship."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:423
+#: usr/share/comm-welcome/comm_welcome/catalog.py:409
 msgid "Translate your project with AI."
 msgstr "Translate your project with AI."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:455
+#: usr/share/comm-welcome/comm_welcome/catalog.py:441
 msgid "Blocks ads and trackers by default."
 msgstr "Blocks ads and trackers by default."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:463
+#: usr/share/comm-welcome/comm_welcome/catalog.py:449
 msgid "Mozilla's open-source browser."
 msgstr "Mozilla's open-source browser."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:471
+#: usr/share/comm-welcome/comm_welcome/catalog.py:457
 msgid "Google's browser, synced with your Google account."
 msgstr "Google's browser, synced with your Google account."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:480
+#: usr/share/comm-welcome/comm_welcome/catalog.py:466
 msgid "The open-source project behind Chrome."
 msgstr "The open-source project behind Chrome."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:488
+#: usr/share/comm-welcome/comm_welcome/catalog.py:474
 msgid "Highly customizable, with built-in mail and notes."
 msgstr "Highly customizable, with built-in mail and notes."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:496
+#: usr/share/comm-welcome/comm_welcome/catalog.py:482
 msgid "Comes with a built-in VPN and ad blocker."
 msgstr "Comes with a built-in VPN and ad blocker."
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 17
-#: usr/share/comm-welcome/comm_welcome/donations.py:45 usr/share/comm-welcome/comm_welcome/help_page.py:317
+#: usr/share/comm-welcome/comm_welcome/donations.py:45
+#: usr/share/comm-welcome/comm_welcome/help_page.py:317
 msgid "Support BigCommunity"
 msgstr "Support BigCommunity"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 24
-#: usr/share/comm-welcome/comm_welcome/donations.py:64 usr/share/comm-welcome/comm_welcome/help_page.py:318
+#: usr/share/comm-welcome/comm_welcome/donations.py:64
+#: usr/share/comm-welcome/comm_welcome/help_page.py:318
 msgid "Your support makes a difference"
 msgstr "Your support makes a difference"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 25
-#: usr/share/comm-welcome/comm_welcome/donations.py:69 usr/share/comm-welcome/comm_welcome/help_page.py:321
+#: usr/share/comm-welcome/comm_welcome/donations.py:69
+#: usr/share/comm-welcome/comm_welcome/help_page.py:321
 msgid "Help maintain our servers, develop new features, and support the community."
 msgstr "Help maintain our servers, develop new features, and support the community."
 
@@ -832,7 +821,8 @@ msgstr "Monthly support"
 msgid "Monthly support. Continue on Patreon in your browser."
 msgstr "Monthly support. Continue on Patreon in your browser."
 
-#: usr/share/comm-welcome/comm_welcome/donations.py:83 usr/share/comm-welcome/comm_welcome/help_page.py:327
+#: usr/share/comm-welcome/comm_welcome/donations.py:83
+#: usr/share/comm-welcome/comm_welcome/help_page.py:327
 msgid "Support on Patreon"
 msgstr "Support on Patreon"
 
@@ -888,7 +878,8 @@ msgid "Bitcoin address copied"
 msgstr "Bitcoin address copied"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 63
-#: usr/share/comm-welcome/comm_welcome/donations.py:139 usr/share/comm-welcome/comm_welcome/donations.py:146
+#: usr/share/comm-welcome/comm_welcome/donations.py:139
+#: usr/share/comm-welcome/comm_welcome/donations.py:146
 msgid "Telegram donation bot"
 msgstr "Telegram donation bot"
 
@@ -897,7 +888,8 @@ msgstr "Telegram donation bot"
 msgid "Continue in Telegram."
 msgstr "Continue in Telegram."
 
-#: usr/share/comm-welcome/comm_welcome/help_page.py:51 usr/share/comm-welcome/comm_welcome/help_page.py:151
+#: usr/share/comm-welcome/comm_welcome/help_page.py:51
+#: usr/share/comm-welcome/comm_welcome/help_page.py:151
 msgid "Inside BigCommunity"
 msgstr "Inside BigCommunity"
 
@@ -927,7 +919,8 @@ msgid "Other ways to give"
 msgstr "Other ways to give"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 61
-#: usr/share/comm-welcome/comm_welcome/help_page.py:347 usr/share/comm-welcome/comm_welcome/window.py:68
+#: usr/share/comm-welcome/comm_welcome/help_page.py:347
+#: usr/share/comm-welcome/comm_welcome/window.py:68
 msgid "Help"
 msgstr "Help"
 
@@ -984,210 +977,212 @@ msgstr "A hardware or network report answers most first questions."
 msgid "Opening these apps does not send your information to anyone."
 msgstr "Opening these apps does not send your information to anyone."
 
-#: usr/share/comm-welcome/comm_welcome/i18n.py:26 data/org.bigcommunity.CommWelcome.desktop.in:4
+#: usr/share/comm-welcome/comm_welcome/i18n.py:26
+#: data/org.bigcommunity.CommWelcome.desktop.in:4
 msgid "Discover your desktop and applications"
 msgstr "Discover your desktop and applications"
 
-#: usr/share/comm-welcome/comm_welcome/i18n.py:27 data/org.bigcommunity.CommWelcome.desktop.in:10
+#: usr/share/comm-welcome/comm_welcome/i18n.py:27
+#: data/org.bigcommunity.CommWelcome.desktop.in:10
 msgid "welcome;getting started;community;browser;"
 msgstr "welcome;getting started;community;browser;"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:42
+#: usr/share/comm-welcome/comm_welcome/insights.py:47
 #, python-brace-format
-msgid "Running {kernel}. linux-big is available in the community repository."
-msgstr "Running {kernel}. linux-big is available in the community repository."
+msgid "Running {kernel}. linux-big is available in the BigLinux repository."
+msgstr "Running {kernel}. linux-big is available in the BigLinux repository."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:57
+#: usr/share/comm-welcome/comm_welcome/insights.py:66
 msgid "You are running a snapshot right now."
 msgstr "You are running a snapshot right now."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:62
+#: usr/share/comm-welcome/comm_welcome/insights.py:71
 #, python-brace-format
 msgid "{count} snapshots in the boot menu; latest {date}"
 msgstr "{count} snapshots in the boot menu; latest {date}"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:83
+#: usr/share/comm-welcome/comm_welcome/insights.py:92
 #, python-brace-format
 msgid "{size} of compressed memory, unused right now"
 msgstr "{size} of compressed memory, unused right now"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:86
+#: usr/share/comm-welcome/comm_welcome/insights.py:95
 #, python-brace-format
 msgid "{original} kept in {compressed} of RAM"
 msgstr "{original} kept in {compressed} of RAM"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:100
+#: usr/share/comm-welcome/comm_welcome/insights.py:109
 #, python-brace-format
 msgid "NVIDIA driver {version} loaded"
 msgstr "NVIDIA driver {version} loaded"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:134
+#: usr/share/comm-welcome/comm_welcome/insights.py:143
 #, python-brace-format
 msgid "{count} BigCommunity extensions installed"
 msgstr "{count} BigCommunity extensions installed"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:135
+#: usr/share/comm-welcome/comm_welcome/insights.py:144
 #, python-brace-format
 msgid "{active} of {count} BigCommunity extensions active"
 msgstr "{active} of {count} BigCommunity extensions active"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:145
+#: usr/share/comm-welcome/comm_welcome/insights.py:154
 msgid "linux-big, with BORE active"
 msgstr "linux-big, with BORE active"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:146
+#: usr/share/comm-welcome/comm_welcome/insights.py:155
 msgid "linux-big in use"
 msgstr "linux-big in use"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:147
+#: usr/share/comm-welcome/comm_welcome/insights.py:156
 msgid "kernel in use"
 msgstr "kernel in use"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
 msgid "now"
 msgstr "now"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
 msgid "you are running a snapshot"
 msgstr "you are running a snapshot"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:154
+#: usr/share/comm-welcome/comm_welcome/insights.py:163
 msgid "snapshots ready in the boot menu"
 msgstr "snapshots ready in the boot menu"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:167
+#: usr/share/comm-welcome/comm_welcome/insights.py:176
 msgid "compression on the system disk"
 msgstr "compression on the system disk"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:168
+#: usr/share/comm-welcome/comm_welcome/insights.py:177
 msgid "file system of the system disk"
 msgstr "file system of the system disk"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:174
+#: usr/share/comm-welcome/comm_welcome/insights.py:183
 msgid "how much zram is compressing now"
 msgstr "how much zram is compressing now"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:176
+#: usr/share/comm-welcome/comm_welcome/insights.py:185
 msgid "of compressed memory available"
 msgstr "of compressed memory available"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:182
+#: usr/share/comm-welcome/comm_welcome/insights.py:191
 msgid "network congestion control"
 msgstr "network congestion control"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:184
+#: usr/share/comm-welcome/comm_welcome/insights.py:193
 msgid "disk scheduler"
 msgstr "disk scheduler"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:189
+#: usr/share/comm-welcome/comm_welcome/insights.py:198
 msgid "NVIDIA driver loaded"
 msgstr "NVIDIA driver loaded"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:199
+#: usr/share/comm-welcome/comm_welcome/insights.py:208
 msgid "BigLinux and BigCommunity repositories"
 msgstr "BigLinux and BigCommunity repositories"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:207
+#: usr/share/comm-welcome/comm_welcome/insights.py:216
 msgid "BigCommunity extensions installed"
 msgstr "BigCommunity extensions installed"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:208
+#: usr/share/comm-welcome/comm_welcome/insights.py:217
 msgid "BigCommunity extensions active"
 msgstr "BigCommunity extensions active"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:214
+#: usr/share/comm-welcome/comm_welcome/insights.py:223
 msgid "Kernel"
 msgstr "Kernel"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:215
-msgid "A kernel built by the community"
-msgstr "A kernel built by the community"
+#: usr/share/comm-welcome/comm_welcome/insights.py:224
+msgid "The BigLinux kernel"
+msgstr "The BigLinux kernel"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:217
-msgid "linux-big is BigCommunity's own kernel. Its BORE scheduler favors what you are interacting with over long background jobs, and it is compiled with Clang and link-time optimization. It installs next to the standard kernel, which stays in the boot menu as a fallback."
-msgstr "linux-big is BigCommunity's own kernel. Its BORE scheduler favors what you are interacting with over long background jobs, and it is compiled with Clang and link-time optimization. It installs next to the standard kernel, which stays in the boot menu as a fallback."
+#: usr/share/comm-welcome/comm_welcome/insights.py:226
+msgid "linux-big is the BigLinux kernel: the kernel.org sources with Manjaro's configuration, plus what only the build can add. It finds a free CPU faster, keeps the desktop in memory when RAM runs short, is compiled with Clang and link-time optimization and carries BigLinux's fixes for Intel graphics. It installs next to your current kernel, each with its own boot menu entry."
+msgstr "linux-big is the BigLinux kernel: the kernel.org sources with Manjaro's configuration, plus what only the build can add. It finds a free CPU faster, keeps the desktop in memory when RAM runs short, is compiled with Clang and link-time optimization and carries BigLinux's fixes for Intel graphics. It installs next to your current kernel, each with its own boot menu entry."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:229
+#: usr/share/comm-welcome/comm_welcome/insights.py:240
 msgid "Snapshots"
 msgstr "Snapshots"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:230
+#: usr/share/comm-welcome/comm_welcome/insights.py:241
 msgid "Go back in time from the boot menu"
 msgstr "Go back in time from the boot menu"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:232
+#: usr/share/comm-welcome/comm_welcome/insights.py:243
 msgid "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
 msgstr "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:243
+#: usr/share/comm-welcome/comm_welcome/insights.py:254
 msgid "Compression"
 msgstr "Compression"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:244
+#: usr/share/comm-welcome/comm_welcome/insights.py:255
 msgid "Files compressed as they are written"
 msgstr "Files compressed as they are written"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:246
+#: usr/share/comm-welcome/comm_welcome/insights.py:257
 msgid "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
 msgstr "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:256
+#: usr/share/comm-welcome/comm_welcome/insights.py:267
 msgid "Memory"
 msgstr "Memory"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:257
+#: usr/share/comm-welcome/comm_welcome/insights.py:268
 msgid "More room in the same memory"
 msgstr "More room in the same memory"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:259
-msgid "There is no swap partition. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. A swapfile on Btrfs covers overflow and hibernation."
-msgstr "There is no swap partition. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. A swapfile on Btrfs covers overflow and hibernation."
-
 #: usr/share/comm-welcome/comm_welcome/insights.py:270
+msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk as needed, and the extra ones are removed once the pressure is gone. Hibernation makes its own file when it starts."
+msgstr "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk as needed, and the extra ones are removed once the pressure is gone. Hibernation makes its own file when it starts."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:283
 msgid "Tuning"
 msgstr "Tuning"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:271
+#: usr/share/comm-welcome/comm_welcome/insights.py:284
 msgid "Tuned for each disk and connection"
 msgstr "Tuned for each disk and connection"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:273
+#: usr/share/comm-welcome/comm_welcome/insights.py:286
 msgid "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
 msgstr "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:284
+#: usr/share/comm-welcome/comm_welcome/insights.py:297
 msgid "Drivers"
 msgstr "Drivers"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:285
+#: usr/share/comm-welcome/comm_welcome/insights.py:298
 msgid "Graphics drivers that follow the kernel"
 msgstr "Graphics drivers that follow the kernel"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:287
-msgid "Big Driver Manager installs the graphics drivers your hardware needs. For BigCommunity kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
-msgstr "Big Driver Manager installs the graphics drivers your hardware needs. For BigCommunity kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
+#: usr/share/comm-welcome/comm_welcome/insights.py:300
+msgid "Big Driver Manager installs the graphics drivers your hardware needs. For linux-big kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
+msgstr "Big Driver Manager installs the graphics drivers your hardware needs. For linux-big kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:298
+#: usr/share/comm-welcome/comm_welcome/insights.py:311
 msgid "Software"
 msgstr "Software"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:299
+#: usr/share/comm-welcome/comm_welcome/insights.py:312
 msgid "More software, no extra setup"
 msgstr "More software, no extra setup"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:301
+#: usr/share/comm-welcome/comm_welcome/insights.py:314
 msgid "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
 msgstr "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:312
+#: usr/share/comm-welcome/comm_welcome/insights.py:325
 msgid "Desktop"
 msgstr "Desktop"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:313
+#: usr/share/comm-welcome/comm_welcome/insights.py:326
 msgid "GNOME, curated and ready"
 msgstr "GNOME, curated and ready"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:315
+#: usr/share/comm-welcome/comm_welcome/insights.py:328
 msgid "Big Gnome Center switches between complete desktop layouts in one click. The dock, panel, menu, glass effect, screenshots and clipboard history are BigCommunity's own extensions rather than third-party ones."
 msgstr "Big Gnome Center switches between complete desktop layouts in one click. The dock, panel, menu, glass effect, screenshots and clipboard history are BigCommunity's own extensions rather than third-party ones."
 
@@ -1222,7 +1217,8 @@ msgstr "Continue in the Pamac window to install {browser}."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 143
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 207
-#: usr/share/comm-welcome/comm_welcome/installer.py:150 usr/share/comm-welcome/comm_welcome/installer.py:170
+#: usr/share/comm-welcome/comm_welcome/installer.py:150
+#: usr/share/comm-welcome/comm_welcome/installer.py:170
 msgid "The installation could not be completed."
 msgstr "The installation could not be completed."
 
@@ -1248,7 +1244,8 @@ msgstr "GNOME extension, currently disabled."
 msgid "Not installed. See the project."
 msgstr "Not installed. See the project."
 
-#: usr/share/comm-welcome/comm_welcome/pages.py:51 usr/share/comm-welcome/comm_welcome/pages.py:54
+#: usr/share/comm-welcome/comm_welcome/pages.py:51
+#: usr/share/comm-welcome/comm_welcome/pages.py:54
 #, python-brace-format
 msgid "Meet {app}"
 msgstr "Meet {app}"
@@ -1306,7 +1303,7 @@ msgid "Install more apps"
 msgstr "Install more apps"
 
 # #-#-#-#-#  comm-welcome.pot (comm-welcome)  #-#-#-#-#
-# 
+#
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 14
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 26
 #: usr/share/comm-welcome/comm_welcome/window.py:16
@@ -1314,18 +1311,19 @@ msgid "Welcome to BigCommunity"
 msgstr "Welcome to BigCommunity"
 
 # #-#-#-#-#  comm-welcome.pot (comm-welcome)  #-#-#-#-#
-# 
+#
 # File: tests/test_localization.py, line: 59
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 34
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 58
-#: usr/share/comm-welcome/comm_welcome/window.py:37 usr/share/comm-welcome/comm_welcome/window.py:64
+#: usr/share/comm-welcome/comm_welcome/window.py:37
+#: usr/share/comm-welcome/comm_welcome/window.py:64
 msgid "Welcome"
 msgstr "Welcome"
 
 # #-#-#-#-#  comm-welcome.pot (comm-welcome)  #-#-#-#-#
-# 
+#
 # #-#-#-#-#  comm-welcome.pot (comm-welcome)  #-#-#-#-#
-# 
+#
 # File: scripts/check_actions.py, line: 80
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 39
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 226
@@ -1340,7 +1338,8 @@ msgstr "About Welcome"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 41
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 157
-#: usr/share/comm-welcome/comm_welcome/window.py:45 usr/share/comm-welcome/comm_welcome/window.py:200
+#: usr/share/comm-welcome/comm_welcome/window.py:45
+#: usr/share/comm-welcome/comm_welcome/window.py:200
 msgid "Close"
 msgstr "Close"
 
@@ -1382,7 +1381,9 @@ msgid "The link could not be opened."
 msgstr "The link could not be opened."
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 165
-#: usr/share/comm-welcome/comm_welcome/window.py:208 data/org.bigcommunity.CommWelcome-autostart.desktop.in:3 data/org.bigcommunity.CommWelcome.desktop.in:3
+#: usr/share/comm-welcome/comm_welcome/window.py:208
+#: data/org.bigcommunity.CommWelcome-autostart.desktop.in:3
+#: data/org.bigcommunity.CommWelcome.desktop.in:3
 msgid "BigCommunity Welcome"
 msgstr "BigCommunity Welcome"
 
@@ -1390,6 +1391,42 @@ msgstr "BigCommunity Welcome"
 #: usr/share/comm-welcome/comm_welcome/window.py:214
 msgid "Discover your desktop and the apps that come with it."
 msgstr "Discover your desktop and the apps that come with it."
+
+#~ msgid "Use a phone, USB camera, or DSLR as a webcam."
+#~ msgstr "Use a phone, USB camera, or DSLR as a webcam."
+
+#~ msgid "Connect a phone through the browser, Wi-Fi, USB, or AirPlay."
+#~ msgstr "Connect a phone through the browser, Wi-Fi, USB, or AirPlay."
+
+#~ msgid "Send the image to video calls through a virtual camera."
+#~ msgstr "Send the image to video calls through a virtual camera."
+
+#~ msgid "Apply real-time effects, take photos, and record videos."
+#~ msgstr "Apply real-time effects, take photos, and record videos."
+
+#~ msgid "Any camera as your webcam."
+#~ msgstr "Any camera as your webcam."
+
+#~ msgid "Noise filter"
+#~ msgstr "Noise filter"
+
+#~ msgid "Reduce noise from your microphone and audio."
+#~ msgstr "Reduce noise from your microphone and audio."
+
+#~ msgid "Filter playback audio as well as microphone input."
+#~ msgstr "Filter playback audio as well as microphone input."
+
+#~ msgid "Adjust the filters in a dedicated desktop app."
+#~ msgstr "Adjust the filters in a dedicated desktop app."
+
+#~ msgid "Less noise in your calls."
+#~ msgstr "Less noise in your calls."
+
+#~ msgid "A kernel built by the community"
+#~ msgstr "A kernel built by the community"
+
+#~ msgid "linux-big is BigCommunity's own kernel. Its BORE scheduler favors what you are interacting with over long background jobs, and it is compiled with Clang and link-time optimization. It installs next to the standard kernel, which stays in the boot menu as a fallback."
+#~ msgstr "linux-big is BigCommunity's own kernel. Its BORE scheduler favors what you are interacting with over long background jobs, and it is compiled with Clang and link-time optimization. It installs next to the standard kernel, which stays in the boot menu as a fallback."
 
 #~ msgid "Text to speech"
 #~ msgstr "Text to speech"

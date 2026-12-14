@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: comm-welcome 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/big-comm/comm-welcome/issues\n"
-"POT-Creation-Date: 2026-10-28 20:37-0300\n"
+"POT-Creation-Date: 2026-12-14 15:53-0300\n"
 "PO-Revision-Date: 2026-09-16 23:46-0300\n"
 "Last-Translator: BigCommunity contributors\n"
 "Language-Team: ko <https://github.com/big-comm/comm-welcome>\n"
@@ -18,31 +18,31 @@ msgstr ""
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:10
 msgid "Owl in low light"
-msgstr ""
+msgstr "어스름 속 올빼미"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:11
 msgid "Feather"
-msgstr ""
+msgstr "깃털"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:12
 msgid "Aurora"
-msgstr ""
+msgstr "오로라"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:49
 msgid "What you can do"
-msgstr ""
+msgstr "할 수 있는 일"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:101
 msgid "Big Shot is part of GNOME's screenshot tool. Press Print Screen to use it."
-msgstr ""
+msgstr "Big Shot은 GNOME 스크린샷 도구의 일부입니다. Print Screen 키를 눌러 사용하세요."
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:104
 msgid "Big Shot is installed as a GNOME extension, but it is disabled. Enable it in Extensions, then press Print Screen."
-msgstr ""
+msgstr "Big Shot은 GNOME 확장으로 설치되어 있지만 비활성화되어 있습니다. 확장에서 활성화한 다음 Print Screen 키를 누르세요."
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:112
 msgid "This app is not installed. Its project page explains how to get it."
-msgstr ""
+msgstr "이 앱은 설치되어 있지 않습니다. 프로젝트 페이지에서 설치 방법을 확인하세요."
 
 # File: usr/share/comm-welcome/comm_welcome/widgets.py, line: 137
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:137
@@ -54,12 +54,12 @@ msgstr "{app} 열기"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:140
 msgid "Open Extensions"
-msgstr ""
+msgstr "확장 열기"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:142
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:148
 msgid "View project"
-msgstr ""
+msgstr "프로젝트 보기"
 
 # File: usr/share/comm-welcome/comm_welcome/browser_page.py, line: 17
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:37
@@ -93,7 +93,7 @@ msgstr "소프트웨어 열기"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:116
 msgid "Your default browser"
-msgstr ""
+msgstr "기본 브라우저"
 
 # #-#-#-#-#  comm-welcome.pot (comm-welcome)  #-#-#-#-#
 #
@@ -121,44 +121,44 @@ msgstr "설치됨"
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:162
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:257
 msgid "Install"
-msgstr ""
+msgstr "설치"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:164
 #, python-brace-format
 msgid "Install {app}"
-msgstr ""
+msgstr "{app} 설치"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:168
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:258
 msgid "Install from the AUR"
-msgstr ""
+msgstr "AUR에서 설치"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:171
 #, python-brace-format
 msgid "Install {app} from the AUR"
-msgstr ""
+msgstr "AUR에서 {app} 설치"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:174
 msgid "Find in Software"
-msgstr ""
+msgstr "소프트웨어에서 찾기"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:182
 #, python-brace-format
 msgid "Install {app} from the AUR?"
-msgstr ""
+msgstr "AUR에서 {app}을(를) 설치할까요?"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:184
 #, python-brace-format
 msgid "{app} is not in the official repositories. Pamac will download the build recipe from the AUR, maintained by the Arch community rather than by BigCommunity, and build the package on this computer. Pamac shows the recipe and asks for your password before installing."
-msgstr ""
+msgstr "{app}은(는) 공식 저장소에 없습니다. Pamac이 AUR에서 빌드 레시피를 내려받아 이 컴퓨터에서 패키지를 빌드합니다. 이 레시피는 BigCommunity가 아닌 Arch 커뮤니티가 관리합니다. Pamac은 설치하기 전에 레시피를 보여 주고 비밀번호를 묻습니다."
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:191
 msgid "Cancel"
-msgstr ""
+msgstr "취소"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:192
 msgid "Continue in Pamac"
-msgstr ""
+msgstr "Pamac에서 계속"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 137
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:212
@@ -179,15 +179,15 @@ msgstr "이제 {browser}이(가) 기본 브라우저입니다."
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:249
 msgid "Available in the official repositories"
-msgstr ""
+msgstr "공식 저장소에서 사용 가능"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:251
 msgid "Available in the AUR, built by Pamac on this computer"
-msgstr ""
+msgstr "AUR에서 사용 가능, 이 컴퓨터에서 Pamac이 빌드"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:253
 msgid "Not in the official repositories; Software can search the AUR"
-msgstr ""
+msgstr "공식 저장소에 없음. 소프트웨어에서 AUR을 검색할 수 있음"
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 114
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:255
@@ -203,239 +203,239 @@ msgstr "다시 시도"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Everyday"
-msgstr ""
+msgstr "일상"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Audio and video"
-msgstr ""
+msgstr "오디오 및 비디오"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "System and family"
-msgstr ""
+msgstr "시스템 및 가족"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Development"
-msgstr ""
+msgstr "개발"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:38
 msgid "Generate passwords and organize them in an encrypted vault."
-msgstr ""
+msgstr "비밀번호를 생성하고 암호화된 보관함에서 정리하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:41
 msgid "Create passwords and passphrases without leaving the desktop."
-msgstr ""
+msgstr "데스크톱을 벗어나지 않고 비밀번호와 암호 문구를 만드세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:42
 msgid "Keep accounts organized with categories, favorites, and search."
-msgstr ""
+msgstr "카테고리, 즐겨찾기, 검색으로 계정을 정리하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:43
 msgid "Bring existing passwords with the import tools."
-msgstr ""
+msgstr "가져오기 도구로 기존 비밀번호를 옮겨 오세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:47
 msgid "Your passwords, encrypted."
-msgstr ""
+msgstr "암호화된 나만의 비밀번호."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:52
 msgid "View, convert, and resize images, individually or in batches."
-msgstr ""
+msgstr "이미지를 한 장씩 또는 한꺼번에 보고, 변환하고, 크기를 조정하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:55
 msgid "Browse a folder of photos with zoom and a slideshow."
-msgstr ""
+msgstr "확대/축소와 슬라이드쇼로 사진 폴더를 둘러보세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:56
 msgid "Convert formats and resize several images in one operation."
-msgstr ""
+msgstr "여러 이미지의 형식 변환과 크기 조정을 한 번에 하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:57
 msgid "Access image tools from your file manager."
-msgstr ""
+msgstr "파일 관리자에서 이미지 도구를 사용하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:61
 msgid "View and convert images."
-msgstr ""
+msgstr "이미지 보기 및 변환."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:66
 msgid "Find wallpapers and give your desktop a personal touch."
-msgstr ""
+msgstr "배경 화면을 찾아 데스크톱에 나만의 개성을 더하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:70
 msgid "Preview system wallpapers and images from folders you choose."
-msgstr ""
+msgstr "시스템 배경 화면과 직접 고른 폴더의 이미지를 미리 보세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:71
 msgid "Organize favorites and collections without duplicating your images."
-msgstr ""
+msgstr "이미지를 복제하지 않고 즐겨찾기와 컬렉션을 정리하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:72
 msgid "Choose wallpapers for light and dark styles, or rotate them automatically."
-msgstr ""
+msgstr "밝은 스타일과 어두운 스타일의 배경 화면을 고르거나 자동으로 바꿔 보세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:75
 msgid "Wallpapers to your taste."
-msgstr ""
+msgstr "취향대로 고르는 배경 화면."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:80
 msgid "Use your favorite websites as apps."
-msgstr ""
+msgstr "좋아하는 웹사이트를 앱처럼 사용하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:83
 msgid "Give a website its own window and application launcher."
-msgstr ""
+msgstr "웹사이트에 전용 창과 앱 실행기를 부여하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:84
 msgid "Choose which installed browser opens each web app."
-msgstr ""
+msgstr "각 웹 앱을 열 설치된 브라우저를 선택하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:85
 msgid "Organize your web apps with categories and search."
-msgstr ""
+msgstr "카테고리와 검색으로 웹 앱을 정리하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:89
 msgid "Favorite websites as apps."
-msgstr ""
+msgstr "좋아하는 웹사이트를 앱으로."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:94
 msgid "Make scanned documents searchable and copyable."
-msgstr ""
+msgstr "스캔한 문서를 검색하고 복사할 수 있게 만드세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:97
 msgid "Add searchable, copyable text to scanned PDFs and keep the original pages."
-msgstr ""
+msgstr "원본 페이지는 그대로 두고, 스캔한 PDF에 검색과 복사가 가능한 텍스트를 추가하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:98
 msgid "Export the recognized text as plain text, Markdown, or ODT."
-msgstr ""
+msgstr "인식된 텍스트를 일반 텍스트, Markdown 또는 ODT로 내보내세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:99
 msgid "Reorder, rotate, merge, split, and compress pages in the PDF editor."
-msgstr ""
+msgstr "PDF 편집기에서 페이지를 재정렬, 회전, 병합, 분할, 압축하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:103
 msgid "Searchable text in scanned PDFs."
-msgstr ""
+msgstr "스캔한 PDF에서 검색 가능한 텍스트."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:108
 msgid "Extract editable text from images and screenshots."
-msgstr ""
+msgstr "이미지와 스크린샷에서 편집 가능한 텍스트를 추출하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:111
 msgid "Open an image, drop it on the window, or paste it from the clipboard."
-msgstr ""
+msgstr "이미지를 열거나, 창에 끌어다 놓거나, 클립보드에서 붙여넣으세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:112
 msgid "Capture a region of the screen and read the text in it."
-msgstr ""
+msgstr "화면의 일부 영역을 캡처하고 그 안의 텍스트를 읽어 오세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:113
 msgid "Edit the recognized text and copy it to the clipboard."
-msgstr ""
+msgstr "인식된 텍스트를 편집하고 클립보드에 복사하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:117
 msgid "Copy the text from any image."
-msgstr ""
+msgstr "어떤 이미지에서든 텍스트를 복사하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:122
 msgid "Use a terminal that saves and organizes your local and SSH sessions."
-msgstr ""
+msgstr "로컬 세션과 SSH 세션을 저장하고 정리하는 터미널을 사용하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:125
 msgid "Save local and SSH sessions and organize them in folders."
-msgstr ""
+msgstr "로컬 세션과 SSH 세션을 저장하고 폴더로 정리하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:126
 msgid "Split the window into panes and group tabs by color."
-msgstr ""
+msgstr "창을 여러 패널로 나누고 탭을 색상별로 묶으세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:127
 msgid "See command output colored automatically, without changing your shell."
-msgstr ""
+msgstr "셸을 바꾸지 않아도 명령 출력에 자동으로 색이 입혀집니다."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:131
 msgid "Your terminal sessions, organized."
-msgstr ""
+msgstr "깔끔하게 정리된 터미널 세션."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:137
 msgid "Play a falling-block puzzle themed on Linux distributions."
-msgstr ""
+msgstr "Linux 배포판을 테마로 한 블록 낙하 퍼즐을 즐기세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:140
 msgid "Stack pieces themed after seven Linux distributions."
-msgstr ""
+msgstr "일곱 가지 Linux 배포판을 본뜬 조각을 쌓으세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:141
 msgid "Clear lines to charge the BigLinux power, then release it with Space."
-msgstr ""
+msgstr "줄을 지워 BigLinux 파워를 충전하고 Space 키로 발동하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:142
 msgid "Hold a piece for later and chase your top five scores."
-msgstr ""
+msgstr "조각을 홀드해 두고 상위 5개 최고 점수에 도전하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:146
 msgid "A block puzzle with Linux pieces."
-msgstr ""
+msgstr "Linux 조각으로 즐기는 블록 퍼즐."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:151
 msgid "Play your music, internet radio, and podcasts."
-msgstr ""
+msgstr "음악, 인터넷 라디오, 팟캐스트를 재생하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:154
 msgid "Play MP3, FLAC, Ogg, Opus, AAC, and WAV from a library with playlists."
-msgstr ""
+msgstr "재생 목록이 있는 라이브러리에서 MP3, FLAC, Ogg, Opus, AAC, WAV를 재생하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:155
 msgid "Listen to internet radio and podcasts, with song lyrics on screen."
-msgstr ""
+msgstr "화면에 노래 가사를 띄우고 인터넷 라디오와 팟캐스트를 들으세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:156
 msgid "Control playback with the media keys and from the desktop."
-msgstr ""
+msgstr "미디어 키와 데스크톱에서 재생을 제어하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:160
 msgid "Your music, radio, and podcasts."
-msgstr ""
+msgstr "나의 음악, 라디오, 팟캐스트."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:165
 msgid "Watch videos with hardware-accelerated playback."
-msgstr ""
+msgstr "하드웨어 가속 재생으로 동영상을 감상하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:168
 msgid "Play MP4, MKV, WebM, MOV, and AVI files."
-msgstr ""
+msgstr "MP4, MKV, WebM, MOV, AVI 파일을 재생하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:169
 msgid "Decode video on the graphics card with VA-API, VDPAU, or NVDEC."
-msgstr ""
+msgstr "VA-API, VDPAU 또는 NVDEC로 그래픽 카드에서 동영상을 디코딩합니다."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:170
 msgid "Choose subtitle tracks and control playback with the media keys."
-msgstr ""
+msgstr "자막 트랙을 선택하고 미디어 키로 재생을 제어하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:174
 msgid "Smooth video, decoded by your graphics card."
-msgstr ""
+msgstr "그래픽 카드로 디코딩하는 부드러운 동영상."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:179
 msgid "Watch the IPTV playlists you already have, from M3U or Xtream Codes."
-msgstr ""
+msgstr "이미 가지고 있는 IPTV 재생 목록을 M3U 또는 Xtream Codes로 시청하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:182
 msgid "Browse live channels by category, with favorites and what is on now."
-msgstr ""
+msgstr "카테고리별로 실시간 채널을 둘러보고, 즐겨찾기와 현재 방송 중인 프로그램을 확인하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:183
 msgid "Follow the program guide and resume movies and series where you left off."
-msgstr ""
+msgstr "편성표를 확인하고, 영화와 시리즈를 보던 곳부터 이어서 보세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:184
 msgid "Record and watch in picture-in-picture, with hardware decoding."
-msgstr ""
+msgstr "하드웨어 디코딩으로 녹화하고 PIP 화면으로 시청하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:188
 msgid "Your own IPTV lists, organized."
-msgstr ""
+msgstr "깔끔하게 정리된 나만의 IPTV 목록."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:193
 msgid "Share your screen with a TV, projector or Chromecast."
@@ -443,379 +443,355 @@ msgstr "TV, 프로젝터 또는 Chromecast로 화면을 공유하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:200
 msgid "Annotate and record from GNOME's own screenshot tool."
-msgstr ""
+msgstr "GNOME 자체 스크린샷 도구에서 주석을 달고 녹화하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:203
 msgid "Capture an area, a window, or the entire screen."
-msgstr ""
+msgstr "영역, 창 또는 전체 화면을 캡처하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:204
 msgid "Add arrows, text, and highlights to explain what is on screen."
-msgstr ""
+msgstr "화살표, 텍스트, 강조 표시를 추가해 화면 내용을 설명하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:205
 msgid "Record the screen with microphone or desktop audio."
-msgstr ""
+msgstr "마이크 또는 데스크톱 오디오와 함께 화면을 녹화하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:209
 msgid "Capture, annotate, and record."
-msgstr ""
+msgstr "캡처, 주석, 녹화."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:214
 msgid "Record and edit voice notes on your computer."
-msgstr ""
+msgstr "컴퓨터에서 음성 메모를 녹음하고 편집하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:217
 msgid "Record from the microphone and pause or resume at any time."
-msgstr ""
+msgstr "마이크로 녹음하고 언제든지 일시 정지하거나 다시 시작하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:218
 msgid "Trim, merge, or change the speed and pitch of a recording."
-msgstr ""
+msgstr "녹음을 자르거나 합치고, 속도와 음높이를 바꾸세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:219
 msgid "Export recordings as WAV, MP3, Opus, or FLAC."
-msgstr ""
+msgstr "녹음을 WAV, MP3, Opus 또는 FLAC로 내보내세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:223
 msgid "Voice notes, recorded locally."
-msgstr ""
+msgstr "로컬에서 녹음하는 음성 메모."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:228
-msgid "Use a phone, USB camera, or DSLR as a webcam."
-msgstr ""
+msgid "Fuller sound on any speaker, and a microphone without noise."
+msgstr "어떤 스피커에서도 풍성한 소리를, 잡음 없는 마이크를."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:231
-msgid "Connect a phone through the browser, Wi-Fi, USB, or AirPlay."
-msgstr ""
+msgid "Fuller bass and clearer treble, tuned to your speakers or headphones."
+msgstr "스피커나 헤드폰에 맞춰 조정된 풍성한 저음과 선명한 고음."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:232
-msgid "Send the image to video calls through a virtual camera."
-msgstr ""
+msgid "Remove background noise and echo from your microphone."
+msgstr "마이크의 배경 소음과 에코를 제거하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:233
-msgid "Apply real-time effects, take photos, and record videos."
-msgstr ""
+msgid "Set each program's volume and output in one window."
+msgstr "각 프로그램의 음량과 출력 장치를 한 창에서 설정하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:237
-msgid "Any camera as your webcam."
-msgstr ""
+msgid "Better sound, clearer voice."
+msgstr "더 좋은 소리, 더 선명한 목소리."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:241
-msgid "Noise filter"
-msgstr ""
+msgid "Audio converter"
+msgstr "오디오 변환기"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:242
-msgid "Reduce noise from your microphone and audio."
-msgstr ""
+msgid "Convert audio, cut segments, and remove pauses from speech."
+msgstr "오디오를 변환하고, 구간을 자르고, 말소리 사이의 공백을 제거하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:245
-msgid "Reduce background noise from your microphone during calls and recordings."
-msgstr ""
+msgid "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
+msgstr "MP3, FLAC, Opus 등으로 변환하거나 동영상에서 오디오를 추출하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:246
-msgid "Filter playback audio as well as microphone input."
-msgstr ""
+msgid "Mark the parts to keep or remove directly on the waveform."
+msgstr "파형에서 남길 부분과 제거할 부분을 바로 표시하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:247
-msgid "Adjust the filters in a dedicated desktop app."
-msgstr ""
+msgid "Remove pauses from speech and reduce background noise."
+msgstr "말소리 사이의 공백을 제거하고 배경 소음을 줄이세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:251
-msgid "Less noise in your calls."
-msgstr ""
+msgid "Convert and trim your audio."
+msgstr "오디오 변환 및 자르기."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:255
-msgid "Audio converter"
-msgstr ""
+msgid "Video converter"
+msgstr "비디오 변환기"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:256
-msgid "Convert audio, cut segments, and remove pauses from speech."
-msgstr ""
+msgid "Convert, trim, and optimize your videos."
+msgstr "동영상을 변환하고, 자르고, 최적화하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:259
-msgid "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
-msgstr ""
+msgid "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
+msgstr "동영상 대기열 전체를 MP4, MKV, MOV 또는 WebM으로 변환하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:260
-msgid "Mark the parts to keep or remove directly on the waveform."
-msgstr ""
+msgid "Trim, crop, and rotate a video, with a preview before exporting."
+msgstr "내보내기 전에 미리 보면서 동영상을 자르고, 잘라 내고, 회전하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:261
-msgid "Remove pauses from speech and reduce background noise."
-msgstr ""
+msgid "Fit a video under a target size or split it into parts."
+msgstr "동영상을 목표 크기 이하로 맞추거나 여러 부분으로 나누세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:265
-msgid "Convert and trim your audio."
-msgstr ""
+msgid "Convert and trim your videos."
+msgstr "동영상 변환 및 자르기."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:269
-msgid "Video converter"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:270
-msgid "Convert, trim, and optimize your videos."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:273
-msgid "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:274
-msgid "Trim, crop, and rotate a video, with a preview before exporting."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:271
+msgid "Choose your desktop layout, theme, panels, and effects."
+msgstr "데스크톱 레이아웃, 테마, 패널, 효과를 선택하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:275
-msgid "Fit a video under a target size or split it into parts."
-msgstr ""
+msgid "Switch the desktop layout and undo the change if needed."
+msgstr "데스크톱 레이아웃을 바꾸고, 필요하면 변경을 되돌리세요."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:279
-msgid "Convert and trim your videos."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:276
+msgid "Choose fonts, accent colors, and icon themes."
+msgstr "글꼴, 강조 색상, 아이콘 테마를 선택하세요."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:277
+msgid "Find and install GNOME extensions without opening a browser."
+msgstr "브라우저를 열지 않고 GNOME 확장을 찾아 설치하세요."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:281
+msgid "Your GNOME, your layout."
+msgstr "나만의 GNOME, 나만의 레이아웃."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:285
-msgid "Choose your desktop layout, theme, panels, and effects."
-msgstr ""
+msgid "General settings"
+msgstr "일반 설정"
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:286
+msgid "Adjust power, performance, devices, and services in one place."
+msgstr "전원, 성능, 장치, 서비스를 한곳에서 조정하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:289
-msgid "Switch the desktop layout and undo the change if needed."
-msgstr ""
+msgid "Turn common system tweaks on or off with a single switch."
+msgstr "자주 쓰는 시스템 조정을 스위치 하나로 켜고 끄세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:290
-msgid "Choose fonts, accent colors, and icon themes."
-msgstr ""
+msgid "Read what each option does before you change it."
+msgstr "변경하기 전에 각 옵션의 기능을 읽어 보세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:291
-msgid "Find and install GNOME extensions without opening a browser."
-msgstr ""
+msgid "Search settings with everyday words and jump straight to them."
+msgstr "일상적인 단어로 설정을 검색하고 바로 이동하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:295
-msgid "Your GNOME, your layout."
-msgstr ""
+msgid "System tweaks, one switch each."
+msgstr "스위치 하나로 끝나는 시스템 조정."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:299
-msgid "General settings"
-msgstr ""
+msgid "Hardware management"
+msgstr "하드웨어 관리"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:300
-msgid "Adjust power, performance, devices, and services in one place."
-msgstr ""
+msgid "Install drivers, kernels, and Mesa versions for your hardware."
+msgstr "하드웨어에 맞는 드라이버, 커널, Mesa 버전을 설치하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:303
-msgid "Turn common system tweaks on or off with a single switch."
-msgstr ""
+msgid "Detect your hardware and install the drivers it needs."
+msgstr "하드웨어를 감지하고 필요한 드라이버를 설치하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:304
-msgid "Read what each option does before you change it."
-msgstr ""
+msgid "Install a kernel together with the modules your system already uses."
+msgstr "시스템에서 이미 사용 중인 모듈과 함께 커널을 설치하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:305
-msgid "Search settings with everyday words and jump straight to them."
-msgstr ""
+msgid "Switch between Mesa graphics versions, such as stable or legacy."
+msgstr "안정 버전이나 레거시 버전 등 Mesa 그래픽 버전을 전환하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:309
-msgid "System tweaks, one switch each."
-msgstr ""
+msgid "Drivers and kernels for your hardware."
+msgstr "하드웨어에 맞는 드라이버와 커널."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:313
-msgid "Hardware management"
-msgstr ""
+msgid "Hardware information"
+msgstr "하드웨어 정보"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:314
-msgid "Install drivers, kernels, and Mesa versions for your hardware."
-msgstr ""
+msgid "Get to know your computer's components."
+msgstr "컴퓨터 부품을 자세히 알아보세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:317
-msgid "Detect your hardware and install the drivers it needs."
-msgstr ""
+msgid "Check the processor, graphics, memory, disks, and sensors in one place."
+msgstr "프로세서, 그래픽, 메모리, 디스크, 센서를 한곳에서 확인하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:318
-msgid "Install a kernel together with the modules your system already uses."
-msgstr ""
+msgid "Save a complete hardware report as an HTML page."
+msgstr "전체 하드웨어 보고서를 HTML 페이지로 저장하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:319
-msgid "Switch between Mesa graphics versions, such as stable or legacy."
-msgstr ""
+msgid "Share a report online when asking for help on a forum."
+msgstr "포럼에서 도움을 요청할 때 보고서를 온라인으로 공유하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:323
-msgid "Drivers and kernels for your hardware."
-msgstr ""
+msgid "Your hardware, in detail."
+msgstr "하드웨어를 자세히."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:327
-msgid "Hardware information"
-msgstr ""
+msgid "Network information"
+msgstr "네트워크 정보"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:328
-msgid "Get to know your computer's components."
-msgstr ""
+msgid "Diagnose your connection and find devices on your network."
+msgstr "연결을 진단하고 네트워크에 있는 장치를 찾으세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:331
-msgid "Check the processor, graphics, memory, disks, and sensors in one place."
-msgstr ""
+msgid "Check your connection, gateway, DNS, and internet access."
+msgstr "연결, 게이트웨이, DNS, 인터넷 접속을 확인하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:332
-msgid "Save a complete hardware report as an HTML page."
-msgstr ""
+msgid "Find devices on your network and the services they offer."
+msgstr "네트워크에 있는 장치와 그 장치가 제공하는 서비스를 찾으세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:333
-msgid "Share a report online when asking for help on a forum."
-msgstr ""
+msgid "Compare nearby Wi-Fi networks by signal strength."
+msgstr "주변 Wi-Fi 네트워크를 신호 세기별로 비교하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:337
-msgid "Your hardware, in detail."
-msgstr ""
+msgid "Understand your network."
+msgstr "네트워크를 한눈에."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:341
-msgid "Network information"
-msgstr ""
+msgid "Parental controls"
+msgstr "자녀 보호"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:342
-msgid "Diagnose your connection and find devices on your network."
-msgstr ""
+msgid "Set up supervised accounts for children and teenagers."
+msgstr "어린이와 청소년을 위한 관리 계정을 설정하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:345
-msgid "Check your connection, gateway, DNS, and internet access."
-msgstr ""
+msgid "Create a supervised account or add supervision to an existing one."
+msgstr "관리 계정을 만들거나 기존 계정에 관리 기능을 추가하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:346
-msgid "Find devices on your network and the services they offer."
-msgstr ""
+msgid "Set allowed hours and a daily usage limit."
+msgstr "허용 시간대와 하루 사용 한도를 설정하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:347
-msgid "Compare nearby Wi-Fi networks by signal strength."
-msgstr ""
+msgid "Choose which apps a child can open and filter websites."
+msgstr "자녀가 열 수 있는 앱을 선택하고 웹사이트를 필터링하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:351
-msgid "Understand your network."
-msgstr ""
+msgid "Safer accounts for children."
+msgstr "자녀를 위한 더 안전한 계정."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:355
-msgid "Parental controls"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:356
-msgid "Set up supervised accounts for children and teenagers."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:359
-msgid "Create a supervised account or add supervision to an existing one."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:357
+msgid "Build a portable AppImage from an executable."
+msgstr "실행 파일로 휴대용 AppImage를 만드세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:360
-msgid "Set allowed hours and a daily usage limit."
-msgstr ""
+msgid "Pick an executable and let it detect the app type, icon, and files."
+msgstr "실행 파일을 고르면 앱 유형, 아이콘, 파일을 자동으로 감지합니다."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:361
-msgid "Choose which apps a child can open and filter websites."
-msgstr ""
+msgid "Build in a container so the AppImage runs on more systems."
+msgstr "컨테이너에서 빌드해 더 많은 시스템에서 실행되는 AppImage를 만드세요."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:365
-msgid "Safer accounts for children."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:362
+msgid "Offer optional update notifications to the people who use your app."
+msgstr "앱 사용자에게 선택적 업데이트 알림을 제공하세요."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:366
+msgid "Package apps as AppImages."
+msgstr "앱을 AppImage로 패키징."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:371
-msgid "Build a portable AppImage from an executable."
-msgstr ""
+msgid "Build BigCommunity and BigLinux installation images."
+msgstr "BigCommunity와 BigLinux 설치 이미지를 만드세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:374
-msgid "Pick an executable and let it detect the app type, icon, and files."
-msgstr ""
+msgid "Choose the distribution, desktop edition, and kernel for the image."
+msgstr "이미지에 사용할 배포판, 데스크톱 에디션, 커널을 선택하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:375
-msgid "Build in a container so the AppImage runs on more systems."
-msgstr ""
+msgid "Build the image in an isolated Docker or Podman container."
+msgstr "격리된 Docker 또는 Podman 컨테이너에서 이미지를 빌드하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:376
-msgid "Offer optional update notifications to the people who use your app."
-msgstr ""
+msgid "Review past builds with their outcome, duration, and log."
+msgstr "이전 빌드의 결과, 소요 시간, 로그를 확인하세요."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:380
-msgid "Package apps as AppImages."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:381
+msgid "Your own installation image."
+msgstr "나만의 설치 이미지."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:385
-msgid "Build BigCommunity and BigLinux installation images."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:388
-msgid "Choose the distribution, desktop edition, and kernel for the image."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:386
+msgid "Manage Git repositories and build Linux packages."
+msgstr "Git 저장소를 관리하고 Linux 패키지를 빌드하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:389
-msgid "Build the image in an isolated Docker or Podman container."
-msgstr ""
+msgid "Review changed files and publish a commit to your branch."
+msgstr "변경된 파일을 검토하고 브랜치에 커밋을 게시하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:390
-msgid "Review past builds with their outcome, duration, and log."
-msgstr ""
+msgid "Create, switch, and clean up branches, and open pull requests."
+msgstr "브랜치를 만들고, 전환하고, 정리하고, 풀 리퀘스트를 여세요."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:391
+msgid "Start package builds on GitHub Actions or build one from the AUR."
+msgstr "GitHub Actions에서 패키지 빌드를 시작하거나 AUR에서 빌드하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:395
-msgid "Your own installation image."
-msgstr ""
+msgid "Git and packages, step by step."
+msgstr "단계별로 다루는 Git과 패키지."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:400
-msgid "Manage Git repositories and build Linux packages."
-msgstr ""
+msgid "Translate gettext projects into 29 languages with AI services."
+msgstr "AI 서비스로 gettext 프로젝트를 29개 언어로 번역하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:403
-msgid "Review changed files and publish a commit to your branch."
-msgstr ""
+msgid "Extract a project's translatable strings into a .pot template."
+msgstr "프로젝트의 번역 가능한 문자열을 .pot 템플릿으로 추출하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:404
-msgid "Create, switch, and clean up branches, and open pull requests."
-msgstr ""
+msgid "Translate into 29 languages with DeepL, Gemini, Groq, and others."
+msgstr "DeepL, Gemini, Groq 등으로 29개 언어로 번역하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:405
-msgid "Start package builds on GitHub Actions or build one from the AUR."
-msgstr ""
+msgid "Compile the translations into .mo files ready to ship."
+msgstr "번역을 배포용 .mo 파일로 컴파일하세요."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:409
-msgid "Git and packages, step by step."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:414
-msgid "Translate gettext projects into 29 languages with AI services."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:417
-msgid "Extract a project's translatable strings into a .pot template."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:418
-msgid "Translate into 29 languages with DeepL, Gemini, Groq, and others."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:419
-msgid "Compile the translations into .mo files ready to ship."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:423
 msgid "Translate your project with AI."
-msgstr ""
+msgstr "AI로 프로젝트 번역하기."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:455
+#: usr/share/comm-welcome/comm_welcome/catalog.py:441
 msgid "Blocks ads and trackers by default."
-msgstr ""
+msgstr "광고와 추적기를 기본으로 차단합니다."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:463
+#: usr/share/comm-welcome/comm_welcome/catalog.py:449
 msgid "Mozilla's open-source browser."
-msgstr ""
+msgstr "Mozilla의 오픈 소스 브라우저."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:471
+#: usr/share/comm-welcome/comm_welcome/catalog.py:457
 msgid "Google's browser, synced with your Google account."
-msgstr ""
+msgstr "Google 계정과 동기화되는 Google의 브라우저."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:480
+#: usr/share/comm-welcome/comm_welcome/catalog.py:466
 msgid "The open-source project behind Chrome."
-msgstr ""
+msgstr "Chrome의 기반이 되는 오픈 소스 프로젝트."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:488
+#: usr/share/comm-welcome/comm_welcome/catalog.py:474
 msgid "Highly customizable, with built-in mail and notes."
-msgstr ""
+msgstr "사용자 정의 폭이 넓고, 메일과 메모 기능이 내장되어 있습니다."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:496
+#: usr/share/comm-welcome/comm_welcome/catalog.py:482
 msgid "Comes with a built-in VPN and ad blocker."
-msgstr ""
+msgstr "VPN과 광고 차단기가 내장되어 있습니다."
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 17
 #: usr/share/comm-welcome/comm_welcome/donations.py:45
@@ -837,7 +813,7 @@ msgstr "서버 유지 관리, 새 기능 개발, 커뮤니티 지원을 도와�
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:78
 msgid "Monthly support"
-msgstr ""
+msgstr "정기 후원"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 71
 #: usr/share/comm-welcome/comm_welcome/donations.py:81
@@ -847,15 +823,15 @@ msgstr "정기 후원. 브라우저에서 Patreon으로 계속하세요."
 #: usr/share/comm-welcome/comm_welcome/donations.py:83
 #: usr/share/comm-welcome/comm_welcome/help_page.py:327
 msgid "Support on Patreon"
-msgstr ""
+msgstr "Patreon에서 후원"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:92
 msgid "One-time donation"
-msgstr ""
+msgstr "일회성 기부"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:99
 msgid "Email key"
-msgstr ""
+msgstr "이메일 키"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 32
 #: usr/share/comm-welcome/comm_welcome/donations.py:101
@@ -874,7 +850,7 @@ msgstr "이 키를 은행 앱에 붙여넣고 금액을 선택하세요."
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:109
 msgid "TRC20 network"
-msgstr ""
+msgstr "TRC20 네트워크"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 46
 #: usr/share/comm-welcome/comm_welcome/donations.py:111
@@ -888,7 +864,7 @@ msgstr "USDT 주소를 복사했습니다"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:119
 msgid "BTC network"
-msgstr ""
+msgstr "BTC 네트워크"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 53
 #: usr/share/comm-welcome/comm_welcome/donations.py:121
@@ -914,25 +890,27 @@ msgstr "Telegram에서 계속하기."
 #: usr/share/comm-welcome/comm_welcome/help_page.py:51
 #: usr/share/comm-welcome/comm_welcome/help_page.py:151
 msgid "Inside BigCommunity"
-msgstr ""
+msgstr "BigCommunity 내부"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:52
 msgid ""
 "What runs beneath\n"
 "your desktop."
 msgstr ""
+"데스크톱 아래에서\n"
+"돌아가는 것들."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:57
 msgid "Every number here was read from this computer, just now."
-msgstr ""
+msgstr "여기 표시된 모든 수치는 방금 이 컴퓨터에서 읽어 온 것입니다."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:119
 msgid "Technical detail"
-msgstr ""
+msgstr "기술 세부 정보"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:126
 msgid "On this computer"
-msgstr ""
+msgstr "이 컴퓨터에서"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 60
 #: usr/share/comm-welcome/comm_welcome/help_page.py:333
@@ -947,11 +925,11 @@ msgstr "도움말"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:348
 msgid "Questions, community, and ways to support the project."
-msgstr ""
+msgstr "질문, 커뮤니티, 프로젝트를 후원하는 방법."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:354
 msgid "Talk to the community"
-msgstr ""
+msgstr "커뮤니티와 대화하기"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 192
 #: usr/share/comm-welcome/comm_welcome/help_page.py:358
@@ -960,7 +938,7 @@ msgstr "BigCommunity 웹사이트"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:359
 msgid "News, releases, and the project's history."
-msgstr ""
+msgstr "소식, 릴리스, 프로젝트의 역사."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 198
 #: usr/share/comm-welcome/comm_welcome/help_page.py:365
@@ -979,19 +957,19 @@ msgstr "포럼에 질문하기"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:373
 msgid "Support, tips, and news for both editions in one place."
-msgstr ""
+msgstr "두 에디션의 지원, 팁, 소식을 한곳에서."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:381
 msgid "Links open in your browser and need internet access."
-msgstr ""
+msgstr "링크는 브라우저에서 열리며 인터넷 연결이 필요합니다."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:400
 msgid "When asking for help"
-msgstr ""
+msgstr "도움을 요청할 때"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:403
 msgid "A hardware or network report answers most first questions."
-msgstr ""
+msgstr "하드웨어 또는 네트워크 보고서가 있으면 대부분의 첫 질문에 답할 수 있습니다."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 243
 #: usr/share/comm-welcome/comm_welcome/help_page.py:411
@@ -1008,204 +986,204 @@ msgstr "데스크톱과 앱 살펴보기"
 msgid "welcome;getting started;community;browser;"
 msgstr "환영합니다;시작하기;커뮤니티;브라우저;"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:42
+#: usr/share/comm-welcome/comm_welcome/insights.py:47
 #, python-brace-format
-msgid "Running {kernel}. linux-big is available in the community repository."
-msgstr ""
+msgid "Running {kernel}. linux-big is available in the BigLinux repository."
+msgstr "{kernel} 실행 중입니다. linux-big은 BigLinux 저장소에서 받을 수 있습니다."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:57
+#: usr/share/comm-welcome/comm_welcome/insights.py:66
 msgid "You are running a snapshot right now."
-msgstr ""
+msgstr "지금 스냅샷으로 실행 중입니다."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:62
+#: usr/share/comm-welcome/comm_welcome/insights.py:71
 #, python-brace-format
 msgid "{count} snapshots in the boot menu; latest {date}"
-msgstr ""
+msgstr "부팅 메뉴에 스냅샷 {count}개, 최신 {date}"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:83
+#: usr/share/comm-welcome/comm_welcome/insights.py:92
 #, python-brace-format
 msgid "{size} of compressed memory, unused right now"
-msgstr ""
+msgstr "압축 메모리 {size}, 현재 사용되지 않음"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:86
+#: usr/share/comm-welcome/comm_welcome/insights.py:95
 #, python-brace-format
 msgid "{original} kept in {compressed} of RAM"
-msgstr ""
+msgstr "{original}을(를) RAM {compressed}에 보관 중"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:100
+#: usr/share/comm-welcome/comm_welcome/insights.py:109
 #, python-brace-format
 msgid "NVIDIA driver {version} loaded"
-msgstr ""
+msgstr "NVIDIA 드라이버 {version} 로드됨"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:134
+#: usr/share/comm-welcome/comm_welcome/insights.py:143
 #, python-brace-format
 msgid "{count} BigCommunity extensions installed"
-msgstr ""
+msgstr "BigCommunity 확장 {count}개 설치됨"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:135
+#: usr/share/comm-welcome/comm_welcome/insights.py:144
 #, python-brace-format
 msgid "{active} of {count} BigCommunity extensions active"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:145
-msgid "linux-big, with BORE active"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:146
-msgid "linux-big in use"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:147
-msgid "kernel in use"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
-msgid "now"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
-msgid "you are running a snapshot"
-msgstr ""
+msgstr "BigCommunity 확장 {count}개 중 {active}개 활성화됨"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:154
+msgid "linux-big, with BORE active"
+msgstr "linux-big, BORE 활성화됨"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:155
+msgid "linux-big in use"
+msgstr "linux-big 사용 중"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:156
+msgid "kernel in use"
+msgstr "사용 중인 커널"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
+msgid "now"
+msgstr "지금"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
+msgid "you are running a snapshot"
+msgstr "스냅샷으로 실행 중"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:163
 msgid "snapshots ready in the boot menu"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:167
-msgid "compression on the system disk"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:168
-msgid "file system of the system disk"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:174
-msgid "how much zram is compressing now"
-msgstr ""
+msgstr "부팅 메뉴에 준비된 스냅샷"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:176
+msgid "compression on the system disk"
+msgstr "시스템 디스크 압축"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:177
+msgid "file system of the system disk"
+msgstr "시스템 디스크의 파일 시스템"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:183
+msgid "how much zram is compressing now"
+msgstr "현재 zram 압축률"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:185
 msgid "of compressed memory available"
-msgstr ""
+msgstr "사용 가능한 압축 메모리"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:182
+#: usr/share/comm-welcome/comm_welcome/insights.py:191
 msgid "network congestion control"
-msgstr ""
+msgstr "네트워크 혼잡 제어"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:184
+#: usr/share/comm-welcome/comm_welcome/insights.py:193
 msgid "disk scheduler"
-msgstr ""
+msgstr "디스크 스케줄러"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:189
+#: usr/share/comm-welcome/comm_welcome/insights.py:198
 msgid "NVIDIA driver loaded"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:199
-msgid "BigLinux and BigCommunity repositories"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:207
-msgid "BigCommunity extensions installed"
-msgstr ""
+msgstr "로드된 NVIDIA 드라이버"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:208
-msgid "BigCommunity extensions active"
-msgstr ""
+msgid "BigLinux and BigCommunity repositories"
+msgstr "BigLinux 및 BigCommunity 저장소"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:214
-msgid "Kernel"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:215
-msgid "A kernel built by the community"
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/insights.py:216
+msgid "BigCommunity extensions installed"
+msgstr "설치된 BigCommunity 확장"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:217
-msgid "linux-big is BigCommunity's own kernel. Its BORE scheduler favors what you are interacting with over long background jobs, and it is compiled with Clang and link-time optimization. It installs next to the standard kernel, which stays in the boot menu as a fallback."
-msgstr ""
+msgid "BigCommunity extensions active"
+msgstr "활성화된 BigCommunity 확장"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:229
+#: usr/share/comm-welcome/comm_welcome/insights.py:223
+msgid "Kernel"
+msgstr "커널"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:224
+msgid "The BigLinux kernel"
+msgstr "BigLinux 커널"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:226
+msgid "linux-big is the BigLinux kernel: the kernel.org sources with Manjaro's configuration, plus what only the build can add. It finds a free CPU faster, keeps the desktop in memory when RAM runs short, is compiled with Clang and link-time optimization and carries BigLinux's fixes for Intel graphics. It installs next to your current kernel, each with its own boot menu entry."
+msgstr "linux-big은 BigLinux의 커널입니다. kernel.org 소스에 Manjaro의 구성을 적용하고, 빌드 과정에서만 더할 수 있는 개선을 더했습니다. 유휴 CPU를 더 빨리 찾고, RAM이 부족할 때 데스크톱을 메모리에 유지하며, Clang과 링크 타임 최적화로 컴파일되고, Intel 그래픽을 위한 BigLinux의 수정 사항을 담고 있습니다. 현재 커널과 나란히 설치되며, 각 커널마다 부팅 메뉴 항목이 따로 생깁니다."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:240
 msgid "Snapshots"
-msgstr ""
+msgstr "스냅샷"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:230
+#: usr/share/comm-welcome/comm_welcome/insights.py:241
 msgid "Go back in time from the boot menu"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:232
-msgid "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
-msgstr ""
+msgstr "부팅 메뉴에서 과거로 돌아가기"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:243
+msgid "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
+msgstr "Timeshift는 매일 시스템 스냅샷을 저장하며, 각 스냅샷은 부팅 메뉴에 표시됩니다. 업데이트에 문제가 생기면 컴퓨터를 이전 상태로 시작하세요. 그러면 도우미가 그 상태로 완전히 복원할지 묻습니다."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:254
 msgid "Compression"
-msgstr ""
+msgstr "압축"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:244
+#: usr/share/comm-welcome/comm_welcome/insights.py:255
 msgid "Files compressed as they are written"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:246
-msgid "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:256
-msgid "Memory"
-msgstr ""
+msgstr "쓰는 즉시 압축되는 파일"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:257
-msgid "More room in the same memory"
-msgstr ""
+msgid "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
+msgstr "시스템 파티션은 zstd 압축을 사용하는 Btrfs입니다. 파일이 차지하는 공간이 줄고 SSD에 쓰는 양도 줄어들며, 따로 설정할 것은 없습니다."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:259
-msgid "There is no swap partition. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. A swapfile on Btrfs covers overflow and hibernation."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/insights.py:267
+msgid "Memory"
+msgstr "메모리"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:268
+msgid "More room in the same memory"
+msgstr "같은 메모리에 더 많은 공간을"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:270
+msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk as needed, and the extra ones are removed once the pressure is gone. Hibernation makes its own file when it starts."
+msgstr "스왑 파티션이 필요 없습니다. 메모리가 부족해지면 먼저 zram이 RAM 안에서 페이지를 압축하며, 이는 디스크에 쓰는 것보다 훨씬 빠릅니다. zram으로 부족하면 필요에 따라 디스크에 스왑 파일이 추가되고, 메모리 부족이 해소되면 남는 파일은 제거됩니다. 최대 절전 모드는 시작할 때 자체 파일을 만듭니다."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:283
 msgid "Tuning"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:271
-msgid "Tuned for each disk and connection"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:273
-msgid "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
-msgstr ""
+msgstr "튜닝"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:284
+msgid "Tuned for each disk and connection"
+msgstr "디스크와 연결마다 맞춘 튜닝"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:286
+msgid "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
+msgstr "작은 BigLinux 패키지가 시스템을 자동으로 조정합니다. 각 디스크에는 알맞은 I/O 스케줄러가 지정되고, 네트워크는 BBR 혼잡 제어 알고리즘을 사용합니다. 모두 일반 패키지이므로 살펴보거나 제거할 수 있습니다."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:297
 msgid "Drivers"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:285
-msgid "Graphics drivers that follow the kernel"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:287
-msgid "Big Driver Manager installs the graphics drivers your hardware needs. For BigCommunity kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
-msgstr ""
+msgstr "드라이버"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:298
+msgid "Graphics drivers that follow the kernel"
+msgstr "커널을 따라가는 그래픽 드라이버"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:300
+msgid "Big Driver Manager installs the graphics drivers your hardware needs. For linux-big kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
+msgstr "Big Driver Manager는 하드웨어에 필요한 그래픽 드라이버를 설치합니다. linux-big 커널용 NVIDIA 모듈은 미리 빌드되어 해당 커널에 고정되어 있으므로, 업데이트는 그래픽 없이 남겨 두는 대신 맞는 드라이버를 기다립니다."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:311
 msgid "Software"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:299
-msgid "More software, no extra setup"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:301
-msgid "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
-msgstr ""
+msgstr "소프트웨어"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:312
+msgid "More software, no extra setup"
+msgstr "추가 설정 없이 더 많은 소프트웨어"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:314
+msgid "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
+msgstr "Arch와 Manjaro 저장소 외에 BigLinux와 BigCommunity 저장소도 제공됩니다. 소프트웨어 앱은 Flathub과 AUR도 사용할 수 있고, Big Pkg Installer는 .deb와 .rpm 패키지를 변환합니다."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:325
 msgid "Desktop"
-msgstr ""
+msgstr "데스크톱"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:313
+#: usr/share/comm-welcome/comm_welcome/insights.py:326
 msgid "GNOME, curated and ready"
-msgstr ""
+msgstr "엄선하여 바로 쓸 수 있는 GNOME"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:315
+#: usr/share/comm-welcome/comm_welcome/insights.py:328
 msgid "Big Gnome Center switches between complete desktop layouts in one click. The dock, panel, menu, glass effect, screenshots and clipboard history are BigCommunity's own extensions rather than third-party ones."
-msgstr ""
+msgstr "Big Gnome Center는 클릭 한 번으로 전체 데스크톱 레이아웃을 전환합니다. 독, 패널, 메뉴, 유리 효과, 스크린샷, 클립보드 기록은 서드파티가 아닌 BigCommunity의 자체 확장입니다."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 108
 #: usr/share/comm-welcome/comm_welcome/installer.py:105
@@ -1224,7 +1202,7 @@ msgstr "다른 패키지 작업이 진행 중입니다. 완료된 후 다시 시
 
 #: usr/share/comm-welcome/comm_welcome/installer.py:113
 msgid "Browser installation requires Pamac. Open Software to install a browser."
-msgstr ""
+msgstr "브라우저를 설치하려면 Pamac이 필요합니다. 소프트웨어를 열어 브라우저를 설치하세요."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 171
 #: usr/share/comm-welcome/comm_welcome/installer.py:135
@@ -1234,7 +1212,7 @@ msgstr "이 설치에는 추가 검토가 필요합니다. 계속하려면 소�
 #: usr/share/comm-welcome/comm_welcome/installer.py:140
 #, python-brace-format
 msgid "Continue in the Pamac window to install {browser}."
-msgstr ""
+msgstr "{browser}을(를) 설치하려면 Pamac 창에서 계속하세요."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 143
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 207
@@ -1251,51 +1229,53 @@ msgstr "{browser} 설치 완료."
 
 #: usr/share/comm-welcome/comm_welcome/installer.py:168
 msgid "The installation was canceled or did not finish."
-msgstr ""
+msgstr "설치가 취소되었거나 완료되지 않았습니다."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:17
 msgid "Built into GNOME. Press Print Screen."
-msgstr ""
+msgstr "GNOME에 내장되어 있습니다. Print Screen 키를 누르세요."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:18
 msgid "GNOME extension, currently disabled."
-msgstr ""
+msgstr "GNOME 확장, 현재 비활성화됨."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:19
 msgid "Not installed. See the project."
-msgstr ""
+msgstr "설치되지 않음. 프로젝트를 확인하세요."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:51
 #: usr/share/comm-welcome/comm_welcome/pages.py:54
 #, python-brace-format
 msgid "Meet {app}"
-msgstr ""
+msgstr "{app} 만나 보기"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:106
 msgid "GNOME. Made by a community."
-msgstr ""
+msgstr "GNOME. 커뮤니티가 만들었습니다."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:108
 msgid ""
 "Make yourself\n"
 "at home."
 msgstr ""
+"내 집처럼\n"
+"편안하게."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:111
 msgid "A GNOME desktop with the community's apps close at hand."
-msgstr ""
+msgstr "커뮤니티의 앱을 가까이에 둔 GNOME 데스크톱."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:118
 msgid "Personalize your desktop"
-msgstr ""
+msgstr "데스크톱 개인 설정"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:135
 msgid "Made by the community, ready to use."
-msgstr ""
+msgstr "커뮤니티가 만들어 바로 쓸 수 있습니다."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:138
 msgid "Explore all apps"
-msgstr ""
+msgstr "모든 앱 둘러보기"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 119
 #: usr/share/comm-welcome/comm_welcome/pages.py:152
@@ -1314,7 +1294,7 @@ msgstr "기본 설정을 저장할 수 없습니다."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:184
 msgid "Tools from BigLinux and BigCommunity. Open any of them to see what it does."
-msgstr ""
+msgstr "BigLinux와 BigCommunity의 도구입니다. 아무거나 열어 어떤 일을 하는지 확인해 보세요."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 176
 #: usr/share/comm-welcome/comm_welcome/pages.py:203
@@ -1369,7 +1349,7 @@ msgstr "주 메뉴"
 
 #: usr/share/comm-welcome/comm_welcome/window.py:65
 msgid "Inside"
-msgstr ""
+msgstr "내부"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 59
 #: usr/share/comm-welcome/comm_welcome/window.py:66
@@ -1383,11 +1363,11 @@ msgstr "브라우저"
 
 #: usr/share/comm-welcome/comm_welcome/window.py:85
 msgid "What runs beneath your desktop."
-msgstr ""
+msgstr "데스크톱 아래에서 돌아가는 것들."
 
 #: usr/share/comm-welcome/comm_welcome/window.py:98
 msgid "Make yourself at home."
-msgstr ""
+msgstr "내 집처럼 편안하게."
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 86
 #: usr/share/comm-welcome/comm_welcome/window.py:110

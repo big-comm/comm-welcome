@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: comm-welcome 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/big-comm/comm-welcome/issues\n"
-"POT-Creation-Date: 2026-10-28 20:37-0300\n"
+"POT-Creation-Date: 2026-12-14 15:53-0300\n"
 "PO-Revision-Date: 2026-09-16 23:46-0300\n"
 "Last-Translator: BigCommunity contributors\n"
 "Language-Team: zh <https://github.com/big-comm/comm-welcome>\n"
@@ -17,31 +17,31 @@ msgstr ""
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:10
 msgid "Owl in low light"
-msgstr ""
+msgstr "微光中的猫头鹰"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:11
 msgid "Feather"
-msgstr ""
+msgstr "羽毛"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:12
 msgid "Aurora"
-msgstr ""
+msgstr "极光"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:49
 msgid "What you can do"
-msgstr ""
+msgstr "您可以做什么"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:101
 msgid "Big Shot is part of GNOME's screenshot tool. Press Print Screen to use it."
-msgstr ""
+msgstr "Big Shot 是 GNOME 截图工具的一部分。按 Print Screen 键即可使用。"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:104
 msgid "Big Shot is installed as a GNOME extension, but it is disabled. Enable it in Extensions, then press Print Screen."
-msgstr ""
+msgstr "Big Shot 已作为 GNOME 扩展安装，但处于禁用状态。请在“扩展”中启用它，然后按 Print Screen 键。"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:112
 msgid "This app is not installed. Its project page explains how to get it."
-msgstr ""
+msgstr "此应用尚未安装。其项目页面介绍了获取方式。"
 
 # File: usr/share/comm-welcome/comm_welcome/widgets.py, line: 137
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:137
@@ -53,12 +53,12 @@ msgstr "打开 {app}"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:140
 msgid "Open Extensions"
-msgstr ""
+msgstr "打开“扩展”"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:142
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:148
 msgid "View project"
-msgstr ""
+msgstr "查看项目"
 
 # File: usr/share/comm-welcome/comm_welcome/browser_page.py, line: 17
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:37
@@ -92,7 +92,7 @@ msgstr "打开“软件”"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:116
 msgid "Your default browser"
-msgstr ""
+msgstr "您的默认浏览器"
 
 # #-#-#-#-#  comm-welcome.pot (comm-welcome)  #-#-#-#-#
 #
@@ -120,44 +120,44 @@ msgstr "已安装"
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:162
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:257
 msgid "Install"
-msgstr ""
+msgstr "安装"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:164
 #, python-brace-format
 msgid "Install {app}"
-msgstr ""
+msgstr "安装 {app}"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:168
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:258
 msgid "Install from the AUR"
-msgstr ""
+msgstr "从 AUR 安装"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:171
 #, python-brace-format
 msgid "Install {app} from the AUR"
-msgstr ""
+msgstr "从 AUR 安装 {app}"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:174
 msgid "Find in Software"
-msgstr ""
+msgstr "在“软件”中查找"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:182
 #, python-brace-format
 msgid "Install {app} from the AUR?"
-msgstr ""
+msgstr "要从 AUR 安装 {app} 吗？"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:184
 #, python-brace-format
 msgid "{app} is not in the official repositories. Pamac will download the build recipe from the AUR, maintained by the Arch community rather than by BigCommunity, and build the package on this computer. Pamac shows the recipe and asks for your password before installing."
-msgstr ""
+msgstr "{app} 不在官方软件仓库中。Pamac 将从 AUR 下载构建脚本，并在这台计算机上构建软件包。该脚本由 Arch 社区而非 BigCommunity 维护。安装前，Pamac 会显示构建脚本并要求输入您的密码。"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:191
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:192
 msgid "Continue in Pamac"
-msgstr ""
+msgstr "在 Pamac 中继续"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 137
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:212
@@ -178,15 +178,15 @@ msgstr "{browser}现已成为您的默认浏览器。"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:249
 msgid "Available in the official repositories"
-msgstr ""
+msgstr "可从官方软件仓库获取"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:251
 msgid "Available in the AUR, built by Pamac on this computer"
-msgstr ""
+msgstr "可从 AUR 获取，由 Pamac 在这台计算机上构建"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:253
 msgid "Not in the official repositories; Software can search the AUR"
-msgstr ""
+msgstr "不在官方软件仓库中；“软件”可以搜索 AUR"
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 114
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:255
@@ -202,239 +202,239 @@ msgstr "重试"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Everyday"
-msgstr ""
+msgstr "日常"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Audio and video"
-msgstr ""
+msgstr "音频和视频"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "System and family"
-msgstr ""
+msgstr "系统和家庭"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Development"
-msgstr ""
+msgstr "开发"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:38
 msgid "Generate passwords and organize them in an encrypted vault."
-msgstr ""
+msgstr "生成密码，并在加密保险库中统一管理。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:41
 msgid "Create passwords and passphrases without leaving the desktop."
-msgstr ""
+msgstr "无需离开桌面即可创建密码和密码短语。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:42
 msgid "Keep accounts organized with categories, favorites, and search."
-msgstr ""
+msgstr "使用分类、收藏和搜索整理账户。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:43
 msgid "Bring existing passwords with the import tools."
-msgstr ""
+msgstr "使用导入工具迁入现有密码。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:47
 msgid "Your passwords, encrypted."
-msgstr ""
+msgstr "您的密码，加密保存。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:52
 msgid "View, convert, and resize images, individually or in batches."
-msgstr ""
+msgstr "逐张或批量查看、转换图片并调整其大小。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:55
 msgid "Browse a folder of photos with zoom and a slideshow."
-msgstr ""
+msgstr "浏览照片文件夹，支持缩放和幻灯片放映。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:56
 msgid "Convert formats and resize several images in one operation."
-msgstr ""
+msgstr "一次操作即可转换多张图片的格式并调整大小。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:57
 msgid "Access image tools from your file manager."
-msgstr ""
+msgstr "在文件管理器中直接使用图片工具。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:61
 msgid "View and convert images."
-msgstr ""
+msgstr "查看和转换图片。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:66
 msgid "Find wallpapers and give your desktop a personal touch."
-msgstr ""
+msgstr "寻找壁纸，为桌面增添个人风格。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:70
 msgid "Preview system wallpapers and images from folders you choose."
-msgstr ""
+msgstr "预览系统壁纸以及您所选文件夹中的图片。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:71
 msgid "Organize favorites and collections without duplicating your images."
-msgstr ""
+msgstr "整理收藏和合集，无需复制图片。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:72
 msgid "Choose wallpapers for light and dark styles, or rotate them automatically."
-msgstr ""
+msgstr "为浅色和深色样式分别选择壁纸，或让壁纸自动轮换。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:75
 msgid "Wallpapers to your taste."
-msgstr ""
+msgstr "随心挑选壁纸。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:80
 msgid "Use your favorite websites as apps."
-msgstr ""
+msgstr "将您喜爱的网站作为应用使用。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:83
 msgid "Give a website its own window and application launcher."
-msgstr ""
+msgstr "为网站提供独立的窗口和应用启动器。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:84
 msgid "Choose which installed browser opens each web app."
-msgstr ""
+msgstr "为每个网页应用选择用哪个已安装的浏览器打开。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:85
 msgid "Organize your web apps with categories and search."
-msgstr ""
+msgstr "使用分类和搜索整理您的网页应用。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:89
 msgid "Favorite websites as apps."
-msgstr ""
+msgstr "将喜爱的网站变成应用。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:94
 msgid "Make scanned documents searchable and copyable."
-msgstr ""
+msgstr "让扫描文档可搜索、可复制。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:97
 msgid "Add searchable, copyable text to scanned PDFs and keep the original pages."
-msgstr ""
+msgstr "为扫描的 PDF 添加可搜索、可复制的文本，并保留原始页面。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:98
 msgid "Export the recognized text as plain text, Markdown, or ODT."
-msgstr ""
+msgstr "将识别出的文本导出为纯文本、Markdown 或 ODT。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:99
 msgid "Reorder, rotate, merge, split, and compress pages in the PDF editor."
-msgstr ""
+msgstr "在 PDF 编辑器中重新排序、旋转、合并、拆分和压缩页面。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:103
 msgid "Searchable text in scanned PDFs."
-msgstr ""
+msgstr "扫描 PDF 中的可搜索文本。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:108
 msgid "Extract editable text from images and screenshots."
-msgstr ""
+msgstr "从图片和截图中提取可编辑的文本。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:111
 msgid "Open an image, drop it on the window, or paste it from the clipboard."
-msgstr ""
+msgstr "打开图片、将其拖放到窗口中，或从剪贴板粘贴。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:112
 msgid "Capture a region of the screen and read the text in it."
-msgstr ""
+msgstr "截取屏幕的某个区域并读取其中的文本。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:113
 msgid "Edit the recognized text and copy it to the clipboard."
-msgstr ""
+msgstr "编辑识别出的文本并复制到剪贴板。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:117
 msgid "Copy the text from any image."
-msgstr ""
+msgstr "从任意图片中复制文本。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:122
 msgid "Use a terminal that saves and organizes your local and SSH sessions."
-msgstr ""
+msgstr "使用可保存并整理本地会话和 SSH 会话的终端。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:125
 msgid "Save local and SSH sessions and organize them in folders."
-msgstr ""
+msgstr "保存本地会话和 SSH 会话，并按文件夹整理。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:126
 msgid "Split the window into panes and group tabs by color."
-msgstr ""
+msgstr "将窗口拆分为多个窗格，并按颜色对标签页分组。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:127
 msgid "See command output colored automatically, without changing your shell."
-msgstr ""
+msgstr "命令输出自动着色，无需更换 Shell。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:131
 msgid "Your terminal sessions, organized."
-msgstr ""
+msgstr "终端会话，井井有条。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:137
 msgid "Play a falling-block puzzle themed on Linux distributions."
-msgstr ""
+msgstr "畅玩以 Linux 发行版为主题的方块下落益智游戏。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:140
 msgid "Stack pieces themed after seven Linux distributions."
-msgstr ""
+msgstr "堆叠以七个 Linux 发行版为原型的方块。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:141
 msgid "Clear lines to charge the BigLinux power, then release it with Space."
-msgstr ""
+msgstr "消除行来积蓄 BigLinux 能量，然后按空格键释放。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:142
 msgid "Hold a piece for later and chase your top five scores."
-msgstr ""
+msgstr "暂存方块留待稍后使用，冲击您的前五最高分。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:146
 msgid "A block puzzle with Linux pieces."
-msgstr ""
+msgstr "Linux 方块益智游戏。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:151
 msgid "Play your music, internet radio, and podcasts."
-msgstr ""
+msgstr "播放您的音乐、网络电台和播客。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:154
 msgid "Play MP3, FLAC, Ogg, Opus, AAC, and WAV from a library with playlists."
-msgstr ""
+msgstr "从带有播放列表的音乐库中播放 MP3、FLAC、Ogg、Opus、AAC 和 WAV。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:155
 msgid "Listen to internet radio and podcasts, with song lyrics on screen."
-msgstr ""
+msgstr "收听网络电台和播客，屏幕上同步显示歌词。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:156
 msgid "Control playback with the media keys and from the desktop."
-msgstr ""
+msgstr "使用媒体键或在桌面上控制播放。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:160
 msgid "Your music, radio, and podcasts."
-msgstr ""
+msgstr "您的音乐、电台和播客。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:165
 msgid "Watch videos with hardware-accelerated playback."
-msgstr ""
+msgstr "以硬件加速播放观看视频。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:168
 msgid "Play MP4, MKV, WebM, MOV, and AVI files."
-msgstr ""
+msgstr "播放 MP4、MKV、WebM、MOV 和 AVI 文件。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:169
 msgid "Decode video on the graphics card with VA-API, VDPAU, or NVDEC."
-msgstr ""
+msgstr "通过 VA-API、VDPAU 或 NVDEC 在显卡上解码视频。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:170
 msgid "Choose subtitle tracks and control playback with the media keys."
-msgstr ""
+msgstr "选择字幕轨道，并使用媒体键控制播放。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:174
 msgid "Smooth video, decoded by your graphics card."
-msgstr ""
+msgstr "由显卡解码的流畅视频。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:179
 msgid "Watch the IPTV playlists you already have, from M3U or Xtream Codes."
-msgstr ""
+msgstr "观看您已有的 M3U 或 Xtream Codes IPTV 播放列表。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:182
 msgid "Browse live channels by category, with favorites and what is on now."
-msgstr ""
+msgstr "按分类浏览直播频道，查看收藏和正在播出的节目。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:183
 msgid "Follow the program guide and resume movies and series where you left off."
-msgstr ""
+msgstr "查看节目指南，从上次中断的地方继续观看电影和剧集。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:184
 msgid "Record and watch in picture-in-picture, with hardware decoding."
-msgstr ""
+msgstr "支持硬件解码，可录制节目并以画中画方式观看。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:188
 msgid "Your own IPTV lists, organized."
-msgstr ""
+msgstr "您自己的 IPTV 列表，井井有条。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:193
 msgid "Share your screen with a TV, projector or Chromecast."
@@ -442,379 +442,355 @@ msgstr "将你的屏幕共享到电视、投影仪或Chromecast。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:200
 msgid "Annotate and record from GNOME's own screenshot tool."
-msgstr ""
+msgstr "直接在 GNOME 自带的截图工具中添加标注和录屏。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:203
 msgid "Capture an area, a window, or the entire screen."
-msgstr ""
+msgstr "截取区域、窗口或整个屏幕。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:204
 msgid "Add arrows, text, and highlights to explain what is on screen."
-msgstr ""
+msgstr "添加箭头、文字和高亮，说明屏幕上的内容。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:205
 msgid "Record the screen with microphone or desktop audio."
-msgstr ""
+msgstr "录制屏幕，同时录制麦克风或桌面音频。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:209
 msgid "Capture, annotate, and record."
-msgstr ""
+msgstr "截图、标注和录屏。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:214
 msgid "Record and edit voice notes on your computer."
-msgstr ""
+msgstr "在您的计算机上录制和编辑语音备忘。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:217
 msgid "Record from the microphone and pause or resume at any time."
-msgstr ""
+msgstr "从麦克风录音，可随时暂停或继续。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:218
 msgid "Trim, merge, or change the speed and pitch of a recording."
-msgstr ""
+msgstr "剪辑、合并录音，或更改其速度和音调。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:219
 msgid "Export recordings as WAV, MP3, Opus, or FLAC."
-msgstr ""
+msgstr "将录音导出为 WAV、MP3、Opus 或 FLAC。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:223
 msgid "Voice notes, recorded locally."
-msgstr ""
+msgstr "语音备忘，本地录制。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:228
-msgid "Use a phone, USB camera, or DSLR as a webcam."
-msgstr ""
+msgid "Fuller sound on any speaker, and a microphone without noise."
+msgstr "任何扬声器都能获得更饱满的声音，麦克风不再有噪音。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:231
-msgid "Connect a phone through the browser, Wi-Fi, USB, or AirPlay."
-msgstr ""
+msgid "Fuller bass and clearer treble, tuned to your speakers or headphones."
+msgstr "更饱满的低音和更清晰的高音，针对您的扬声器或耳机调校。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:232
-msgid "Send the image to video calls through a virtual camera."
-msgstr ""
+msgid "Remove background noise and echo from your microphone."
+msgstr "去除麦克风中的背景噪音和回声。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:233
-msgid "Apply real-time effects, take photos, and record videos."
-msgstr ""
+msgid "Set each program's volume and output in one window."
+msgstr "在一个窗口中设置每个程序的音量和输出。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:237
-msgid "Any camera as your webcam."
-msgstr ""
+msgid "Better sound, clearer voice."
+msgstr "声音更好，人声更清晰。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:241
-msgid "Noise filter"
-msgstr ""
+msgid "Audio converter"
+msgstr "音频转换器"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:242
-msgid "Reduce noise from your microphone and audio."
-msgstr ""
+msgid "Convert audio, cut segments, and remove pauses from speech."
+msgstr "转换音频、剪切片段并去除语音中的停顿。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:245
-msgid "Reduce background noise from your microphone during calls and recordings."
-msgstr ""
+msgid "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
+msgstr "转换为 MP3、FLAC、Opus 等格式，或从视频中提取音频。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:246
-msgid "Filter playback audio as well as microphone input."
-msgstr ""
+msgid "Mark the parts to keep or remove directly on the waveform."
+msgstr "直接在波形上标记要保留或删除的部分。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:247
-msgid "Adjust the filters in a dedicated desktop app."
-msgstr ""
+msgid "Remove pauses from speech and reduce background noise."
+msgstr "去除语音中的停顿并降低背景噪音。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:251
-msgid "Less noise in your calls."
-msgstr ""
+msgid "Convert and trim your audio."
+msgstr "转换和剪辑您的音频。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:255
-msgid "Audio converter"
-msgstr ""
+msgid "Video converter"
+msgstr "视频转换器"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:256
-msgid "Convert audio, cut segments, and remove pauses from speech."
-msgstr ""
+msgid "Convert, trim, and optimize your videos."
+msgstr "转换、剪辑和优化您的视频。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:259
-msgid "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
-msgstr ""
+msgid "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
+msgstr "将整个视频队列转换为 MP4、MKV、MOV 或 WebM。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:260
-msgid "Mark the parts to keep or remove directly on the waveform."
-msgstr ""
+msgid "Trim, crop, and rotate a video, with a preview before exporting."
+msgstr "剪辑、裁剪和旋转视频，导出前可预览。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:261
-msgid "Remove pauses from speech and reduce background noise."
-msgstr ""
+msgid "Fit a video under a target size or split it into parts."
+msgstr "将视频压缩到目标大小以内，或拆分为多个部分。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:265
-msgid "Convert and trim your audio."
-msgstr ""
+msgid "Convert and trim your videos."
+msgstr "转换和剪辑您的视频。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:269
-msgid "Video converter"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:270
-msgid "Convert, trim, and optimize your videos."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:273
-msgid "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:274
-msgid "Trim, crop, and rotate a video, with a preview before exporting."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:271
+msgid "Choose your desktop layout, theme, panels, and effects."
+msgstr "选择桌面布局、主题、面板和特效。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:275
-msgid "Fit a video under a target size or split it into parts."
-msgstr ""
+msgid "Switch the desktop layout and undo the change if needed."
+msgstr "切换桌面布局，必要时可撤销更改。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:279
-msgid "Convert and trim your videos."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:276
+msgid "Choose fonts, accent colors, and icon themes."
+msgstr "选择字体、强调色和图标主题。"
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:277
+msgid "Find and install GNOME extensions without opening a browser."
+msgstr "无需打开浏览器即可查找并安装 GNOME 扩展。"
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:281
+msgid "Your GNOME, your layout."
+msgstr "您的 GNOME，您的布局。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:285
-msgid "Choose your desktop layout, theme, panels, and effects."
-msgstr ""
+msgid "General settings"
+msgstr "常规设置"
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:286
+msgid "Adjust power, performance, devices, and services in one place."
+msgstr "在一处调整电源、性能、设备和服务。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:289
-msgid "Switch the desktop layout and undo the change if needed."
-msgstr ""
+msgid "Turn common system tweaks on or off with a single switch."
+msgstr "一个开关即可开启或关闭常用的系统调整项。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:290
-msgid "Choose fonts, accent colors, and icon themes."
-msgstr ""
+msgid "Read what each option does before you change it."
+msgstr "更改前先了解每个选项的作用。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:291
-msgid "Find and install GNOME extensions without opening a browser."
-msgstr ""
+msgid "Search settings with everyday words and jump straight to them."
+msgstr "用日常词语搜索设置并直接跳转。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:295
-msgid "Your GNOME, your layout."
-msgstr ""
+msgid "System tweaks, one switch each."
+msgstr "系统调整，一项一个开关。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:299
-msgid "General settings"
-msgstr ""
+msgid "Hardware management"
+msgstr "硬件管理"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:300
-msgid "Adjust power, performance, devices, and services in one place."
-msgstr ""
+msgid "Install drivers, kernels, and Mesa versions for your hardware."
+msgstr "为您的硬件安装驱动程序、内核和 Mesa 版本。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:303
-msgid "Turn common system tweaks on or off with a single switch."
-msgstr ""
+msgid "Detect your hardware and install the drivers it needs."
+msgstr "检测您的硬件并安装所需的驱动程序。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:304
-msgid "Read what each option does before you change it."
-msgstr ""
+msgid "Install a kernel together with the modules your system already uses."
+msgstr "安装内核，并同时安装系统已在使用的模块。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:305
-msgid "Search settings with everyday words and jump straight to them."
-msgstr ""
+msgid "Switch between Mesa graphics versions, such as stable or legacy."
+msgstr "在稳定版或旧版等 Mesa 图形版本之间切换。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:309
-msgid "System tweaks, one switch each."
-msgstr ""
+msgid "Drivers and kernels for your hardware."
+msgstr "适合您硬件的驱动程序和内核。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:313
-msgid "Hardware management"
-msgstr ""
+msgid "Hardware information"
+msgstr "硬件信息"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:314
-msgid "Install drivers, kernels, and Mesa versions for your hardware."
-msgstr ""
+msgid "Get to know your computer's components."
+msgstr "了解您计算机的各个组件。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:317
-msgid "Detect your hardware and install the drivers it needs."
-msgstr ""
+msgid "Check the processor, graphics, memory, disks, and sensors in one place."
+msgstr "在一处查看处理器、显卡、内存、磁盘和传感器。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:318
-msgid "Install a kernel together with the modules your system already uses."
-msgstr ""
+msgid "Save a complete hardware report as an HTML page."
+msgstr "将完整的硬件报告保存为 HTML 页面。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:319
-msgid "Switch between Mesa graphics versions, such as stable or legacy."
-msgstr ""
+msgid "Share a report online when asking for help on a forum."
+msgstr "在论坛求助时在线分享报告。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:323
-msgid "Drivers and kernels for your hardware."
-msgstr ""
+msgid "Your hardware, in detail."
+msgstr "您的硬件，详尽呈现。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:327
-msgid "Hardware information"
-msgstr ""
+msgid "Network information"
+msgstr "网络信息"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:328
-msgid "Get to know your computer's components."
-msgstr ""
+msgid "Diagnose your connection and find devices on your network."
+msgstr "诊断网络连接并查找网络中的设备。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:331
-msgid "Check the processor, graphics, memory, disks, and sensors in one place."
-msgstr ""
+msgid "Check your connection, gateway, DNS, and internet access."
+msgstr "检查连接、网关、DNS 和互联网访问。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:332
-msgid "Save a complete hardware report as an HTML page."
-msgstr ""
+msgid "Find devices on your network and the services they offer."
+msgstr "查找网络中的设备及其提供的服务。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:333
-msgid "Share a report online when asking for help on a forum."
-msgstr ""
+msgid "Compare nearby Wi-Fi networks by signal strength."
+msgstr "按信号强度比较附近的 Wi-Fi 网络。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:337
-msgid "Your hardware, in detail."
-msgstr ""
+msgid "Understand your network."
+msgstr "了解您的网络。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:341
-msgid "Network information"
-msgstr ""
+msgid "Parental controls"
+msgstr "家长控制"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:342
-msgid "Diagnose your connection and find devices on your network."
-msgstr ""
+msgid "Set up supervised accounts for children and teenagers."
+msgstr "为儿童和青少年设置受监管账户。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:345
-msgid "Check your connection, gateway, DNS, and internet access."
-msgstr ""
+msgid "Create a supervised account or add supervision to an existing one."
+msgstr "创建受监管账户，或为现有账户添加监管。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:346
-msgid "Find devices on your network and the services they offer."
-msgstr ""
+msgid "Set allowed hours and a daily usage limit."
+msgstr "设置允许使用的时段和每日使用时长上限。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:347
-msgid "Compare nearby Wi-Fi networks by signal strength."
-msgstr ""
+msgid "Choose which apps a child can open and filter websites."
+msgstr "选择孩子可以打开的应用，并过滤网站。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:351
-msgid "Understand your network."
-msgstr ""
+msgid "Safer accounts for children."
+msgstr "更安全的儿童账户。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:355
-msgid "Parental controls"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:356
-msgid "Set up supervised accounts for children and teenagers."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:359
-msgid "Create a supervised account or add supervision to an existing one."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:357
+msgid "Build a portable AppImage from an executable."
+msgstr "从可执行文件构建便携式 AppImage。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:360
-msgid "Set allowed hours and a daily usage limit."
-msgstr ""
+msgid "Pick an executable and let it detect the app type, icon, and files."
+msgstr "选择一个可执行文件，让它自动检测应用类型、图标和文件。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:361
-msgid "Choose which apps a child can open and filter websites."
-msgstr ""
+msgid "Build in a container so the AppImage runs on more systems."
+msgstr "在容器中构建，让 AppImage 能在更多系统上运行。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:365
-msgid "Safer accounts for children."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:362
+msgid "Offer optional update notifications to the people who use your app."
+msgstr "为您应用的用户提供可选的更新通知。"
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:366
+msgid "Package apps as AppImages."
+msgstr "将应用打包为 AppImage。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:371
-msgid "Build a portable AppImage from an executable."
-msgstr ""
+msgid "Build BigCommunity and BigLinux installation images."
+msgstr "构建 BigCommunity 和 BigLinux 安装镜像。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:374
-msgid "Pick an executable and let it detect the app type, icon, and files."
-msgstr ""
+msgid "Choose the distribution, desktop edition, and kernel for the image."
+msgstr "为镜像选择发行版、桌面版本和内核。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:375
-msgid "Build in a container so the AppImage runs on more systems."
-msgstr ""
+msgid "Build the image in an isolated Docker or Podman container."
+msgstr "在隔离的 Docker 或 Podman 容器中构建镜像。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:376
-msgid "Offer optional update notifications to the people who use your app."
-msgstr ""
+msgid "Review past builds with their outcome, duration, and log."
+msgstr "查看以往的构建及其结果、耗时和日志。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:380
-msgid "Package apps as AppImages."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:381
+msgid "Your own installation image."
+msgstr "您专属的安装镜像。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:385
-msgid "Build BigCommunity and BigLinux installation images."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:388
-msgid "Choose the distribution, desktop edition, and kernel for the image."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:386
+msgid "Manage Git repositories and build Linux packages."
+msgstr "管理 Git 仓库并构建 Linux 软件包。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:389
-msgid "Build the image in an isolated Docker or Podman container."
-msgstr ""
+msgid "Review changed files and publish a commit to your branch."
+msgstr "检查已更改的文件，并向您的分支发布提交。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:390
-msgid "Review past builds with their outcome, duration, and log."
-msgstr ""
+msgid "Create, switch, and clean up branches, and open pull requests."
+msgstr "创建、切换和清理分支，并发起拉取请求。"
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:391
+msgid "Start package builds on GitHub Actions or build one from the AUR."
+msgstr "在 GitHub Actions 上启动软件包构建，或从 AUR 构建软件包。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:395
-msgid "Your own installation image."
-msgstr ""
+msgid "Git and packages, step by step."
+msgstr "Git 与软件包，一步一步来。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:400
-msgid "Manage Git repositories and build Linux packages."
-msgstr ""
+msgid "Translate gettext projects into 29 languages with AI services."
+msgstr "借助 AI 服务将 gettext 项目翻译成 29 种语言。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:403
-msgid "Review changed files and publish a commit to your branch."
-msgstr ""
+msgid "Extract a project's translatable strings into a .pot template."
+msgstr "将项目的可翻译字符串提取到 .pot 模板中。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:404
-msgid "Create, switch, and clean up branches, and open pull requests."
-msgstr ""
+msgid "Translate into 29 languages with DeepL, Gemini, Groq, and others."
+msgstr "使用 DeepL、Gemini、Groq 等翻译成 29 种语言。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:405
-msgid "Start package builds on GitHub Actions or build one from the AUR."
-msgstr ""
+msgid "Compile the translations into .mo files ready to ship."
+msgstr "将翻译编译为可直接发布的 .mo 文件。"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:409
-msgid "Git and packages, step by step."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:414
-msgid "Translate gettext projects into 29 languages with AI services."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:417
-msgid "Extract a project's translatable strings into a .pot template."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:418
-msgid "Translate into 29 languages with DeepL, Gemini, Groq, and others."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:419
-msgid "Compile the translations into .mo files ready to ship."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:423
 msgid "Translate your project with AI."
-msgstr ""
+msgstr "用 AI 翻译您的项目。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:455
+#: usr/share/comm-welcome/comm_welcome/catalog.py:441
 msgid "Blocks ads and trackers by default."
-msgstr ""
+msgstr "默认拦截广告和跟踪器。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:463
+#: usr/share/comm-welcome/comm_welcome/catalog.py:449
 msgid "Mozilla's open-source browser."
-msgstr ""
+msgstr "Mozilla 的开源浏览器。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:471
+#: usr/share/comm-welcome/comm_welcome/catalog.py:457
 msgid "Google's browser, synced with your Google account."
-msgstr ""
+msgstr "Google 的浏览器，与您的 Google 账户同步。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:480
+#: usr/share/comm-welcome/comm_welcome/catalog.py:466
 msgid "The open-source project behind Chrome."
-msgstr ""
+msgstr "Chrome 背后的开源项目。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:488
+#: usr/share/comm-welcome/comm_welcome/catalog.py:474
 msgid "Highly customizable, with built-in mail and notes."
-msgstr ""
+msgstr "高度可定制，内置邮件和笔记功能。"
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:496
+#: usr/share/comm-welcome/comm_welcome/catalog.py:482
 msgid "Comes with a built-in VPN and ad blocker."
-msgstr ""
+msgstr "内置 VPN 和广告拦截器。"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 17
 #: usr/share/comm-welcome/comm_welcome/donations.py:45
@@ -836,7 +812,7 @@ msgstr "帮助维护服务器、开发新功能并支持社区。"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:78
 msgid "Monthly support"
-msgstr ""
+msgstr "每月支持"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 71
 #: usr/share/comm-welcome/comm_welcome/donations.py:81
@@ -846,15 +822,15 @@ msgstr "每月支持。请在浏览器中继续访问 Patreon。"
 #: usr/share/comm-welcome/comm_welcome/donations.py:83
 #: usr/share/comm-welcome/comm_welcome/help_page.py:327
 msgid "Support on Patreon"
-msgstr ""
+msgstr "在 Patreon 上支持"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:92
 msgid "One-time donation"
-msgstr ""
+msgstr "一次性捐赠"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:99
 msgid "Email key"
-msgstr ""
+msgstr "电子邮件密钥"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 32
 #: usr/share/comm-welcome/comm_welcome/donations.py:101
@@ -873,7 +849,7 @@ msgstr "将此密钥粘贴到银行应用中并选择金额。"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:109
 msgid "TRC20 network"
-msgstr ""
+msgstr "TRC20 网络"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 46
 #: usr/share/comm-welcome/comm_welcome/donations.py:111
@@ -887,7 +863,7 @@ msgstr "已复制 USDT 地址"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:119
 msgid "BTC network"
-msgstr ""
+msgstr "BTC 网络"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 53
 #: usr/share/comm-welcome/comm_welcome/donations.py:121
@@ -913,25 +889,27 @@ msgstr "在 Telegram 中继续。"
 #: usr/share/comm-welcome/comm_welcome/help_page.py:51
 #: usr/share/comm-welcome/comm_welcome/help_page.py:151
 msgid "Inside BigCommunity"
-msgstr ""
+msgstr "深入 BigCommunity"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:52
 msgid ""
 "What runs beneath\n"
 "your desktop."
 msgstr ""
+"您的桌面之下\n"
+"运行着什么。"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:57
 msgid "Every number here was read from this computer, just now."
-msgstr ""
+msgstr "这里的每个数字都是刚刚从这台计算机读取的。"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:119
 msgid "Technical detail"
-msgstr ""
+msgstr "技术细节"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:126
 msgid "On this computer"
-msgstr ""
+msgstr "在这台计算机上"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 60
 #: usr/share/comm-welcome/comm_welcome/help_page.py:333
@@ -946,11 +924,11 @@ msgstr "帮助"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:348
 msgid "Questions, community, and ways to support the project."
-msgstr ""
+msgstr "问题解答、社区以及支持项目的方式。"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:354
 msgid "Talk to the community"
-msgstr ""
+msgstr "与社区交流"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 192
 #: usr/share/comm-welcome/comm_welcome/help_page.py:358
@@ -959,7 +937,7 @@ msgstr "BigCommunity 网站"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:359
 msgid "News, releases, and the project's history."
-msgstr ""
+msgstr "新闻、版本发布和项目历史。"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 198
 #: usr/share/comm-welcome/comm_welcome/help_page.py:365
@@ -978,19 +956,19 @@ msgstr "在论坛提问"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:373
 msgid "Support, tips, and news for both editions in one place."
-msgstr ""
+msgstr "两个版本的支持、技巧和新闻，尽在一处。"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:381
 msgid "Links open in your browser and need internet access."
-msgstr ""
+msgstr "链接将在浏览器中打开，需要访问互联网。"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:400
 msgid "When asking for help"
-msgstr ""
+msgstr "求助时"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:403
 msgid "A hardware or network report answers most first questions."
-msgstr ""
+msgstr "一份硬件或网络报告就能回答大多数初步问题。"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 243
 #: usr/share/comm-welcome/comm_welcome/help_page.py:411
@@ -1007,204 +985,204 @@ msgstr "探索您的桌面和应用程序"
 msgid "welcome;getting started;community;browser;"
 msgstr "欢迎;开始使用;社区;浏览器;"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:42
+#: usr/share/comm-welcome/comm_welcome/insights.py:47
 #, python-brace-format
-msgid "Running {kernel}. linux-big is available in the community repository."
-msgstr ""
+msgid "Running {kernel}. linux-big is available in the BigLinux repository."
+msgstr "正在运行 {kernel}。linux-big 可从 BigLinux 软件仓库获取。"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:57
+#: usr/share/comm-welcome/comm_welcome/insights.py:66
 msgid "You are running a snapshot right now."
-msgstr ""
+msgstr "您当前正在运行一个快照。"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:62
+#: usr/share/comm-welcome/comm_welcome/insights.py:71
 #, python-brace-format
 msgid "{count} snapshots in the boot menu; latest {date}"
-msgstr ""
+msgstr "启动菜单中有 {count} 个快照；最新为 {date}"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:83
+#: usr/share/comm-welcome/comm_welcome/insights.py:92
 #, python-brace-format
 msgid "{size} of compressed memory, unused right now"
-msgstr ""
+msgstr "{size} 压缩内存，当前未使用"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:86
+#: usr/share/comm-welcome/comm_welcome/insights.py:95
 #, python-brace-format
 msgid "{original} kept in {compressed} of RAM"
-msgstr ""
+msgstr "{original} 数据存放在 {compressed} 内存中"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:100
+#: usr/share/comm-welcome/comm_welcome/insights.py:109
 #, python-brace-format
 msgid "NVIDIA driver {version} loaded"
-msgstr ""
+msgstr "已加载 NVIDIA 驱动程序 {version}"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:134
+#: usr/share/comm-welcome/comm_welcome/insights.py:143
 #, python-brace-format
 msgid "{count} BigCommunity extensions installed"
-msgstr ""
+msgstr "已安装 {count} 个 BigCommunity 扩展"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:135
+#: usr/share/comm-welcome/comm_welcome/insights.py:144
 #, python-brace-format
 msgid "{active} of {count} BigCommunity extensions active"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:145
-msgid "linux-big, with BORE active"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:146
-msgid "linux-big in use"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:147
-msgid "kernel in use"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
-msgid "now"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
-msgid "you are running a snapshot"
-msgstr ""
+msgstr "{count} 个 BigCommunity 扩展中有 {active} 个已启用"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:154
+msgid "linux-big, with BORE active"
+msgstr "linux-big，已启用 BORE"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:155
+msgid "linux-big in use"
+msgstr "正在使用 linux-big"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:156
+msgid "kernel in use"
+msgstr "正在使用的内核"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
+msgid "now"
+msgstr "现在"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
+msgid "you are running a snapshot"
+msgstr "您正在运行快照"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:163
 msgid "snapshots ready in the boot menu"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:167
-msgid "compression on the system disk"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:168
-msgid "file system of the system disk"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:174
-msgid "how much zram is compressing now"
-msgstr ""
+msgstr "启动菜单中可用的快照"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:176
+msgid "compression on the system disk"
+msgstr "系统磁盘的压缩方式"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:177
+msgid "file system of the system disk"
+msgstr "系统磁盘的文件系统"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:183
+msgid "how much zram is compressing now"
+msgstr "zram 当前的压缩比"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:185
 msgid "of compressed memory available"
-msgstr ""
+msgstr "可用压缩内存"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:182
+#: usr/share/comm-welcome/comm_welcome/insights.py:191
 msgid "network congestion control"
-msgstr ""
+msgstr "网络拥塞控制"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:184
+#: usr/share/comm-welcome/comm_welcome/insights.py:193
 msgid "disk scheduler"
-msgstr ""
+msgstr "磁盘调度器"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:189
+#: usr/share/comm-welcome/comm_welcome/insights.py:198
 msgid "NVIDIA driver loaded"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:199
-msgid "BigLinux and BigCommunity repositories"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:207
-msgid "BigCommunity extensions installed"
-msgstr ""
+msgstr "已加载 NVIDIA 驱动程序"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:208
-msgid "BigCommunity extensions active"
-msgstr ""
+msgid "BigLinux and BigCommunity repositories"
+msgstr "BigLinux 和 BigCommunity 软件仓库"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:214
-msgid "Kernel"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:215
-msgid "A kernel built by the community"
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/insights.py:216
+msgid "BigCommunity extensions installed"
+msgstr "已安装的 BigCommunity 扩展"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:217
-msgid "linux-big is BigCommunity's own kernel. Its BORE scheduler favors what you are interacting with over long background jobs, and it is compiled with Clang and link-time optimization. It installs next to the standard kernel, which stays in the boot menu as a fallback."
-msgstr ""
+msgid "BigCommunity extensions active"
+msgstr "BigCommunity 扩展已启用"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:229
+#: usr/share/comm-welcome/comm_welcome/insights.py:223
+msgid "Kernel"
+msgstr "内核"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:224
+msgid "The BigLinux kernel"
+msgstr "BigLinux 内核"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:226
+msgid "linux-big is the BigLinux kernel: the kernel.org sources with Manjaro's configuration, plus what only the build can add. It finds a free CPU faster, keeps the desktop in memory when RAM runs short, is compiled with Clang and link-time optimization and carries BigLinux's fixes for Intel graphics. It installs next to your current kernel, each with its own boot menu entry."
+msgstr "linux-big 是 BigLinux 的内核：采用 kernel.org 源代码和 Manjaro 的配置，并加入只有在构建时才能添加的改进。它能更快地找到空闲 CPU，在内存不足时将桌面保留在内存中，使用 Clang 和链接时优化编译，并包含 BigLinux 针对 Intel 显卡的修复。它与您当前的内核并存安装，每个内核在启动菜单中都有各自的条目。"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:240
 msgid "Snapshots"
-msgstr ""
+msgstr "快照"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:230
+#: usr/share/comm-welcome/comm_welcome/insights.py:241
 msgid "Go back in time from the boot menu"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:232
-msgid "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
-msgstr ""
+msgstr "从启动菜单回到过去"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:243
+msgid "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
+msgstr "Timeshift 每天保存系统快照，每个快照都会出现在启动菜单中。如果更新出了问题，可以按之前的状态启动计算机；随后，一个助手会提示您将系统永久恢复到该状态。"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:254
 msgid "Compression"
-msgstr ""
+msgstr "压缩"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:244
+#: usr/share/comm-welcome/comm_welcome/insights.py:255
 msgid "Files compressed as they are written"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:246
-msgid "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:256
-msgid "Memory"
-msgstr ""
+msgstr "文件在写入时即被压缩"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:257
-msgid "More room in the same memory"
-msgstr ""
+msgid "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
+msgstr "系统分区使用带 zstd 压缩的 Btrfs。文件占用的空间更少，SSD 的写入量也更少，且无需任何配置。"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:259
-msgid "There is no swap partition. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. A swapfile on Btrfs covers overflow and hibernation."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/insights.py:267
+msgid "Memory"
+msgstr "内存"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:268
+msgid "More room in the same memory"
+msgstr "同样的内存，更多的空间"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:270
+msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk as needed, and the extra ones are removed once the pressure is gone. Hibernation makes its own file when it starts."
+msgstr "无需交换分区。内存不足时，页面会先通过 zram 在内存中压缩，这比写入磁盘快得多。当 zram 不够用时，会按需在磁盘上添加交换文件，内存压力缓解后多余的文件会被删除。休眠在开始时会创建自己的文件。"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:283
 msgid "Tuning"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:271
-msgid "Tuned for each disk and connection"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:273
-msgid "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
-msgstr ""
+msgstr "调优"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:284
+msgid "Tuned for each disk and connection"
+msgstr "为每块磁盘和每个连接量身调优"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:286
+msgid "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
+msgstr "小巧的 BigLinux 软件包会自动调整系统：每块磁盘都会获得合适的 I/O 调度器，网络则使用 BBR 拥塞控制算法。它们都是普通软件包，您可以查看或删除。"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:297
 msgid "Drivers"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:285
-msgid "Graphics drivers that follow the kernel"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:287
-msgid "Big Driver Manager installs the graphics drivers your hardware needs. For BigCommunity kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
-msgstr ""
+msgstr "驱动程序"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:298
+msgid "Graphics drivers that follow the kernel"
+msgstr "紧跟内核的显卡驱动程序"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:300
+msgid "Big Driver Manager installs the graphics drivers your hardware needs. For linux-big kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
+msgstr "Big Driver Manager 会安装您的硬件所需的显卡驱动程序。对于 linux-big 内核，NVIDIA 模块是预编译的并与其内核绑定，因此更新会等待对应的驱动程序，而不会让您失去图形界面。"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:311
 msgid "Software"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:299
-msgid "More software, no extra setup"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:301
-msgid "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
-msgstr ""
+msgstr "软件"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:312
+msgid "More software, no extra setup"
+msgstr "更多软件，无需额外设置"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:314
+msgid "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
+msgstr "除了 Arch 和 Manjaro 软件仓库，您还可以使用 BigLinux 和 BigCommunity 软件仓库。“软件”应用还可以使用 Flathub 和 AUR，Big Pkg Installer 则可以转换 .deb 和 .rpm 软件包。"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:325
 msgid "Desktop"
-msgstr ""
+msgstr "桌面"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:313
+#: usr/share/comm-welcome/comm_welcome/insights.py:326
 msgid "GNOME, curated and ready"
-msgstr ""
+msgstr "精心打磨、开箱即用的 GNOME"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:315
+#: usr/share/comm-welcome/comm_welcome/insights.py:328
 msgid "Big Gnome Center switches between complete desktop layouts in one click. The dock, panel, menu, glass effect, screenshots and clipboard history are BigCommunity's own extensions rather than third-party ones."
-msgstr ""
+msgstr "Big Gnome Center 只需一次点击即可切换完整的桌面布局。程序坞、面板、菜单、玻璃效果、截图和剪贴板历史都是 BigCommunity 自有的扩展，而非第三方扩展。"
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 108
 #: usr/share/comm-welcome/comm_welcome/installer.py:105
@@ -1223,7 +1201,7 @@ msgstr "正在进行另一项软件包操作。完成后请重试。"
 
 #: usr/share/comm-welcome/comm_welcome/installer.py:113
 msgid "Browser installation requires Pamac. Open Software to install a browser."
-msgstr ""
+msgstr "安装浏览器需要 Pamac。请打开“软件”来安装浏览器。"
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 171
 #: usr/share/comm-welcome/comm_welcome/installer.py:135
@@ -1233,7 +1211,7 @@ msgstr "此安装需要进一步审核。请打开“软件”以继续。"
 #: usr/share/comm-welcome/comm_welcome/installer.py:140
 #, python-brace-format
 msgid "Continue in the Pamac window to install {browser}."
-msgstr ""
+msgstr "请在 Pamac 窗口中继续安装 {browser}。"
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 143
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 207
@@ -1250,51 +1228,53 @@ msgstr "已安装 {browser}。"
 
 #: usr/share/comm-welcome/comm_welcome/installer.py:168
 msgid "The installation was canceled or did not finish."
-msgstr ""
+msgstr "安装已取消或未完成。"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:17
 msgid "Built into GNOME. Press Print Screen."
-msgstr ""
+msgstr "GNOME 内置。按 Print Screen 键。"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:18
 msgid "GNOME extension, currently disabled."
-msgstr ""
+msgstr "GNOME 扩展，当前已禁用。"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:19
 msgid "Not installed. See the project."
-msgstr ""
+msgstr "未安装。请查看项目。"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:51
 #: usr/share/comm-welcome/comm_welcome/pages.py:54
 #, python-brace-format
 msgid "Meet {app}"
-msgstr ""
+msgstr "认识 {app}"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:106
 msgid "GNOME. Made by a community."
-msgstr ""
+msgstr "GNOME。由社区打造。"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:108
 msgid ""
 "Make yourself\n"
 "at home."
 msgstr ""
+"把这里\n"
+"当成自己家。"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:111
 msgid "A GNOME desktop with the community's apps close at hand."
-msgstr ""
+msgstr "社区应用触手可及的 GNOME 桌面。"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:118
 msgid "Personalize your desktop"
-msgstr ""
+msgstr "个性化您的桌面"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:135
 msgid "Made by the community, ready to use."
-msgstr ""
+msgstr "由社区打造，开箱即用。"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:138
 msgid "Explore all apps"
-msgstr ""
+msgstr "浏览全部应用"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 119
 #: usr/share/comm-welcome/comm_welcome/pages.py:152
@@ -1313,7 +1293,7 @@ msgstr "无法保存您的偏好设置。"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:184
 msgid "Tools from BigLinux and BigCommunity. Open any of them to see what it does."
-msgstr ""
+msgstr "来自 BigLinux 和 BigCommunity 的工具。打开任意一个，看看它能做什么。"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 176
 #: usr/share/comm-welcome/comm_welcome/pages.py:203
@@ -1368,7 +1348,7 @@ msgstr "主菜单"
 
 #: usr/share/comm-welcome/comm_welcome/window.py:65
 msgid "Inside"
-msgstr ""
+msgstr "深入了解"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 59
 #: usr/share/comm-welcome/comm_welcome/window.py:66
@@ -1382,11 +1362,11 @@ msgstr "浏览器"
 
 #: usr/share/comm-welcome/comm_welcome/window.py:85
 msgid "What runs beneath your desktop."
-msgstr ""
+msgstr "您的桌面之下运行着什么。"
 
 #: usr/share/comm-welcome/comm_welcome/window.py:98
 msgid "Make yourself at home."
-msgstr ""
+msgstr "把这里当成自己家。"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 86
 #: usr/share/comm-welcome/comm_welcome/window.py:110

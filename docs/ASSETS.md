@@ -33,6 +33,9 @@
 - `assets/langforge.svg`: official LangForge icon, copied unchanged from
   `usr/share/icons/hicolor/scalable/apps/langforge.svg` in
   github.com/big-comm/LangForge. MIT. Shown only while the app is not installed.
+- `assets/build-iso.svg`, `assets/gitrepo.svg`: official Build ISO and GitRepo
+  icons, copied unchanged from `usr/share/icons/hicolor/scalable/apps/` in
+  github.com/big-comm/gitrepo. MIT. Shown only while the app is not installed.
 - `assets/telegram-symbolic.svg`: original paper-plane glyph, MIT.
 - `assets/heart-symbolic.svg`: original donation glyph, MIT.
 - `assets/{pix,usdt,bitcoin}-symbolic.svg`: original payment glyphs, MIT.

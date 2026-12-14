@@ -70,7 +70,7 @@ def test_wallpaper_introduction_respects_supported_desktop(monkeypatch, desktop)
     assert ("org.communitybig.ashywall.desktop" in featured) == (desktop == "gnome")
     assert "com.bigcommunity.ashypass.desktop" in featured
     assert "com.biglinux.Iris.desktop" in featured
-    assert "br.com.biglinux.microphone.desktop" in featured
+    assert "com.bigcommunity.BigSound.desktop" in featured
 
 
 def test_catalog_keeps_uninstalled_project_introductions(monkeypatch):

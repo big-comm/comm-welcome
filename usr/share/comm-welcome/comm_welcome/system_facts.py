@@ -7,6 +7,7 @@ from pathlib import Path
 
 PROC = Path("/proc")
 SYS_BLOCK = Path("/sys/block")
+SCHED_EXT_OPS = Path("/sys/kernel/sched_ext/root/ops")
 
 
 def kernel_release() -> str:
@@ -103,6 +104,16 @@ def running_kernel_package() -> str:
 
 def kernel_switch(name: str) -> bool:
     return _read(PROC / "sys/kernel" / name) == "1"
+
+
+def vm_switch(name: str) -> bool:
+    return _read(PROC / "sys/vm" / name) == "1"
+
+
+def sched_ext_scheduler() -> str:
+    """Loaded sched_ext scheduler as scx_<name>; ops reads like cosmos_1.1.8_x86_64_..."""
+    ops = _read(SCHED_EXT_OPS)
+    return f"scx_{ops.split('_', 1)[0]}" if ops else ""
 
 
 def zram_usage() -> tuple[int, int]:

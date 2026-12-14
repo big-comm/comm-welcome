@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: comm-welcome 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/big-comm/comm-welcome/issues\n"
-"POT-Creation-Date: 2026-10-28 20:37-0300\n"
+"POT-Creation-Date: 2026-12-14 15:53-0300\n"
 "PO-Revision-Date: 2026-09-16 23:49-0300\n"
 "Last-Translator: BigCommunity contributors\n"
 "Language-Team: hr <https://github.com/big-comm/comm-welcome>\n"
@@ -18,31 +18,31 @@ msgstr ""
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:10
 msgid "Owl in low light"
-msgstr ""
+msgstr "Sova u polumraku"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:11
 msgid "Feather"
-msgstr ""
+msgstr "Pero"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:12
 msgid "Aurora"
-msgstr ""
+msgstr "Polarna svjetlost"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:49
 msgid "What you can do"
-msgstr ""
+msgstr "Što možete raditi"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:101
 msgid "Big Shot is part of GNOME's screenshot tool. Press Print Screen to use it."
-msgstr ""
+msgstr "Big Shot je dio GNOME-ova alata za snimke zaslona. Pritisnite Print Screen da biste ga koristili."
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:104
 msgid "Big Shot is installed as a GNOME extension, but it is disabled. Enable it in Extensions, then press Print Screen."
-msgstr ""
+msgstr "Big Shot je instaliran kao GNOME proširenje, ali je onemogućen. Omogućite ga u aplikaciji Proširenja, a zatim pritisnite Print Screen."
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:112
 msgid "This app is not installed. Its project page explains how to get it."
-msgstr ""
+msgstr "Ova aplikacija nije instalirana. Na stranici projekta objašnjeno je kako je nabaviti."
 
 # File: usr/share/comm-welcome/comm_welcome/widgets.py, line: 137
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:137
@@ -54,12 +54,12 @@ msgstr "Otvorite {app}"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:140
 msgid "Open Extensions"
-msgstr ""
+msgstr "Otvorite Proširenja"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:142
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:148
 msgid "View project"
-msgstr ""
+msgstr "Stranica projekta"
 
 # File: usr/share/comm-welcome/comm_welcome/browser_page.py, line: 17
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:37
@@ -93,7 +93,7 @@ msgstr "Otvorite Softver"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:116
 msgid "Your default browser"
-msgstr ""
+msgstr "Vaš zadani preglednik"
 
 # #-#-#-#-#  comm-welcome.pot (comm-welcome)  #-#-#-#-#
 #
@@ -121,44 +121,44 @@ msgstr "Instaliran"
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:162
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:257
 msgid "Install"
-msgstr ""
+msgstr "Instalirajte"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:164
 #, python-brace-format
 msgid "Install {app}"
-msgstr ""
+msgstr "Instalirajte {app}"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:168
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:258
 msgid "Install from the AUR"
-msgstr ""
+msgstr "Instalirajte iz AUR-a"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:171
 #, python-brace-format
 msgid "Install {app} from the AUR"
-msgstr ""
+msgstr "Instalirajte {app} iz AUR-a"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:174
 msgid "Find in Software"
-msgstr ""
+msgstr "Pronađite u Softveru"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:182
 #, python-brace-format
 msgid "Install {app} from the AUR?"
-msgstr ""
+msgstr "Instalirati {app} iz AUR-a?"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:184
 #, python-brace-format
 msgid "{app} is not in the official repositories. Pamac will download the build recipe from the AUR, maintained by the Arch community rather than by BigCommunity, and build the package on this computer. Pamac shows the recipe and asks for your password before installing."
-msgstr ""
+msgstr "{app} nije u službenim repozitorijima. Pamac će preuzeti recept za izgradnju iz AUR-a, koji održava zajednica Arch, a ne BigCommunity, i izgraditi paket na ovom računalu. Prije instalacije Pamac prikazuje recept i traži vašu lozinku."
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:191
 msgid "Cancel"
-msgstr ""
+msgstr "Odustanite"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:192
 msgid "Continue in Pamac"
-msgstr ""
+msgstr "Nastavite u aplikaciji Pamac"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 137
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:212
@@ -179,15 +179,15 @@ msgstr "{browser} je sada vaš zadani preglednik."
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:249
 msgid "Available in the official repositories"
-msgstr ""
+msgstr "Dostupno u službenim repozitorijima"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:251
 msgid "Available in the AUR, built by Pamac on this computer"
-msgstr ""
+msgstr "Dostupno u AUR-u, Pamac ga izgrađuje na ovom računalu"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:253
 msgid "Not in the official repositories; Software can search the AUR"
-msgstr ""
+msgstr "Nije u službenim repozitorijima; aplikacija Softver može pretraživati AUR"
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 114
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:255
@@ -203,239 +203,239 @@ msgstr "Pokušajte ponovno"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Everyday"
-msgstr ""
+msgstr "Svakodnevno"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Audio and video"
-msgstr ""
+msgstr "Zvuk i video"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "System and family"
-msgstr ""
+msgstr "Sustav i obitelj"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Development"
-msgstr ""
+msgstr "Razvoj"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:38
 msgid "Generate passwords and organize them in an encrypted vault."
-msgstr ""
+msgstr "Generirajte lozinke i organizirajte ih u šifriranom trezoru."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:41
 msgid "Create passwords and passphrases without leaving the desktop."
-msgstr ""
+msgstr "Stvarajte lozinke i pristupne fraze bez napuštanja radne površine."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:42
 msgid "Keep accounts organized with categories, favorites, and search."
-msgstr ""
+msgstr "Držite račune organiziranima uz kategorije, favorite i pretraživanje."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:43
 msgid "Bring existing passwords with the import tools."
-msgstr ""
+msgstr "Prenesite postojeće lozinke pomoću alata za uvoz."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:47
 msgid "Your passwords, encrypted."
-msgstr ""
+msgstr "Vaše lozinke, šifrirane."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:52
 msgid "View, convert, and resize images, individually or in batches."
-msgstr ""
+msgstr "Pregledavajte, pretvarajte i mijenjajte veličinu slika pojedinačno ili skupno."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:55
 msgid "Browse a folder of photos with zoom and a slideshow."
-msgstr ""
+msgstr "Pregledavajte mapu s fotografijama uz zumiranje i dijaprojekciju."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:56
 msgid "Convert formats and resize several images in one operation."
-msgstr ""
+msgstr "Pretvarajte formate i mijenjajte veličinu više slika u jednoj radnji."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:57
 msgid "Access image tools from your file manager."
-msgstr ""
+msgstr "Pristupite alatima za slike iz upravitelja datoteka."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:61
 msgid "View and convert images."
-msgstr ""
+msgstr "Pregled i pretvorba slika."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:66
 msgid "Find wallpapers and give your desktop a personal touch."
-msgstr ""
+msgstr "Pronađite pozadine i dajte radnoj površini osobni pečat."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:70
 msgid "Preview system wallpapers and images from folders you choose."
-msgstr ""
+msgstr "Pregledajte pozadine sustava i slike iz mapa koje odaberete."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:71
 msgid "Organize favorites and collections without duplicating your images."
-msgstr ""
+msgstr "Organizirajte favorite i zbirke bez dupliciranja slika."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:72
 msgid "Choose wallpapers for light and dark styles, or rotate them automatically."
-msgstr ""
+msgstr "Odaberite pozadine za svijetli i tamni stil ili ih automatski izmjenjujte."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:75
 msgid "Wallpapers to your taste."
-msgstr ""
+msgstr "Pozadine po vašem ukusu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:80
 msgid "Use your favorite websites as apps."
-msgstr ""
+msgstr "Koristite omiljene web-stranice kao aplikacije."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:83
 msgid "Give a website its own window and application launcher."
-msgstr ""
+msgstr "Dajte web-stranici vlastiti prozor i pokretač aplikacije."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:84
 msgid "Choose which installed browser opens each web app."
-msgstr ""
+msgstr "Odaberite koji instalirani preglednik otvara svaku web-aplikaciju."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:85
 msgid "Organize your web apps with categories and search."
-msgstr ""
+msgstr "Organizirajte web-aplikacije uz kategorije i pretraživanje."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:89
 msgid "Favorite websites as apps."
-msgstr ""
+msgstr "Omiljene web-stranice kao aplikacije."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:94
 msgid "Make scanned documents searchable and copyable."
-msgstr ""
+msgstr "Omogućite pretraživanje i kopiranje teksta u skeniranim dokumentima."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:97
 msgid "Add searchable, copyable text to scanned PDFs and keep the original pages."
-msgstr ""
+msgstr "Dodajte tekst koji se može pretraživati i kopirati u skenirane PDF-ove i zadržite izvorne stranice."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:98
 msgid "Export the recognized text as plain text, Markdown, or ODT."
-msgstr ""
+msgstr "Izvezite prepoznati tekst kao običan tekst, Markdown ili ODT."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:99
 msgid "Reorder, rotate, merge, split, and compress pages in the PDF editor."
-msgstr ""
+msgstr "Mijenjajte redoslijed, zakrećite, spajajte, dijelite i sažimajte stranice u PDF uređivaču."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:103
 msgid "Searchable text in scanned PDFs."
-msgstr ""
+msgstr "Pretraživ tekst u skeniranim PDF-ovima."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:108
 msgid "Extract editable text from images and screenshots."
-msgstr ""
+msgstr "Izdvojite tekst koji se može uređivati iz slika i snimki zaslona."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:111
 msgid "Open an image, drop it on the window, or paste it from the clipboard."
-msgstr ""
+msgstr "Otvorite sliku, ispustite je na prozor ili je zalijepite iz međuspremnika."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:112
 msgid "Capture a region of the screen and read the text in it."
-msgstr ""
+msgstr "Snimite područje zaslona i pročitajte tekst u njemu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:113
 msgid "Edit the recognized text and copy it to the clipboard."
-msgstr ""
+msgstr "Uredite prepoznati tekst i kopirajte ga u međuspremnik."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:117
 msgid "Copy the text from any image."
-msgstr ""
+msgstr "Kopirajte tekst s bilo koje slike."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:122
 msgid "Use a terminal that saves and organizes your local and SSH sessions."
-msgstr ""
+msgstr "Koristite terminal koji sprema i organizira vaše lokalne i SSH sesije."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:125
 msgid "Save local and SSH sessions and organize them in folders."
-msgstr ""
+msgstr "Spremajte lokalne i SSH sesije i organizirajte ih u mape."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:126
 msgid "Split the window into panes and group tabs by color."
-msgstr ""
+msgstr "Podijelite prozor na okna i grupirajte kartice po boji."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:127
 msgid "See command output colored automatically, without changing your shell."
-msgstr ""
+msgstr "Izlaz naredbi automatski se boji, bez mijenjanja vaše ljuske."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:131
 msgid "Your terminal sessions, organized."
-msgstr ""
+msgstr "Vaše terminalske sesije, organizirane."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:137
 msgid "Play a falling-block puzzle themed on Linux distributions."
-msgstr ""
+msgstr "Igrajte slagalicu s padajućim blokovima na temu Linux distribucija."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:140
 msgid "Stack pieces themed after seven Linux distributions."
-msgstr ""
+msgstr "Slažite dijelove inspirirane sa sedam Linux distribucija."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:141
 msgid "Clear lines to charge the BigLinux power, then release it with Space."
-msgstr ""
+msgstr "Brišite redove da biste napunili snagu BigLinux, a zatim je oslobodite razmaknicom."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:142
 msgid "Hold a piece for later and chase your top five scores."
-msgstr ""
+msgstr "Zadržite dio za kasnije i borite se za pet najboljih rezultata."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:146
 msgid "A block puzzle with Linux pieces."
-msgstr ""
+msgstr "Slagalica s Linux dijelovima."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:151
 msgid "Play your music, internet radio, and podcasts."
-msgstr ""
+msgstr "Reproducirajte glazbu, internetski radio i podcaste."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:154
 msgid "Play MP3, FLAC, Ogg, Opus, AAC, and WAV from a library with playlists."
-msgstr ""
+msgstr "Reproducirajte MP3, FLAC, Ogg, Opus, AAC i WAV iz fonoteke s popisima za reprodukciju."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:155
 msgid "Listen to internet radio and podcasts, with song lyrics on screen."
-msgstr ""
+msgstr "Slušajte internetski radio i podcaste uz tekstove pjesama na zaslonu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:156
 msgid "Control playback with the media keys and from the desktop."
-msgstr ""
+msgstr "Upravljajte reprodukcijom multimedijskim tipkama i s radne površine."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:160
 msgid "Your music, radio, and podcasts."
-msgstr ""
+msgstr "Vaša glazba, radio i podcasti."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:165
 msgid "Watch videos with hardware-accelerated playback."
-msgstr ""
+msgstr "Gledajte videozapise uz hardverski ubrzanu reprodukciju."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:168
 msgid "Play MP4, MKV, WebM, MOV, and AVI files."
-msgstr ""
+msgstr "Reproducirajte datoteke MP4, MKV, WebM, MOV i AVI."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:169
 msgid "Decode video on the graphics card with VA-API, VDPAU, or NVDEC."
-msgstr ""
+msgstr "Dekodirajte video na grafičkoj kartici pomoću VA-API, VDPAU ili NVDEC."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:170
 msgid "Choose subtitle tracks and control playback with the media keys."
-msgstr ""
+msgstr "Odaberite zapise titlova i upravljajte reprodukcijom multimedijskim tipkama."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:174
 msgid "Smooth video, decoded by your graphics card."
-msgstr ""
+msgstr "Gladak video koji dekodira vaša grafička kartica."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:179
 msgid "Watch the IPTV playlists you already have, from M3U or Xtream Codes."
-msgstr ""
+msgstr "Gledajte IPTV popise koje već imate, iz M3U ili Xtream Codes."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:182
 msgid "Browse live channels by category, with favorites and what is on now."
-msgstr ""
+msgstr "Pregledavajte kanale uživo po kategorijama, s favoritima i trenutačnim programom."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:183
 msgid "Follow the program guide and resume movies and series where you left off."
-msgstr ""
+msgstr "Pratite TV vodič i nastavite filmove i serije ondje gdje ste stali."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:184
 msgid "Record and watch in picture-in-picture, with hardware decoding."
-msgstr ""
+msgstr "Snimajte i gledajte u načinu slike u slici, uz hardversko dekodiranje."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:188
 msgid "Your own IPTV lists, organized."
-msgstr ""
+msgstr "Vaši IPTV popisi, organizirani."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:193
 msgid "Share your screen with a TV, projector or Chromecast."
@@ -443,379 +443,355 @@ msgstr "Dijelite svoj zaslon s TV-om, projektorom ili Chromecastom."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:200
 msgid "Annotate and record from GNOME's own screenshot tool."
-msgstr ""
+msgstr "Dodajte bilješke i snimajte izravno u GNOME-ovu alatu za snimke zaslona."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:203
 msgid "Capture an area, a window, or the entire screen."
-msgstr ""
+msgstr "Snimite područje, prozor ili cijeli zaslon."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:204
 msgid "Add arrows, text, and highlights to explain what is on screen."
-msgstr ""
+msgstr "Dodajte strelice, tekst i isticanja da biste objasnili što je na zaslonu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:205
 msgid "Record the screen with microphone or desktop audio."
-msgstr ""
+msgstr "Snimajte zaslon sa zvukom mikrofona ili radne površine."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:209
 msgid "Capture, annotate, and record."
-msgstr ""
+msgstr "Snimke zaslona, bilješke i snimanje."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:214
 msgid "Record and edit voice notes on your computer."
-msgstr ""
+msgstr "Snimajte i uređujte glasovne bilješke na računalu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:217
 msgid "Record from the microphone and pause or resume at any time."
-msgstr ""
+msgstr "Snimajte s mikrofona te pauzirajte ili nastavite u bilo kojem trenutku."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:218
 msgid "Trim, merge, or change the speed and pitch of a recording."
-msgstr ""
+msgstr "Skraćujte, spajajte ili mijenjajte brzinu i visinu tona snimke."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:219
 msgid "Export recordings as WAV, MP3, Opus, or FLAC."
-msgstr ""
+msgstr "Izvezite snimke kao WAV, MP3, Opus ili FLAC."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:223
 msgid "Voice notes, recorded locally."
-msgstr ""
+msgstr "Glasovne bilješke, snimljene lokalno."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:228
-msgid "Use a phone, USB camera, or DSLR as a webcam."
-msgstr ""
+msgid "Fuller sound on any speaker, and a microphone without noise."
+msgstr "Puniji zvuk na svakom zvučniku i mikrofon bez šuma."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:231
-msgid "Connect a phone through the browser, Wi-Fi, USB, or AirPlay."
-msgstr ""
+msgid "Fuller bass and clearer treble, tuned to your speakers or headphones."
+msgstr "Puniji basovi i jasniji visoki tonovi, prilagođeni vašim zvučnicima ili slušalicama."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:232
-msgid "Send the image to video calls through a virtual camera."
-msgstr ""
+msgid "Remove background noise and echo from your microphone."
+msgstr "Uklonite pozadinsku buku i jeku iz mikrofona."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:233
-msgid "Apply real-time effects, take photos, and record videos."
-msgstr ""
+msgid "Set each program's volume and output in one window."
+msgstr "Postavite glasnoću i izlaz svakog programa u jednom prozoru."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:237
-msgid "Any camera as your webcam."
-msgstr ""
+msgid "Better sound, clearer voice."
+msgstr "Bolji zvuk, jasniji glas."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:241
-msgid "Noise filter"
-msgstr ""
+msgid "Audio converter"
+msgstr "Pretvarač zvuka"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:242
-msgid "Reduce noise from your microphone and audio."
-msgstr ""
+msgid "Convert audio, cut segments, and remove pauses from speech."
+msgstr "Pretvarajte zvuk, izrežite dijelove i uklonite stanke iz govora."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:245
-msgid "Reduce background noise from your microphone during calls and recordings."
-msgstr ""
+msgid "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
+msgstr "Pretvorite u MP3, FLAC, Opus i druge formate ili izdvojite zvuk iz videozapisa."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:246
-msgid "Filter playback audio as well as microphone input."
-msgstr ""
+msgid "Mark the parts to keep or remove directly on the waveform."
+msgstr "Označite dijelove za zadržavanje ili uklanjanje izravno na valnom obliku."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:247
-msgid "Adjust the filters in a dedicated desktop app."
-msgstr ""
+msgid "Remove pauses from speech and reduce background noise."
+msgstr "Uklonite stanke iz govora i smanjite pozadinsku buku."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:251
-msgid "Less noise in your calls."
-msgstr ""
+msgid "Convert and trim your audio."
+msgstr "Pretvorite i skratite svoj zvuk."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:255
-msgid "Audio converter"
-msgstr ""
+msgid "Video converter"
+msgstr "Pretvarač videozapisa"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:256
-msgid "Convert audio, cut segments, and remove pauses from speech."
-msgstr ""
+msgid "Convert, trim, and optimize your videos."
+msgstr "Pretvarajte, skraćujte i optimizirajte svoje videozapise."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:259
-msgid "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
-msgstr ""
+msgid "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
+msgstr "Pretvorite cijeli red videozapisa u MP4, MKV, MOV ili WebM."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:260
-msgid "Mark the parts to keep or remove directly on the waveform."
-msgstr ""
+msgid "Trim, crop, and rotate a video, with a preview before exporting."
+msgstr "Skratite, obrežite i zakrenite videozapis uz pregled prije izvoza."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:261
-msgid "Remove pauses from speech and reduce background noise."
-msgstr ""
+msgid "Fit a video under a target size or split it into parts."
+msgstr "Smanjite videozapis ispod ciljane veličine ili ga podijelite na dijelove."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:265
-msgid "Convert and trim your audio."
-msgstr ""
+msgid "Convert and trim your videos."
+msgstr "Pretvorite i skratite svoje videozapise."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:269
-msgid "Video converter"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:270
-msgid "Convert, trim, and optimize your videos."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:273
-msgid "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:274
-msgid "Trim, crop, and rotate a video, with a preview before exporting."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:271
+msgid "Choose your desktop layout, theme, panels, and effects."
+msgstr "Odaberite raspored radne površine, temu, ploče i efekte."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:275
-msgid "Fit a video under a target size or split it into parts."
-msgstr ""
+msgid "Switch the desktop layout and undo the change if needed."
+msgstr "Mijenjajte raspored radne površine i po potrebi poništite promjenu."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:279
-msgid "Convert and trim your videos."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:276
+msgid "Choose fonts, accent colors, and icon themes."
+msgstr "Odaberite fontove, boje isticanja i teme ikona."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:277
+msgid "Find and install GNOME extensions without opening a browser."
+msgstr "Pronađite i instalirajte GNOME proširenja bez otvaranja preglednika."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:281
+msgid "Your GNOME, your layout."
+msgstr "Vaš GNOME, vaš raspored."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:285
-msgid "Choose your desktop layout, theme, panels, and effects."
-msgstr ""
+msgid "General settings"
+msgstr "Opće postavke"
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:286
+msgid "Adjust power, performance, devices, and services in one place."
+msgstr "Prilagodite napajanje, performanse, uređaje i usluge na jednom mjestu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:289
-msgid "Switch the desktop layout and undo the change if needed."
-msgstr ""
+msgid "Turn common system tweaks on or off with a single switch."
+msgstr "Uključite ili isključite uobičajena podešavanja sustava jednim prekidačem."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:290
-msgid "Choose fonts, accent colors, and icon themes."
-msgstr ""
+msgid "Read what each option does before you change it."
+msgstr "Pročitajte što svaka mogućnost radi prije nego što je promijenite."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:291
-msgid "Find and install GNOME extensions without opening a browser."
-msgstr ""
+msgid "Search settings with everyday words and jump straight to them."
+msgstr "Pretražujte postavke svakodnevnim riječima i skočite ravno do njih."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:295
-msgid "Your GNOME, your layout."
-msgstr ""
+msgid "System tweaks, one switch each."
+msgstr "Podešavanja sustava, svako jednim prekidačem."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:299
-msgid "General settings"
-msgstr ""
+msgid "Hardware management"
+msgstr "Upravljanje hardverom"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:300
-msgid "Adjust power, performance, devices, and services in one place."
-msgstr ""
+msgid "Install drivers, kernels, and Mesa versions for your hardware."
+msgstr "Instalirajte upravljačke programe, jezgre i verzije Mese za svoj hardver."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:303
-msgid "Turn common system tweaks on or off with a single switch."
-msgstr ""
+msgid "Detect your hardware and install the drivers it needs."
+msgstr "Prepoznajte svoj hardver i instalirajte upravljačke programe koji su mu potrebni."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:304
-msgid "Read what each option does before you change it."
-msgstr ""
+msgid "Install a kernel together with the modules your system already uses."
+msgstr "Instalirajte jezgru zajedno s modulima koje vaš sustav već koristi."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:305
-msgid "Search settings with everyday words and jump straight to them."
-msgstr ""
+msgid "Switch between Mesa graphics versions, such as stable or legacy."
+msgstr "Prebacujte se između verzija grafike Mesa, poput stabilne ili starije."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:309
-msgid "System tweaks, one switch each."
-msgstr ""
+msgid "Drivers and kernels for your hardware."
+msgstr "Upravljački programi i jezgre za vaš hardver."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:313
-msgid "Hardware management"
-msgstr ""
+msgid "Hardware information"
+msgstr "Informacije o hardveru"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:314
-msgid "Install drivers, kernels, and Mesa versions for your hardware."
-msgstr ""
+msgid "Get to know your computer's components."
+msgstr "Upoznajte komponente svojeg računala."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:317
-msgid "Detect your hardware and install the drivers it needs."
-msgstr ""
+msgid "Check the processor, graphics, memory, disks, and sensors in one place."
+msgstr "Provjerite procesor, grafiku, memoriju, diskove i senzore na jednom mjestu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:318
-msgid "Install a kernel together with the modules your system already uses."
-msgstr ""
+msgid "Save a complete hardware report as an HTML page."
+msgstr "Spremite potpuno izvješće o hardveru kao HTML stranicu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:319
-msgid "Switch between Mesa graphics versions, such as stable or legacy."
-msgstr ""
+msgid "Share a report online when asking for help on a forum."
+msgstr "Podijelite izvješće na mreži kada tražite pomoć na forumu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:323
-msgid "Drivers and kernels for your hardware."
-msgstr ""
+msgid "Your hardware, in detail."
+msgstr "Vaš hardver do detalja."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:327
-msgid "Hardware information"
-msgstr ""
+msgid "Network information"
+msgstr "Informacije o mreži"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:328
-msgid "Get to know your computer's components."
-msgstr ""
+msgid "Diagnose your connection and find devices on your network."
+msgstr "Dijagnosticirajte vezu i pronađite uređaje u svojoj mreži."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:331
-msgid "Check the processor, graphics, memory, disks, and sensors in one place."
-msgstr ""
+msgid "Check your connection, gateway, DNS, and internet access."
+msgstr "Provjerite vezu, pristupnik, DNS i pristup internetu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:332
-msgid "Save a complete hardware report as an HTML page."
-msgstr ""
+msgid "Find devices on your network and the services they offer."
+msgstr "Pronađite uređaje u svojoj mreži i usluge koje nude."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:333
-msgid "Share a report online when asking for help on a forum."
-msgstr ""
+msgid "Compare nearby Wi-Fi networks by signal strength."
+msgstr "Usporedite obližnje Wi-Fi mreže po jačini signala."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:337
-msgid "Your hardware, in detail."
-msgstr ""
+msgid "Understand your network."
+msgstr "Razumijte svoju mrežu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:341
-msgid "Network information"
-msgstr ""
+msgid "Parental controls"
+msgstr "Roditeljski nadzor"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:342
-msgid "Diagnose your connection and find devices on your network."
-msgstr ""
+msgid "Set up supervised accounts for children and teenagers."
+msgstr "Postavite nadzirane račune za djecu i tinejdžere."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:345
-msgid "Check your connection, gateway, DNS, and internet access."
-msgstr ""
+msgid "Create a supervised account or add supervision to an existing one."
+msgstr "Stvorite nadzirani račun ili dodajte nadzor postojećem."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:346
-msgid "Find devices on your network and the services they offer."
-msgstr ""
+msgid "Set allowed hours and a daily usage limit."
+msgstr "Postavite dopuštene sate i dnevno ograničenje korištenja."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:347
-msgid "Compare nearby Wi-Fi networks by signal strength."
-msgstr ""
+msgid "Choose which apps a child can open and filter websites."
+msgstr "Odaberite koje aplikacije dijete može otvoriti i filtrirajte web-stranice."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:351
-msgid "Understand your network."
-msgstr ""
+msgid "Safer accounts for children."
+msgstr "Sigurniji računi za djecu."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:355
-msgid "Parental controls"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:356
-msgid "Set up supervised accounts for children and teenagers."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:359
-msgid "Create a supervised account or add supervision to an existing one."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:357
+msgid "Build a portable AppImage from an executable."
+msgstr "Izgradite prijenosni AppImage iz izvršne datoteke."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:360
-msgid "Set allowed hours and a daily usage limit."
-msgstr ""
+msgid "Pick an executable and let it detect the app type, icon, and files."
+msgstr "Odaberite izvršnu datoteku i program će prepoznati vrstu aplikacije, ikonu i datoteke."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:361
-msgid "Choose which apps a child can open and filter websites."
-msgstr ""
+msgid "Build in a container so the AppImage runs on more systems."
+msgstr "Gradite u spremniku kako bi AppImage radio na više sustava."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:365
-msgid "Safer accounts for children."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:362
+msgid "Offer optional update notifications to the people who use your app."
+msgstr "Ponudite korisnicima svoje aplikacije neobavezne obavijesti o ažuriranjima."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:366
+msgid "Package apps as AppImages."
+msgstr "Pakirajte aplikacije kao AppImage."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:371
-msgid "Build a portable AppImage from an executable."
-msgstr ""
+msgid "Build BigCommunity and BigLinux installation images."
+msgstr "Izgradite instalacijske slike BigCommunity i BigLinux."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:374
-msgid "Pick an executable and let it detect the app type, icon, and files."
-msgstr ""
+msgid "Choose the distribution, desktop edition, and kernel for the image."
+msgstr "Odaberite distribuciju, izdanje radne površine i jezgru za sliku."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:375
-msgid "Build in a container so the AppImage runs on more systems."
-msgstr ""
+msgid "Build the image in an isolated Docker or Podman container."
+msgstr "Izgradite sliku u izoliranom Docker ili Podman spremniku."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:376
-msgid "Offer optional update notifications to the people who use your app."
-msgstr ""
+msgid "Review past builds with their outcome, duration, and log."
+msgstr "Pregledajte prošle izgradnje s ishodom, trajanjem i zapisnikom."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:380
-msgid "Package apps as AppImages."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:381
+msgid "Your own installation image."
+msgstr "Vaša vlastita instalacijska slika."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:385
-msgid "Build BigCommunity and BigLinux installation images."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:388
-msgid "Choose the distribution, desktop edition, and kernel for the image."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:386
+msgid "Manage Git repositories and build Linux packages."
+msgstr "Upravljajte Git repozitorijima i gradite Linux pakete."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:389
-msgid "Build the image in an isolated Docker or Podman container."
-msgstr ""
+msgid "Review changed files and publish a commit to your branch."
+msgstr "Pregledajte promijenjene datoteke i objavite commit u svoju granu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:390
-msgid "Review past builds with their outcome, duration, and log."
-msgstr ""
+msgid "Create, switch, and clean up branches, and open pull requests."
+msgstr "Stvarajte, mijenjajte i čistite grane te otvarajte pull requestove."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:391
+msgid "Start package builds on GitHub Actions or build one from the AUR."
+msgstr "Pokrenite izgradnju paketa na GitHub Actions ili izgradite paket iz AUR-a."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:395
-msgid "Your own installation image."
-msgstr ""
+msgid "Git and packages, step by step."
+msgstr "Git i paketi, korak po korak."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:400
-msgid "Manage Git repositories and build Linux packages."
-msgstr ""
+msgid "Translate gettext projects into 29 languages with AI services."
+msgstr "Prevodite gettext projekte na 29 jezika pomoću AI usluga."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:403
-msgid "Review changed files and publish a commit to your branch."
-msgstr ""
+msgid "Extract a project's translatable strings into a .pot template."
+msgstr "Izdvojite prevodive nizove projekta u predložak .pot."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:404
-msgid "Create, switch, and clean up branches, and open pull requests."
-msgstr ""
+msgid "Translate into 29 languages with DeepL, Gemini, Groq, and others."
+msgstr "Prevodite na 29 jezika pomoću DeepL-a, Geminija, Groqa i drugih."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:405
-msgid "Start package builds on GitHub Actions or build one from the AUR."
-msgstr ""
+msgid "Compile the translations into .mo files ready to ship."
+msgstr "Kompilirajte prijevode u datoteke .mo spremne za isporuku."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:409
-msgid "Git and packages, step by step."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:414
-msgid "Translate gettext projects into 29 languages with AI services."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:417
-msgid "Extract a project's translatable strings into a .pot template."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:418
-msgid "Translate into 29 languages with DeepL, Gemini, Groq, and others."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:419
-msgid "Compile the translations into .mo files ready to ship."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:423
 msgid "Translate your project with AI."
-msgstr ""
+msgstr "Prevedite svoj projekt pomoću AI-ja."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:455
+#: usr/share/comm-welcome/comm_welcome/catalog.py:441
 msgid "Blocks ads and trackers by default."
-msgstr ""
+msgstr "Prema zadanim postavkama blokira oglase i alate za praćenje."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:463
+#: usr/share/comm-welcome/comm_welcome/catalog.py:449
 msgid "Mozilla's open-source browser."
-msgstr ""
+msgstr "Mozillin preglednik otvorenog koda."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:471
+#: usr/share/comm-welcome/comm_welcome/catalog.py:457
 msgid "Google's browser, synced with your Google account."
-msgstr ""
+msgstr "Googleov preglednik, sinkroniziran s vašim Google računom."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:480
+#: usr/share/comm-welcome/comm_welcome/catalog.py:466
 msgid "The open-source project behind Chrome."
-msgstr ""
+msgstr "Projekt otvorenog koda na kojem se temelji Chrome."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:488
+#: usr/share/comm-welcome/comm_welcome/catalog.py:474
 msgid "Highly customizable, with built-in mail and notes."
-msgstr ""
+msgstr "Vrlo prilagodljiv, s ugrađenom poštom i bilješkama."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:496
+#: usr/share/comm-welcome/comm_welcome/catalog.py:482
 msgid "Comes with a built-in VPN and ad blocker."
-msgstr ""
+msgstr "S ugrađenim VPN-om i blokatorom oglasa."
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 17
 #: usr/share/comm-welcome/comm_welcome/donations.py:45
@@ -837,7 +813,7 @@ msgstr "Pomozite održavati naše poslužitelje, razvijati nove značajke i podr
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:78
 msgid "Monthly support"
-msgstr ""
+msgstr "Mjesečna podrška"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 71
 #: usr/share/comm-welcome/comm_welcome/donations.py:81
@@ -847,15 +823,15 @@ msgstr "Mjesečna podrška. Nastavite na Patreonu u pregledniku."
 #: usr/share/comm-welcome/comm_welcome/donations.py:83
 #: usr/share/comm-welcome/comm_welcome/help_page.py:327
 msgid "Support on Patreon"
-msgstr ""
+msgstr "Podržite na Patreonu"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:92
 msgid "One-time donation"
-msgstr ""
+msgstr "Jednokratna donacija"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:99
 msgid "Email key"
-msgstr ""
+msgstr "Ključ: adresa e-pošte"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 32
 #: usr/share/comm-welcome/comm_welcome/donations.py:101
@@ -874,7 +850,7 @@ msgstr "Zalijepite ovaj ključ u svoju bankovnu aplikaciju i odaberite iznos."
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:109
 msgid "TRC20 network"
-msgstr ""
+msgstr "Mreža TRC20"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 46
 #: usr/share/comm-welcome/comm_welcome/donations.py:111
@@ -888,7 +864,7 @@ msgstr "USDT adresa je kopirana"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:119
 msgid "BTC network"
-msgstr ""
+msgstr "Mreža BTC"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 53
 #: usr/share/comm-welcome/comm_welcome/donations.py:121
@@ -914,25 +890,27 @@ msgstr "Nastavite u Telegramu."
 #: usr/share/comm-welcome/comm_welcome/help_page.py:51
 #: usr/share/comm-welcome/comm_welcome/help_page.py:151
 msgid "Inside BigCommunity"
-msgstr ""
+msgstr "BigCommunity iznutra"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:52
 msgid ""
 "What runs beneath\n"
 "your desktop."
 msgstr ""
+"Što radi ispod\n"
+"vaše radne površine."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:57
 msgid "Every number here was read from this computer, just now."
-msgstr ""
+msgstr "Svaki broj ovdje upravo je očitan s ovog računala."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:119
 msgid "Technical detail"
-msgstr ""
+msgstr "Tehnički detalji"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:126
 msgid "On this computer"
-msgstr ""
+msgstr "Na ovom računalu"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 60
 #: usr/share/comm-welcome/comm_welcome/help_page.py:333
@@ -947,11 +925,11 @@ msgstr "Pomoć"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:348
 msgid "Questions, community, and ways to support the project."
-msgstr ""
+msgstr "Pitanja, zajednica i načini podrške projektu."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:354
 msgid "Talk to the community"
-msgstr ""
+msgstr "Razgovarajte sa zajednicom"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 192
 #: usr/share/comm-welcome/comm_welcome/help_page.py:358
@@ -960,7 +938,7 @@ msgstr "Web-stranica BigCommunity"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:359
 msgid "News, releases, and the project's history."
-msgstr ""
+msgstr "Novosti, izdanja i povijest projekta."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 198
 #: usr/share/comm-welcome/comm_welcome/help_page.py:365
@@ -979,19 +957,19 @@ msgstr "Pitajte na forumu"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:373
 msgid "Support, tips, and news for both editions in one place."
-msgstr ""
+msgstr "Podrška, savjeti i novosti za oba izdanja na jednom mjestu."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:381
 msgid "Links open in your browser and need internet access."
-msgstr ""
+msgstr "Poveznice se otvaraju u pregledniku i trebaju pristup internetu."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:400
 msgid "When asking for help"
-msgstr ""
+msgstr "Kada tražite pomoć"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:403
 msgid "A hardware or network report answers most first questions."
-msgstr ""
+msgstr "Izvješće o hardveru ili mreži odgovara na većinu prvih pitanja."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 243
 #: usr/share/comm-welcome/comm_welcome/help_page.py:411
@@ -1008,204 +986,204 @@ msgstr "Otkrijte radnu površinu i aplikacije"
 msgid "welcome;getting started;community;browser;"
 msgstr "dobro došli;početak;zajednica;preglednik;"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:42
+#: usr/share/comm-welcome/comm_welcome/insights.py:47
 #, python-brace-format
-msgid "Running {kernel}. linux-big is available in the community repository."
-msgstr ""
+msgid "Running {kernel}. linux-big is available in the BigLinux repository."
+msgstr "Pokrenuta je jezgra {kernel}. linux-big dostupan je u repozitoriju BigLinux."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:57
+#: usr/share/comm-welcome/comm_welcome/insights.py:66
 msgid "You are running a snapshot right now."
-msgstr ""
+msgstr "Trenutačno radite sa snimke sustava."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:62
+#: usr/share/comm-welcome/comm_welcome/insights.py:71
 #, python-brace-format
 msgid "{count} snapshots in the boot menu; latest {date}"
-msgstr ""
+msgstr "Snimke u izborniku pokretanja: {count}; najnovija: {date}"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:83
+#: usr/share/comm-welcome/comm_welcome/insights.py:92
 #, python-brace-format
 msgid "{size} of compressed memory, unused right now"
-msgstr ""
+msgstr "{size} sažete memorije, trenutačno neiskorištene"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:86
+#: usr/share/comm-welcome/comm_welcome/insights.py:95
 #, python-brace-format
 msgid "{original} kept in {compressed} of RAM"
-msgstr ""
+msgstr "{original} pohranjeno u {compressed} RAM-a"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:100
+#: usr/share/comm-welcome/comm_welcome/insights.py:109
 #, python-brace-format
 msgid "NVIDIA driver {version} loaded"
-msgstr ""
+msgstr "Učitan upravljački program NVIDIA {version}"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:134
+#: usr/share/comm-welcome/comm_welcome/insights.py:143
 #, python-brace-format
 msgid "{count} BigCommunity extensions installed"
-msgstr ""
+msgstr "Instalirana proširenja BigCommunity: {count}"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:135
+#: usr/share/comm-welcome/comm_welcome/insights.py:144
 #, python-brace-format
 msgid "{active} of {count} BigCommunity extensions active"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:145
-msgid "linux-big, with BORE active"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:146
-msgid "linux-big in use"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:147
-msgid "kernel in use"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
-msgid "now"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
-msgid "you are running a snapshot"
-msgstr ""
+msgstr "Aktivna proširenja BigCommunity: {active} od {count}"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:154
+msgid "linux-big, with BORE active"
+msgstr "linux-big, s aktivnim BORE-om"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:155
+msgid "linux-big in use"
+msgstr "koristi se linux-big"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:156
+msgid "kernel in use"
+msgstr "jezgra u upotrebi"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
+msgid "now"
+msgstr "sada"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
+msgid "you are running a snapshot"
+msgstr "radite sa snimke sustava"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:163
 msgid "snapshots ready in the boot menu"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:167
-msgid "compression on the system disk"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:168
-msgid "file system of the system disk"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:174
-msgid "how much zram is compressing now"
-msgstr ""
+msgstr "snimke sustava spremne u izborniku pokretanja"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:176
+msgid "compression on the system disk"
+msgstr "sažimanje na disku sustava"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:177
+msgid "file system of the system disk"
+msgstr "datotečni sustav diska sustava"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:183
+msgid "how much zram is compressing now"
+msgstr "koliko zram trenutačno sažima"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:185
 msgid "of compressed memory available"
-msgstr ""
+msgstr "dostupne sažete memorije"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:182
+#: usr/share/comm-welcome/comm_welcome/insights.py:191
 msgid "network congestion control"
-msgstr ""
+msgstr "upravljanje zagušenjem mreže"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:184
+#: usr/share/comm-welcome/comm_welcome/insights.py:193
 msgid "disk scheduler"
-msgstr ""
+msgstr "raspoređivač diska"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:189
+#: usr/share/comm-welcome/comm_welcome/insights.py:198
 msgid "NVIDIA driver loaded"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:199
-msgid "BigLinux and BigCommunity repositories"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:207
-msgid "BigCommunity extensions installed"
-msgstr ""
+msgstr "učitan upravljački program NVIDIA"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:208
-msgid "BigCommunity extensions active"
-msgstr ""
+msgid "BigLinux and BigCommunity repositories"
+msgstr "repozitoriji BigLinux i BigCommunity"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:214
-msgid "Kernel"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:215
-msgid "A kernel built by the community"
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/insights.py:216
+msgid "BigCommunity extensions installed"
+msgstr "instalirana proširenja BigCommunity"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:217
-msgid "linux-big is BigCommunity's own kernel. Its BORE scheduler favors what you are interacting with over long background jobs, and it is compiled with Clang and link-time optimization. It installs next to the standard kernel, which stays in the boot menu as a fallback."
-msgstr ""
+msgid "BigCommunity extensions active"
+msgstr "aktivna proširenja BigCommunity"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:229
+#: usr/share/comm-welcome/comm_welcome/insights.py:223
+msgid "Kernel"
+msgstr "Jezgra"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:224
+msgid "The BigLinux kernel"
+msgstr "Jezgra BigLinux"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:226
+msgid "linux-big is the BigLinux kernel: the kernel.org sources with Manjaro's configuration, plus what only the build can add. It finds a free CPU faster, keeps the desktop in memory when RAM runs short, is compiled with Clang and link-time optimization and carries BigLinux's fixes for Intel graphics. It installs next to your current kernel, each with its own boot menu entry."
+msgstr "linux-big je jezgra BigLinux: izvorni kod s kernel.org s Manjarovom konfiguracijom, uz ono što samo izgradnja može dodati. Brže pronalazi slobodan procesor, zadržava radnu površinu u memoriji kada ponestaje RAM-a, prevedena je pomoću Clanga s optimizacijom pri povezivanju i sadrži ispravke BigLinux za Intelovu grafiku. Instalira se uz vašu trenutačnu jezgru, a svaka ima vlastiti unos u izborniku pokretanja."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:240
 msgid "Snapshots"
-msgstr ""
+msgstr "Snimke sustava"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:230
+#: usr/share/comm-welcome/comm_welcome/insights.py:241
 msgid "Go back in time from the boot menu"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:232
-msgid "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
-msgstr ""
+msgstr "Vratite se u prošlost iz izbornika pokretanja"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:243
+msgid "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
+msgstr "Timeshift svakodnevno sprema snimke sustava i svaka se pojavljuje u izborniku pokretanja. Ako ažuriranje pođe po zlu, pokrenite računalo u prethodnom stanju; pomoćnik će zatim ponuditi da to stanje trajno vrati."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:254
 msgid "Compression"
-msgstr ""
+msgstr "Sažimanje"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:244
+#: usr/share/comm-welcome/comm_welcome/insights.py:255
 msgid "Files compressed as they are written"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:246
-msgid "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:256
-msgid "Memory"
-msgstr ""
+msgstr "Datoteke se sažimaju pri zapisivanju"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:257
-msgid "More room in the same memory"
-msgstr ""
+msgid "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
+msgstr "Particija sustava koristi Btrfs sa zstd sažimanjem. Datoteke zauzimaju manje prostora, a SSD prima manje zapisivanja, bez ikakvog podešavanja."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:259
-msgid "There is no swap partition. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. A swapfile on Btrfs covers overflow and hibernation."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/insights.py:267
+msgid "Memory"
+msgstr "Memorija"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:268
+msgid "More room in the same memory"
+msgstr "Više prostora u istoj memoriji"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:270
+msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk as needed, and the extra ones are removed once the pressure is gone. Hibernation makes its own file when it starts."
+msgstr "Particija za razmjenu nije potrebna. Kada ponestaje memorije, stranice se najprije sažimaju unutar RAM-a pomoću zram, što je mnogo brže od zapisivanja na disk. Kada zram nije dovoljan, na disk se po potrebi dodaju datoteke za razmjenu, a suvišne se uklanjaju kada nedostatak memorije prođe. Hibernacija pri pokretanju stvara vlastitu datoteku."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:283
 msgid "Tuning"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:271
-msgid "Tuned for each disk and connection"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:273
-msgid "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
-msgstr ""
+msgstr "Fino podešavanje"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:284
+msgid "Tuned for each disk and connection"
+msgstr "Podešeno za svaki disk i vezu"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:286
+msgid "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
+msgstr "Mali BigLinux paketi automatski prilagođavaju sustav: svaki disk dobiva prikladan U/I raspoređivač, a mreža koristi algoritam upravljanja zagušenjem BBR. To su obični paketi koje možete pregledati ili ukloniti."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:297
 msgid "Drivers"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:285
-msgid "Graphics drivers that follow the kernel"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:287
-msgid "Big Driver Manager installs the graphics drivers your hardware needs. For BigCommunity kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
-msgstr ""
+msgstr "Upravljački programi"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:298
+msgid "Graphics drivers that follow the kernel"
+msgstr "Grafički upravljački programi koji prate jezgru"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:300
+msgid "Big Driver Manager installs the graphics drivers your hardware needs. For linux-big kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
+msgstr "Big Driver Manager instalira grafičke upravljačke programe potrebne vašem hardveru. Za jezgre linux-big moduli NVIDIA dolaze unaprijed izgrađeni i vezani uz svoju jezgru, pa ažuriranje čeka svoj upravljački program umjesto da vas ostavi bez grafike."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:311
 msgid "Software"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:299
-msgid "More software, no extra setup"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:301
-msgid "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
-msgstr ""
+msgstr "Softver"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:312
+msgid "More software, no extra setup"
+msgstr "Više softvera bez dodatnog postavljanja"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:314
+msgid "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
+msgstr "Osim repozitorija Arch i Manjaro, dobivate i repozitorije BigLinux i BigCommunity. Aplikacija Softver može koristiti i Flathub i AUR, a Big Pkg Installer pretvara pakete .deb i .rpm."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:325
 msgid "Desktop"
-msgstr ""
+msgstr "Radna površina"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:313
+#: usr/share/comm-welcome/comm_welcome/insights.py:326
 msgid "GNOME, curated and ready"
-msgstr ""
+msgstr "GNOME, pomno odabran i spreman"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:315
+#: usr/share/comm-welcome/comm_welcome/insights.py:328
 msgid "Big Gnome Center switches between complete desktop layouts in one click. The dock, panel, menu, glass effect, screenshots and clipboard history are BigCommunity's own extensions rather than third-party ones."
-msgstr ""
+msgstr "Big Gnome Center jednim klikom mijenja cjelovite rasporede radne površine. Dok, ploča, izbornik, efekt stakla, snimke zaslona i povijest međuspremnika vlastita su proširenja BigCommunity, a ne proširenja trećih strana."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 108
 #: usr/share/comm-welcome/comm_welcome/installer.py:105
@@ -1224,7 +1202,7 @@ msgstr "U tijeku je druga radnja s paketima. Pokušajte ponovno kada završi."
 
 #: usr/share/comm-welcome/comm_welcome/installer.py:113
 msgid "Browser installation requires Pamac. Open Software to install a browser."
-msgstr ""
+msgstr "Za instalaciju preglednika potreban je Pamac. Otvorite Softver kako biste instalirali preglednik."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 171
 #: usr/share/comm-welcome/comm_welcome/installer.py:135
@@ -1234,7 +1212,7 @@ msgstr "Za ovu je instalaciju potrebna dodatna provjera. Otvorite aplikaciju Sof
 #: usr/share/comm-welcome/comm_welcome/installer.py:140
 #, python-brace-format
 msgid "Continue in the Pamac window to install {browser}."
-msgstr ""
+msgstr "Nastavite u prozoru aplikacije Pamac kako biste instalirali {browser}."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 143
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 207
@@ -1251,51 +1229,53 @@ msgstr "{browser} je instaliran."
 
 #: usr/share/comm-welcome/comm_welcome/installer.py:168
 msgid "The installation was canceled or did not finish."
-msgstr ""
+msgstr "Instalacija je otkazana ili nije dovršena."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:17
 msgid "Built into GNOME. Press Print Screen."
-msgstr ""
+msgstr "Ugrađeno u GNOME. Pritisnite Print Screen."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:18
 msgid "GNOME extension, currently disabled."
-msgstr ""
+msgstr "GNOME proširenje, trenutačno onemogućeno."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:19
 msgid "Not installed. See the project."
-msgstr ""
+msgstr "Nije instalirano. Pogledajte projekt."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:51
 #: usr/share/comm-welcome/comm_welcome/pages.py:54
 #, python-brace-format
 msgid "Meet {app}"
-msgstr ""
+msgstr "Upoznajte {app}"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:106
 msgid "GNOME. Made by a community."
-msgstr ""
+msgstr "GNOME. Stvorila ga je zajednica."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:108
 msgid ""
 "Make yourself\n"
 "at home."
 msgstr ""
+"Osjećajte se\n"
+"kao kod kuće."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:111
 msgid "A GNOME desktop with the community's apps close at hand."
-msgstr ""
+msgstr "GNOME radna površina s aplikacijama zajednice nadohvat ruke."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:118
 msgid "Personalize your desktop"
-msgstr ""
+msgstr "Prilagodite svoju radnu površinu"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:135
 msgid "Made by the community, ready to use."
-msgstr ""
+msgstr "Stvoreno u zajednici, spremno za upotrebu."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:138
 msgid "Explore all apps"
-msgstr ""
+msgstr "Istražite sve aplikacije"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 119
 #: usr/share/comm-welcome/comm_welcome/pages.py:152
@@ -1314,7 +1294,7 @@ msgstr "Nije moguće spremiti vašu postavku."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:184
 msgid "Tools from BigLinux and BigCommunity. Open any of them to see what it does."
-msgstr ""
+msgstr "Alati iz BigLinux i BigCommunity. Otvorite bilo koji od njih da biste vidjeli što radi."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 176
 #: usr/share/comm-welcome/comm_welcome/pages.py:203
@@ -1369,7 +1349,7 @@ msgstr "Glavni izbornik"
 
 #: usr/share/comm-welcome/comm_welcome/window.py:65
 msgid "Inside"
-msgstr ""
+msgstr "Iznutra"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 59
 #: usr/share/comm-welcome/comm_welcome/window.py:66
@@ -1383,11 +1363,11 @@ msgstr "Preglednici"
 
 #: usr/share/comm-welcome/comm_welcome/window.py:85
 msgid "What runs beneath your desktop."
-msgstr ""
+msgstr "Što radi ispod vaše radne površine."
 
 #: usr/share/comm-welcome/comm_welcome/window.py:98
 msgid "Make yourself at home."
-msgstr ""
+msgstr "Osjećajte se kao kod kuće."
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 86
 #: usr/share/comm-welcome/comm_welcome/window.py:110

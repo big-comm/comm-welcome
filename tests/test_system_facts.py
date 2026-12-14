@@ -1,5 +1,6 @@
 import gzip
 
+import pytest
 from comm_welcome import system_facts as facts
 
 MOUNTINFO = (
@@ -69,3 +70,19 @@ def test_truncated_kernel_config_is_ignored(monkeypatch, tmp_path):
     monkeypatch.setattr(facts, "PROC", tmp_path)
     assert facts.kernel_config() == {}
     facts.kernel_config.cache_clear()
+
+
+@pytest.mark.parametrize(
+    ("ops", "expected"),
+    [
+        ("cosmos_1.1.8_x86_64_unknown_linux_gnu", "scx_cosmos"),
+        ("simple", "scx_simple"),
+        (None, ""),
+    ],
+)
+def test_sched_ext_scheduler_name(monkeypatch, tmp_path, ops, expected):
+    path = tmp_path / "ops"
+    if ops is not None:
+        path.write_text(ops + "\n")
+    monkeypatch.setattr(facts, "SCHED_EXT_OPS", path)
+    assert facts.sched_ext_scheduler() == expected

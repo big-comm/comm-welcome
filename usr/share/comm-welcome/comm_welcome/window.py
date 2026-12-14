@@ -1,6 +1,6 @@
 """Adaptive libadwaita welcome window."""
 
-from . import APP_ID, VERSION, launchers
+from . import APP_ID, APP_VERSION, launchers
 from .app_preview import AppPreviewDialog
 from .browser_page import BrowserPage
 from .donations import DonationDialog
@@ -208,7 +208,7 @@ class WelcomeWindow(Adw.ApplicationWindow):
             application_name=_("BigCommunity Welcome"),
             application_icon=APP_ID,
             developer_name="BigCommunity",
-            version=VERSION,
+            version=APP_VERSION,
             website="https://communitybig.org/",
             license_type=Gtk.License.MIT_X11,
             comments=_("Discover your desktop and the apps that come with it."),

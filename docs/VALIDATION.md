@@ -83,13 +83,14 @@ accessibility-bus or GNOME-shell integration correctness.
 ### Help and "Inside BigCommunity" (October 2026)
 
 - Eight topics, each verified against the installed system and project
-  sources (big-comm/big-kernel, grub-btrfs-timeshift, biglinux-systemd-swap,
+  sources (biglinux/big-kernel, grub-btrfs-timeshift, biglinux-systemd-swap,
   auto-rules-io, sysctl-network, iso-profiles). The September 2026 ISO ships
   Manjaro's 6.18 kernel, so the kernel topic reports linux-big features only
-  when `/usr/lib/modules/<release>/pkgbase` says linux-big; otherwise it names
+  when `/usr/lib/modules/<release>/pkgbase` names a linux-big package
+  (`linux-big`, `linux-big73`, `linux-big-lts`); otherwise it names
   the running kernel. ADIOS is listed as built in, not as active: auto-rules-io
   selects Kyber/BFQ.
-- `system_facts.py` reads only files. 72 pytest cases pass, including parsers
+- `system_facts.py` reads only files. The pytest suite covers parsers
   fed with synthetic `/proc` and `/sys` trees and the kernel claim rule.
 - `check_actions.py` adds the three community links, the donation entry and
   the eight topic toggles. 35 Broadway scenarios pass, with help in dark and

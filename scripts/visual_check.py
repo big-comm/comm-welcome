@@ -68,7 +68,7 @@ SCENARIOS = [
     ("preview-ashypass", "preview:com.bigcommunity.ashypass.desktop", False, 1024, 740, "idle"),
     ("preview-bigiris", "preview:com.biglinux.Iris.desktop", True, 1024, 740, "idle"),
     ("preview-ashywall", "preview:org.communitybig.ashywall.desktop", False, 460, 700, "idle"),
-    ("preview-noise", "preview:br.com.biglinux.microphone.desktop", True, 360, 600, "idle"),
+    ("preview-bigsound", "preview:com.bigcommunity.BigSound.desktop", True, 360, 600, "idle"),
     ("donations-light", "donate", False, 1024, 740, "idle"),
     ("donations-dark", "donate", True, 1024, 740, "idle"),
     ("donations-narrow", "donate", False, 360, 600, "idle"),
