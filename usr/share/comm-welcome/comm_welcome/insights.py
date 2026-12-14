@@ -1,7 +1,7 @@
 """What sets BigCommunity apart, in plain words, with live readings.
 
 Each statement was checked against the installed system or the project's
-sources (big-comm/big-kernel, biglinux/grub-btrfs-timeshift,
+sources (biglinux/big-kernel, biglinux/grub-btrfs-timeshift,
 biglinux/biglinux-systemd-swap, auto-rules-io, sysctl-network, iso-profiles).
 Readings come from system_facts and never run commands. Claims that depend on
 optional parts, such as the linux-big kernel, are only made when detected.
@@ -36,10 +36,15 @@ def _number(value: float) -> str:
     return locale.format_string("%.1f", value)
 
 
+def _running_linux_big() -> bool:
+    """Each series is its own package (linux-big73, linux-big-lts); all start alike."""
+    return facts.running_kernel_package().startswith("linux-big")
+
+
 def _kernel() -> str:
     release = facts.kernel_release()
-    if facts.running_kernel_package() != "linux-big":
-        return _("Running {kernel}. linux-big is available in the community repository.").format(
+    if not _running_linux_big():
+        return _("Running {kernel}. linux-big is available in the BigLinux repository.").format(
             kernel=release
         )
     active = [
@@ -47,6 +52,10 @@ def _kernel() -> str:
         for name, switch in (("BORE", "sched_bore"), ("POC", "sched_poc_selector"))
         if facts.kernel_switch(switch)
     ]
+    if scheduler := facts.sched_ext_scheduler():
+        active.append(scheduler)
+    if facts.vm_switch("workingset_protection"):
+        active.append("le9uo")
     if facts.kernel_config().get("CONFIG_LTO_CLANG_THIN") == "y":
         active.append("Clang ThinLTO")
     return " · ".join([release, *active])
@@ -140,7 +149,7 @@ def _desktop() -> str:
 def _kernel_metric():
     release = facts.kernel_release()
     version = release.split("-", 1)[0]
-    if facts.running_kernel_package() == "linux-big":
+    if _running_linux_big():
         if facts.kernel_switch("sched_bore"):
             return version, _("linux-big, with BORE active")
         return version, _("linux-big in use")
@@ -212,14 +221,16 @@ TOPICS = (
     Topic(
         "kernel",
         N_("Kernel"),
-        N_("A kernel built by the community"),
+        N_("The BigLinux kernel"),
         N_(
-            "linux-big is BigCommunity's own kernel. Its BORE scheduler favors what you are "
-            "interacting with over long background jobs, and it is compiled with Clang and "
-            "link-time optimization. It installs next to the standard kernel, which stays "
-            "in the boot menu as a fallback."
+            "linux-big is the BigLinux kernel: the kernel.org sources with Manjaro's "
+            "configuration, plus what only the build can add. It finds a free CPU faster, "
+            "keeps the desktop in memory when RAM runs short, is compiled with Clang and "
+            "link-time optimization and carries BigLinux's fixes for Intel graphics. It "
+            "installs next to your current kernel, each with its own boot menu entry."
         ),
-        "EEVDF + BORE · POC selector · ADIOS · Clang ThinLTO · Intel Xe fix (Wa_22016122933)",
+        "Clang ThinLTO · POC selector · ADIOS · le9uo · BORE built in · "
+        "Intel Xe fix (Wa_22016122933)",
         _kernel,
         icon="cpu-symbolic",
         metric=_kernel_metric,
@@ -256,11 +267,13 @@ TOPICS = (
         N_("Memory"),
         N_("More room in the same memory"),
         N_(
-            "There is no swap partition. When memory runs short, pages are first compressed "
-            "inside the RAM with zram, which is far faster than writing them to disk. A "
-            "swapfile on Btrfs covers overflow and hibernation."
+            "No swap partition is needed. When memory runs short, pages are first compressed "
+            "inside the RAM with zram, which is far faster than writing them to disk. When "
+            "zram is not enough, swap files are added on disk, 512 MB at a time, and removed "
+            "once they are no longer needed. Hibernation makes its own file when it starts."
         ),
-        "biglinux-systemd-swap · swap_mode=auto · zram zstd · vm.page-cluster=0",
+        "biglinux-systemd-swap · swap_mode=auto · zram zstd + swapfile · "
+        "biglinux-hibernate-in-swapfile-btrfs",
         _memory,
         icon="memory-symbolic",
         metric=_memory_metric,

@@ -10,11 +10,14 @@ def test_kernel_claims_only_what_is_running(monkeypatch):
 
 
 def test_kernel_reports_active_features(monkeypatch):
-    monkeypatch.setattr(insights.facts, "kernel_release", lambda: "7.2.12-1-big")
-    monkeypatch.setattr(insights.facts, "running_kernel_package", lambda: "linux-big")
-    monkeypatch.setattr(insights.facts, "kernel_switch", lambda name: name == "sched_bore")
+    # Each series records its own pkgbase, as /usr/lib/modules/7.3.8-2-big/pkgbase does.
+    monkeypatch.setattr(insights.facts, "kernel_release", lambda: "7.3.8-2-big")
+    monkeypatch.setattr(insights.facts, "running_kernel_package", lambda: "linux-big73")
+    monkeypatch.setattr(insights.facts, "kernel_switch", lambda name: name == "sched_poc_selector")
+    monkeypatch.setattr(insights.facts, "sched_ext_scheduler", lambda: "scx_cosmos")
+    monkeypatch.setattr(insights.facts, "vm_switch", lambda name: name == "workingset_protection")
     monkeypatch.setattr(insights.facts, "kernel_config", lambda: {})
-    assert insights._kernel() == "7.2.12-1-big · BORE"
+    assert insights._kernel() == "7.3.8-2-big · POC · scx_cosmos · le9uo"
 
 
 def test_snapshot_reading(monkeypatch):
