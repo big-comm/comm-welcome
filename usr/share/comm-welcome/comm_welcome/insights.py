@@ -269,8 +269,8 @@ TOPICS = (
         N_(
             "No swap partition is needed. When memory runs short, pages are first compressed "
             "inside the RAM with zram, which is far faster than writing them to disk. When "
-            "zram is not enough, swap files are added on disk, 512 MB at a time, and removed "
-            "once they are no longer needed. Hibernation makes its own file when it starts."
+            "zram is not enough, swap files are added on disk as needed, and the extra ones "
+            "are removed once the pressure is gone. Hibernation makes its own file when it starts."
         ),
         "biglinux-systemd-swap · swap_mode=auto · zram zstd + swapfile · "
         "biglinux-hibernate-in-swapfile-btrfs",

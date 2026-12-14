@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: comm-welcome 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/big-comm/comm-welcome/issues\n"
-"POT-Creation-Date: 2026-12-14 15:42-0300\n"
+"POT-Creation-Date: 2026-12-14 15:53-0300\n"
 "PO-Revision-Date: 2026-09-16 23:46-0300\n"
 "Last-Translator: BigCommunity contributors\n"
 "Language-Team: sv <https://github.com/big-comm/comm-welcome>\n"
@@ -1134,8 +1134,8 @@ msgid "More room in the same memory"
 msgstr "Mer utrymme i samma minne"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:270
-msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk, 512 MB at a time, and removed once they are no longer needed. Hibernation makes its own file when it starts."
-msgstr "Ingen växlingspartition behövs. När minnet börjar ta slut komprimeras sidor först i RAM-minnet med zram, vilket går mycket snabbare än att skriva dem till disken. När zram inte räcker läggs växlingsfiler till på disken, 512 MB åt gången, och tas bort igen när de inte längre behövs. Viloläget skapar en egen fil när det startar."
+msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk as needed, and the extra ones are removed once the pressure is gone. Hibernation makes its own file when it starts."
+msgstr "Ingen växlingspartition behövs. När minnet börjar ta slut komprimeras sidor först i RAM-minnet med zram, vilket går mycket snabbare än att skriva dem till disken. När zram inte räcker läggs växlingsfiler till på disken efter behov, och de överflödiga tas bort igen när trycket har lagt sig. Viloläget skapar en egen fil när det startar."
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:283
 msgid "Tuning"

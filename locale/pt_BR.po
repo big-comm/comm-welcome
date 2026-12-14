@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: comm-welcome 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/big-comm/comm-welcome/issues\n"
-"POT-Creation-Date: 2026-12-14 15:42-0300\n"
+"POT-Creation-Date: 2026-12-14 15:53-0300\n"
 "PO-Revision-Date: 2026-10-25 18:30-0300\n"
 "Last-Translator: BigCommunity\n"
 "Language-Team: Brazilian Portuguese\n"
@@ -1091,8 +1091,8 @@ msgid "More room in the same memory"
 msgstr "Mais espaço na mesma memória"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:270
-msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk, 512 MB at a time, and removed once they are no longer needed. Hibernation makes its own file when it starts."
-msgstr "Não é preciso partição de swap. Quando a memória fica curta, as páginas são primeiro comprimidas dentro da própria RAM com o zram, muito mais rápido do que gravá-las no disco. Quando o zram não basta, arquivos de swap são criados no disco, 512 MB por vez, e removidos quando deixam de ser necessários. A hibernação cria o próprio arquivo quando começa."
+msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk as needed, and the extra ones are removed once the pressure is gone. Hibernation makes its own file when it starts."
+msgstr "Não é preciso partição de swap. Quando a memória fica curta, as páginas são primeiro comprimidas dentro da própria RAM com o zram, muito mais rápido do que gravá-las no disco. Quando o zram não basta, arquivos de swap são criados no disco conforme a necessidade, e os que sobram são removidos quando a pressão passa. A hibernação cria o próprio arquivo quando começa."
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:283
 msgid "Tuning"

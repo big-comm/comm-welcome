@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: comm-welcome 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/big-comm/comm-welcome/issues\n"
-"POT-Creation-Date: 2026-12-14 15:42-0300\n"
+"POT-Creation-Date: 2026-12-14 15:53-0300\n"
 "PO-Revision-Date: 2026-09-16 23:46-0300\n"
 "Last-Translator: BigCommunity contributors\n"
 "Language-Team: zh <https://github.com/big-comm/comm-welcome>\n"
@@ -1133,8 +1133,8 @@ msgid "More room in the same memory"
 msgstr "同样的内存，更多的空间"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:270
-msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk, 512 MB at a time, and removed once they are no longer needed. Hibernation makes its own file when it starts."
-msgstr "无需交换分区。内存不足时，页面会先通过 zram 在内存中压缩，这比写入磁盘快得多。当 zram 不够用时，会在磁盘上添加交换文件，每次 512 MB，不再需要时会自动删除。休眠在开始时会创建自己的文件。"
+msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk as needed, and the extra ones are removed once the pressure is gone. Hibernation makes its own file when it starts."
+msgstr "无需交换分区。内存不足时，页面会先通过 zram 在内存中压缩，这比写入磁盘快得多。当 zram 不够用时，会按需在磁盘上添加交换文件，内存压力缓解后多余的文件会被删除。休眠在开始时会创建自己的文件。"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:283
 msgid "Tuning"

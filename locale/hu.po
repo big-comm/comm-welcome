@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: comm-welcome 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/big-comm/comm-welcome/issues\n"
-"POT-Creation-Date: 2026-12-14 15:42-0300\n"
+"POT-Creation-Date: 2026-12-14 15:53-0300\n"
 "PO-Revision-Date: 2026-09-16 23:38-0300\n"
 "Last-Translator: BigCommunity contributors\n"
 "Language-Team: hu <https://github.com/big-comm/comm-welcome>\n"
@@ -1134,8 +1134,8 @@ msgid "More room in the same memory"
 msgstr "Több hely ugyanabban a memóriában"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:270
-msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk, 512 MB at a time, and removed once they are no longer needed. Hibernation makes its own file when it starts."
-msgstr "Nincs szükség swap-partícióra. Amikor fogy a memória, a lapok először a RAM-on belül tömörülnek a zram segítségével, ami sokkal gyorsabb, mint lemezre írni őket. Ha a zram nem elég, a lemezen swap-fájlok jönnek létre, egyszerre 512 MB, és törlődnek, amint már nincs rájuk szükség. A hibernálás indulásakor saját fájlt hoz létre."
+msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk as needed, and the extra ones are removed once the pressure is gone. Hibernation makes its own file when it starts."
+msgstr "Nincs szükség swap-partícióra. Amikor fogy a memória, a lapok először a RAM-on belül tömörülnek a zram segítségével, ami sokkal gyorsabb, mint lemezre írni őket. Ha a zram nem elég, a lemezen szükség szerint swap-fájlok jönnek létre, a fölöslegesek pedig törlődnek, amint a memóriahiány megszűnik. A hibernálás indulásakor saját fájlt hoz létre."
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:283
 msgid "Tuning"

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: comm-welcome 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/big-comm/comm-welcome/issues\n"
-"POT-Creation-Date: 2026-12-14 15:42-0300\n"
+"POT-Creation-Date: 2026-12-14 15:53-0300\n"
 "PO-Revision-Date: 2026-09-16 23:37-0300\n"
 "Last-Translator: BigCommunity contributors\n"
 "Language-Team: fr <https://github.com/big-comm/comm-welcome>\n"
@@ -1134,8 +1134,8 @@ msgid "More room in the same memory"
 msgstr "Plus d’espace dans la même mémoire"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:270
-msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk, 512 MB at a time, and removed once they are no longer needed. Hibernation makes its own file when it starts."
-msgstr "Aucune partition d’échange n’est nécessaire. Quand la mémoire vient à manquer, les pages sont d’abord compressées dans la RAM avec zram, ce qui est bien plus rapide que de les écrire sur le disque. Quand zram ne suffit plus, des fichiers d’échange sont ajoutés sur le disque, 512 Mo à la fois, puis supprimés dès qu’ils ne sont plus nécessaires. La mise en veille prolongée crée son propre fichier au moment où elle démarre."
+msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk as needed, and the extra ones are removed once the pressure is gone. Hibernation makes its own file when it starts."
+msgstr "Aucune partition d’échange n’est nécessaire. Quand la mémoire vient à manquer, les pages sont d’abord compressées dans la RAM avec zram, ce qui est bien plus rapide que de les écrire sur le disque. Quand zram ne suffit plus, des fichiers d’échange sont ajoutés sur le disque selon les besoins, et ceux en trop sont supprimés une fois la pression retombée. La mise en veille prolongée crée son propre fichier au moment où elle démarre."
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:283
 msgid "Tuning"
