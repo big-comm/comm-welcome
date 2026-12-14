@@ -10,7 +10,6 @@ def test_kernel_claims_only_what_is_running(monkeypatch):
 
 
 def test_kernel_reports_active_features(monkeypatch):
-    # Each series records its own pkgbase, as /usr/lib/modules/7.3.8-2-big/pkgbase does.
     monkeypatch.setattr(insights.facts, "kernel_release", lambda: "7.3.8-2-big")
     monkeypatch.setattr(insights.facts, "running_kernel_package", lambda: "linux-big73")
     monkeypatch.setattr(insights.facts, "kernel_switch", lambda name: name == "sched_poc_selector")
