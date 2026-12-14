@@ -19,7 +19,7 @@ the session. Local content works offline; actions launch apps through GIO.
 The editorial home pairs the owl portrait with the greeting and one primary
 action (desktop personalization). Below it, a quiet index presents six BigApps
 with their names and a one-line benefit: Big Shot, Ashy Pass, BigIris, AshyWall,
-noise reduction and WebApps. Only apps this installation can use appear there;
+BigSound and WebApps. Only apps this installation can use appear there;
 Big Shot counts when its GNOME extension is installed.
 
 The Apps page lists the whole curated catalog by category (everyday, audio and
@@ -33,7 +33,7 @@ Reading an introduction never launches an app or changes its settings.
 The portrait becomes a short banner below 650sp, the index drops to one
 column, and text scaling is respected. Surfaces follow Adwaita's light, dark
 and high-contrast styles; app icons come from the system, with the official
-icons of AppImage Creator and LangForge bundled for when they are not installed.
+icons of AppImage Creator, Build ISO, GitRepo and LangForge bundled for when they are not installed.
 Brazilian Portuguese is included; compile the catalog with `make` before
 running from a checkout.
 
