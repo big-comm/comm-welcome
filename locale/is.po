@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: comm-welcome 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/big-comm/comm-welcome/issues\n"
-"POT-Creation-Date: 2026-10-28 20:37-0300\n"
+"POT-Creation-Date: 2026-12-14 15:42-0300\n"
 "PO-Revision-Date: 2026-09-16 23:40-0300\n"
 "Last-Translator: BigCommunity contributors\n"
 "Language-Team: is <https://github.com/big-comm/comm-welcome>\n"
@@ -17,31 +17,31 @@ msgstr ""
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:10
 msgid "Owl in low light"
-msgstr ""
+msgstr "Ugla í daufri birtu"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:11
 msgid "Feather"
-msgstr ""
+msgstr "Fjöður"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:12
 msgid "Aurora"
-msgstr ""
+msgstr "Norðurljós"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:49
 msgid "What you can do"
-msgstr ""
+msgstr "Hvað þú getur gert"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:101
 msgid "Big Shot is part of GNOME's screenshot tool. Press Print Screen to use it."
-msgstr ""
+msgstr "Big Shot er hluti af skjámyndatóli GNOME. Ýttu á Print Screen til að nota það."
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:104
 msgid "Big Shot is installed as a GNOME extension, but it is disabled. Enable it in Extensions, then press Print Screen."
-msgstr ""
+msgstr "Big Shot er uppsett sem GNOME-viðbót en er óvirkt. Virkjaðu það í Viðbótum og ýttu síðan á Print Screen."
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:112
 msgid "This app is not installed. Its project page explains how to get it."
-msgstr ""
+msgstr "Þetta forrit er ekki uppsett. Á verkefnissíðunni kemur fram hvernig þú nálgast það."
 
 # File: usr/share/comm-welcome/comm_welcome/widgets.py, line: 137
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:137
@@ -53,12 +53,12 @@ msgstr "Opna {app}"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:140
 msgid "Open Extensions"
-msgstr ""
+msgstr "Opna Viðbætur"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:142
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:148
 msgid "View project"
-msgstr ""
+msgstr "Skoða verkefnið"
 
 # File: usr/share/comm-welcome/comm_welcome/browser_page.py, line: 17
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:37
@@ -92,7 +92,7 @@ msgstr "Opna Hugbúnað"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:116
 msgid "Your default browser"
-msgstr ""
+msgstr "Sjálfgefni vafrinn þinn"
 
 # #-#-#-#-#  comm-welcome.pot (comm-welcome)  #-#-#-#-#
 #
@@ -120,44 +120,44 @@ msgstr "Uppsett"
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:162
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:257
 msgid "Install"
-msgstr ""
+msgstr "Setja upp"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:164
 #, python-brace-format
 msgid "Install {app}"
-msgstr ""
+msgstr "Setja upp {app}"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:168
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:258
 msgid "Install from the AUR"
-msgstr ""
+msgstr "Setja upp úr AUR"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:171
 #, python-brace-format
 msgid "Install {app} from the AUR"
-msgstr ""
+msgstr "Setja upp {app} úr AUR"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:174
 msgid "Find in Software"
-msgstr ""
+msgstr "Finna í Hugbúnaði"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:182
 #, python-brace-format
 msgid "Install {app} from the AUR?"
-msgstr ""
+msgstr "Setja upp {app} úr AUR?"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:184
 #, python-brace-format
 msgid "{app} is not in the official repositories. Pamac will download the build recipe from the AUR, maintained by the Arch community rather than by BigCommunity, and build the package on this computer. Pamac shows the recipe and asks for your password before installing."
-msgstr ""
+msgstr "{app} er ekki í opinberu hugbúnaðarsöfnunum. Pamac sækir smíðaforskriftina úr AUR, sem Arch-samfélagið heldur við en ekki BigCommunity, og smíðar pakkann á þessari tölvu. Pamac sýnir forskriftina og biður um lykilorðið þitt áður en uppsetning hefst."
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:191
 msgid "Cancel"
-msgstr ""
+msgstr "Hætta við"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:192
 msgid "Continue in Pamac"
-msgstr ""
+msgstr "Halda áfram í Pamac"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 137
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:212
@@ -178,15 +178,15 @@ msgstr "{browser} er nú sjálfgefinn vafri."
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:249
 msgid "Available in the official repositories"
-msgstr ""
+msgstr "Fáanlegt í opinberu hugbúnaðarsöfnunum"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:251
 msgid "Available in the AUR, built by Pamac on this computer"
-msgstr ""
+msgstr "Fáanlegt í AUR, Pamac smíðar það á þessari tölvu"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:253
 msgid "Not in the official repositories; Software can search the AUR"
-msgstr ""
+msgstr "Ekki í opinberu hugbúnaðarsöfnunum; Hugbúnaður getur leitað í AUR"
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 114
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:255
@@ -202,239 +202,239 @@ msgstr "Reyna aftur"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Everyday"
-msgstr ""
+msgstr "Daglegt líf"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Audio and video"
-msgstr ""
+msgstr "Hljóð og myndskeið"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "System and family"
-msgstr ""
+msgstr "Kerfi og fjölskylda"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Development"
-msgstr ""
+msgstr "Þróun"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:38
 msgid "Generate passwords and organize them in an encrypted vault."
-msgstr ""
+msgstr "Búðu til lykilorð og geymdu þau í dulkóðaðri hirslu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:41
 msgid "Create passwords and passphrases without leaving the desktop."
-msgstr ""
+msgstr "Búðu til lykilorð og lykilsetningar án þess að fara af skjáborðinu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:42
 msgid "Keep accounts organized with categories, favorites, and search."
-msgstr ""
+msgstr "Haltu reglu á aðgöngum með flokkum, eftirlætum og leit."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:43
 msgid "Bring existing passwords with the import tools."
-msgstr ""
+msgstr "Fluttu inn fyrirliggjandi lykilorð með innflutningstólunum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:47
 msgid "Your passwords, encrypted."
-msgstr ""
+msgstr "Lykilorðin þín, dulkóðuð."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:52
 msgid "View, convert, and resize images, individually or in batches."
-msgstr ""
+msgstr "Skoðaðu, umbreyttu og breyttu stærð mynda, einnar í einu eða margra saman."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:55
 msgid "Browse a folder of photos with zoom and a slideshow."
-msgstr ""
+msgstr "Flettu í gegnum möppu af ljósmyndum með aðdrætti og skyggnusýningu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:56
 msgid "Convert formats and resize several images in one operation."
-msgstr ""
+msgstr "Umbreyttu sniðum og breyttu stærð margra mynda í einni aðgerð."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:57
 msgid "Access image tools from your file manager."
-msgstr ""
+msgstr "Notaðu myndatól beint úr skráastjóranum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:61
 msgid "View and convert images."
-msgstr ""
+msgstr "Skoðaðu og umbreyttu myndum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:66
 msgid "Find wallpapers and give your desktop a personal touch."
-msgstr ""
+msgstr "Finndu bakgrunnsmyndir og gefðu skjáborðinu persónulegan blæ."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:70
 msgid "Preview system wallpapers and images from folders you choose."
-msgstr ""
+msgstr "Forskoðaðu bakgrunnsmyndir kerfisins og myndir úr möppum sem þú velur."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:71
 msgid "Organize favorites and collections without duplicating your images."
-msgstr ""
+msgstr "Skipuleggðu eftirlæti og söfn án þess að tvöfalda myndirnar þínar."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:72
 msgid "Choose wallpapers for light and dark styles, or rotate them automatically."
-msgstr ""
+msgstr "Veldu bakgrunnsmyndir fyrir ljóst og dökkt útlit, eða láttu þær skiptast sjálfkrafa."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:75
 msgid "Wallpapers to your taste."
-msgstr ""
+msgstr "Bakgrunnsmyndir eftir þínum smekk."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:80
 msgid "Use your favorite websites as apps."
-msgstr ""
+msgstr "Notaðu eftirlætisvefsvæðin þín sem forrit."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:83
 msgid "Give a website its own window and application launcher."
-msgstr ""
+msgstr "Gefðu vefsvæði sinn eigin glugga og sinn eigin ræsi."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:84
 msgid "Choose which installed browser opens each web app."
-msgstr ""
+msgstr "Veldu hvaða uppsetti vafri opnar hvert vefforrit."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:85
 msgid "Organize your web apps with categories and search."
-msgstr ""
+msgstr "Skipuleggðu vefforritin þín með flokkum og leit."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:89
 msgid "Favorite websites as apps."
-msgstr ""
+msgstr "Eftirlætisvefsvæði sem forrit."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:94
 msgid "Make scanned documents searchable and copyable."
-msgstr ""
+msgstr "Gerðu skönnuð skjöl leitarbær og afritanleg."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:97
 msgid "Add searchable, copyable text to scanned PDFs and keep the original pages."
-msgstr ""
+msgstr "Bættu leitarbærum, afritanlegum texta við skannaðar PDF-skrár og haltu upprunalegu síðunum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:98
 msgid "Export the recognized text as plain text, Markdown, or ODT."
-msgstr ""
+msgstr "Fluttu út greinda textann sem hreinan texta, Markdown eða ODT."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:99
 msgid "Reorder, rotate, merge, split, and compress pages in the PDF editor."
-msgstr ""
+msgstr "Endurraðaðu, snúðu, sameinaðu, skiptu og þjappaðu síðum í PDF-ritlinum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:103
 msgid "Searchable text in scanned PDFs."
-msgstr ""
+msgstr "Leitarbær texti í skönnuðum PDF-skrám."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:108
 msgid "Extract editable text from images and screenshots."
-msgstr ""
+msgstr "Dragðu breytanlegan texta úr myndum og skjámyndum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:111
 msgid "Open an image, drop it on the window, or paste it from the clipboard."
-msgstr ""
+msgstr "Opnaðu mynd, slepptu henni á gluggann eða límdu hana af klippispjaldinu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:112
 msgid "Capture a region of the screen and read the text in it."
-msgstr ""
+msgstr "Taktu svæði af skjánum og lestu textann sem í því er."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:113
 msgid "Edit the recognized text and copy it to the clipboard."
-msgstr ""
+msgstr "Breyttu greinda textanum og afritaðu hann á klippispjaldið."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:117
 msgid "Copy the text from any image."
-msgstr ""
+msgstr "Afritaðu textann úr hvaða mynd sem er."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:122
 msgid "Use a terminal that saves and organizes your local and SSH sessions."
-msgstr ""
+msgstr "Notaðu útstöð sem vistar og skipuleggur staðbundnar setur og SSH-setur."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:125
 msgid "Save local and SSH sessions and organize them in folders."
-msgstr ""
+msgstr "Vistaðu staðbundnar setur og SSH-setur og raðaðu þeim í möppur."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:126
 msgid "Split the window into panes and group tabs by color."
-msgstr ""
+msgstr "Skiptu glugganum í reiti og flokkaðu flipa eftir lit."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:127
 msgid "See command output colored automatically, without changing your shell."
-msgstr ""
+msgstr "Sjáðu úttak skipana litað sjálfkrafa, án þess að skipta um skel."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:131
 msgid "Your terminal sessions, organized."
-msgstr ""
+msgstr "Útstöðvarseturnar þínar, skipulagðar."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:137
 msgid "Play a falling-block puzzle themed on Linux distributions."
-msgstr ""
+msgstr "Spilaðu kubbaþraut með fallandi kubbum í anda Linux-dreifinga."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:140
 msgid "Stack pieces themed after seven Linux distributions."
-msgstr ""
+msgstr "Staflaðu kubbum í stíl sjö Linux-dreifinga."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:141
 msgid "Clear lines to charge the BigLinux power, then release it with Space."
-msgstr ""
+msgstr "Hreinsaðu raðir til að hlaða BigLinux-kraftinn og leystu hann svo úr læðingi með bilslánni."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:142
 msgid "Hold a piece for later and chase your top five scores."
-msgstr ""
+msgstr "Geymdu kubb til síðari nota og eltu fimm bestu stigin þín."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:146
 msgid "A block puzzle with Linux pieces."
-msgstr ""
+msgstr "Kubbaþraut með Linux-kubbum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:151
 msgid "Play your music, internet radio, and podcasts."
-msgstr ""
+msgstr "Spilaðu tónlist, netútvarp og hlaðvörp."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:154
 msgid "Play MP3, FLAC, Ogg, Opus, AAC, and WAV from a library with playlists."
-msgstr ""
+msgstr "Spilaðu MP3, FLAC, Ogg, Opus, AAC og WAV úr safni með spilunarlistum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:155
 msgid "Listen to internet radio and podcasts, with song lyrics on screen."
-msgstr ""
+msgstr "Hlustaðu á netútvarp og hlaðvörp, með söngtextum á skjánum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:156
 msgid "Control playback with the media keys and from the desktop."
-msgstr ""
+msgstr "Stýrðu spilun með margmiðlunarlyklum og frá skjáborðinu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:160
 msgid "Your music, radio, and podcasts."
-msgstr ""
+msgstr "Tónlistin þín, útvarp og hlaðvörp."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:165
 msgid "Watch videos with hardware-accelerated playback."
-msgstr ""
+msgstr "Horfðu á myndskeið með vélbúnaðarhraðaðri spilun."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:168
 msgid "Play MP4, MKV, WebM, MOV, and AVI files."
-msgstr ""
+msgstr "Spilaðu MP4-, MKV-, WebM-, MOV- og AVI-skrár."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:169
 msgid "Decode video on the graphics card with VA-API, VDPAU, or NVDEC."
-msgstr ""
+msgstr "Afkóðaðu myndskeið á skjákortinu með VA-API, VDPAU eða NVDEC."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:170
 msgid "Choose subtitle tracks and control playback with the media keys."
-msgstr ""
+msgstr "Veldu skjátextarásir og stýrðu spilun með margmiðlunarlyklum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:174
 msgid "Smooth video, decoded by your graphics card."
-msgstr ""
+msgstr "Mjúk myndspilun, afkóðuð af skjákortinu þínu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:179
 msgid "Watch the IPTV playlists you already have, from M3U or Xtream Codes."
-msgstr ""
+msgstr "Horfðu á IPTV-spilunarlistana sem þú átt þegar, úr M3U eða Xtream Codes."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:182
 msgid "Browse live channels by category, with favorites and what is on now."
-msgstr ""
+msgstr "Flettu í beinum útsendingarrásum eftir flokkum, með eftirlætum og því sem er í gangi núna."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:183
 msgid "Follow the program guide and resume movies and series where you left off."
-msgstr ""
+msgstr "Fylgstu með dagskránni og haltu áfram með kvikmyndir og þáttaraðir þar sem frá var horfið."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:184
 msgid "Record and watch in picture-in-picture, with hardware decoding."
-msgstr ""
+msgstr "Taktu upp og horfðu í mynd-í-mynd, með vélbúnaðarafkóðun."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:188
 msgid "Your own IPTV lists, organized."
-msgstr ""
+msgstr "Þínir eigin IPTV-listar, skipulagðir."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:193
 msgid "Share your screen with a TV, projector or Chromecast."
@@ -442,379 +442,355 @@ msgstr "Deildu skjánum þínum með sjónvarpi, skjávarpa eða Chromecast."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:200
 msgid "Annotate and record from GNOME's own screenshot tool."
-msgstr ""
+msgstr "Skrifaðu athugasemdir og taktu upp beint úr skjámyndatóli GNOME."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:203
 msgid "Capture an area, a window, or the entire screen."
-msgstr ""
+msgstr "Taktu mynd af svæði, glugga eða öllum skjánum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:204
 msgid "Add arrows, text, and highlights to explain what is on screen."
-msgstr ""
+msgstr "Bættu við örvum, texta og áherslum til að útskýra það sem er á skjánum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:205
 msgid "Record the screen with microphone or desktop audio."
-msgstr ""
+msgstr "Taktu upp skjáinn með hljóði frá hljóðnema eða skjáborði."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:209
 msgid "Capture, annotate, and record."
-msgstr ""
+msgstr "Taktu mynd, skrifaðu athugasemdir og taktu upp."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:214
 msgid "Record and edit voice notes on your computer."
-msgstr ""
+msgstr "Taktu upp og breyttu raddglósum á tölvunni þinni."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:217
 msgid "Record from the microphone and pause or resume at any time."
-msgstr ""
+msgstr "Taktu upp úr hljóðnemanum og gerðu hlé eða haltu áfram hvenær sem er."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:218
 msgid "Trim, merge, or change the speed and pitch of a recording."
-msgstr ""
+msgstr "Klipptu, sameinaðu eða breyttu hraða og tónhæð upptöku."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:219
 msgid "Export recordings as WAV, MP3, Opus, or FLAC."
-msgstr ""
+msgstr "Fluttu út upptökur sem WAV, MP3, Opus eða FLAC."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:223
 msgid "Voice notes, recorded locally."
-msgstr ""
+msgstr "Raddglósur, teknar upp á tölvunni."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:228
-msgid "Use a phone, USB camera, or DSLR as a webcam."
-msgstr ""
+msgid "Fuller sound on any speaker, and a microphone without noise."
+msgstr "Fyllri hljómur í hvaða hátalara sem er og hljóðnemi án suðs."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:231
-msgid "Connect a phone through the browser, Wi-Fi, USB, or AirPlay."
-msgstr ""
+msgid "Fuller bass and clearer treble, tuned to your speakers or headphones."
+msgstr "Fyllri bassi og skýrari diskant, stillt fyrir hátalarana þína eða heyrnartólin."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:232
-msgid "Send the image to video calls through a virtual camera."
-msgstr ""
+msgid "Remove background noise and echo from your microphone."
+msgstr "Fjarlægðu bakgrunnshávaða og bergmál úr hljóðnemanum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:233
-msgid "Apply real-time effects, take photos, and record videos."
-msgstr ""
+msgid "Set each program's volume and output in one window."
+msgstr "Stilltu hljóðstyrk og úttak hvers forrits í einum glugga."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:237
-msgid "Any camera as your webcam."
-msgstr ""
+msgid "Better sound, clearer voice."
+msgstr "Betri hljómur, skýrari rödd."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:241
-msgid "Noise filter"
-msgstr ""
+msgid "Audio converter"
+msgstr "Hljóðumbreytir"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:242
-msgid "Reduce noise from your microphone and audio."
-msgstr ""
+msgid "Convert audio, cut segments, and remove pauses from speech."
+msgstr "Umbreyttu hljóði, klipptu út búta og fjarlægðu þagnir úr tali."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:245
-msgid "Reduce background noise from your microphone during calls and recordings."
-msgstr ""
+msgid "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
+msgstr "Umbreyttu í MP3, FLAC, Opus og fleira, eða dragðu hljóðið úr myndskeiði."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:246
-msgid "Filter playback audio as well as microphone input."
-msgstr ""
+msgid "Mark the parts to keep or remove directly on the waveform."
+msgstr "Merktu hlutana sem á að halda eða fjarlægja beint á bylgjuforminu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:247
-msgid "Adjust the filters in a dedicated desktop app."
-msgstr ""
+msgid "Remove pauses from speech and reduce background noise."
+msgstr "Fjarlægðu þagnir úr tali og minnkaðu bakgrunnshávaða."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:251
-msgid "Less noise in your calls."
-msgstr ""
+msgid "Convert and trim your audio."
+msgstr "Umbreyttu og klipptu hljóðið þitt."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:255
-msgid "Audio converter"
-msgstr ""
+msgid "Video converter"
+msgstr "Myndskeiðaumbreytir"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:256
-msgid "Convert audio, cut segments, and remove pauses from speech."
-msgstr ""
+msgid "Convert, trim, and optimize your videos."
+msgstr "Umbreyttu, klipptu og fínstilltu myndskeiðin þín."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:259
-msgid "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
-msgstr ""
+msgid "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
+msgstr "Umbreyttu heilli biðröð myndskeiða í MP4, MKV, MOV eða WebM."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:260
-msgid "Mark the parts to keep or remove directly on the waveform."
-msgstr ""
+msgid "Trim, crop, and rotate a video, with a preview before exporting."
+msgstr "Klipptu, skerðu og snúðu myndskeiði, með forskoðun fyrir útflutning."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:261
-msgid "Remove pauses from speech and reduce background noise."
-msgstr ""
+msgid "Fit a video under a target size or split it into parts."
+msgstr "Komdu myndskeiði undir tiltekna stærð eða skiptu því í hluta."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:265
-msgid "Convert and trim your audio."
-msgstr ""
+msgid "Convert and trim your videos."
+msgstr "Umbreyttu og klipptu myndskeiðin þín."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:269
-msgid "Video converter"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:270
-msgid "Convert, trim, and optimize your videos."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:273
-msgid "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:274
-msgid "Trim, crop, and rotate a video, with a preview before exporting."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:271
+msgid "Choose your desktop layout, theme, panels, and effects."
+msgstr "Veldu framsetningu skjáborðsins, þema, spjöld og áhrif."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:275
-msgid "Fit a video under a target size or split it into parts."
-msgstr ""
+msgid "Switch the desktop layout and undo the change if needed."
+msgstr "Skiptu um framsetningu skjáborðsins og afturkallaðu breytinguna ef þarf."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:279
-msgid "Convert and trim your videos."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:276
+msgid "Choose fonts, accent colors, and icon themes."
+msgstr "Veldu letur, áherslulit og táknmyndaþemu."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:277
+msgid "Find and install GNOME extensions without opening a browser."
+msgstr "Finndu og settu upp GNOME-viðbætur án þess að opna vafra."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:281
+msgid "Your GNOME, your layout."
+msgstr "Þitt GNOME, þín framsetning."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:285
-msgid "Choose your desktop layout, theme, panels, and effects."
-msgstr ""
+msgid "General settings"
+msgstr "Almennar stillingar"
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:286
+msgid "Adjust power, performance, devices, and services in one place."
+msgstr "Stilltu orku, afköst, tæki og þjónustur á einum stað."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:289
-msgid "Switch the desktop layout and undo the change if needed."
-msgstr ""
+msgid "Turn common system tweaks on or off with a single switch."
+msgstr "Kveiktu eða slökktu á algengum kerfisstillingum með einum rofa."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:290
-msgid "Choose fonts, accent colors, and icon themes."
-msgstr ""
+msgid "Read what each option does before you change it."
+msgstr "Lestu hvað hver valkostur gerir áður en þú breytir honum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:291
-msgid "Find and install GNOME extensions without opening a browser."
-msgstr ""
+msgid "Search settings with everyday words and jump straight to them."
+msgstr "Leitaðu í stillingum með hversdagslegum orðum og farðu beint þangað."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:295
-msgid "Your GNOME, your layout."
-msgstr ""
+msgid "System tweaks, one switch each."
+msgstr "Kerfisstillingar, einn rofi fyrir hverja."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:299
-msgid "General settings"
-msgstr ""
+msgid "Hardware management"
+msgstr "Vélbúnaðarstjórnun"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:300
-msgid "Adjust power, performance, devices, and services in one place."
-msgstr ""
+msgid "Install drivers, kernels, and Mesa versions for your hardware."
+msgstr "Settu upp rekla, kjarna og Mesa-útgáfur fyrir vélbúnaðinn þinn."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:303
-msgid "Turn common system tweaks on or off with a single switch."
-msgstr ""
+msgid "Detect your hardware and install the drivers it needs."
+msgstr "Greindu vélbúnaðinn þinn og settu upp reklana sem hann þarf."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:304
-msgid "Read what each option does before you change it."
-msgstr ""
+msgid "Install a kernel together with the modules your system already uses."
+msgstr "Settu upp kjarna ásamt þeim einingum sem kerfið þitt notar nú þegar."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:305
-msgid "Search settings with everyday words and jump straight to them."
-msgstr ""
+msgid "Switch between Mesa graphics versions, such as stable or legacy."
+msgstr "Skiptu á milli útgáfa af Mesa-grafík, til dæmis stöðugrar eða eldri."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:309
-msgid "System tweaks, one switch each."
-msgstr ""
+msgid "Drivers and kernels for your hardware."
+msgstr "Reklar og kjarnar fyrir vélbúnaðinn þinn."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:313
-msgid "Hardware management"
-msgstr ""
+msgid "Hardware information"
+msgstr "Vélbúnaðarupplýsingar"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:314
-msgid "Install drivers, kernels, and Mesa versions for your hardware."
-msgstr ""
+msgid "Get to know your computer's components."
+msgstr "Kynntu þér íhluti tölvunnar þinnar."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:317
-msgid "Detect your hardware and install the drivers it needs."
-msgstr ""
+msgid "Check the processor, graphics, memory, disks, and sensors in one place."
+msgstr "Athugaðu örgjörva, skjákort, minni, diska og skynjara á einum stað."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:318
-msgid "Install a kernel together with the modules your system already uses."
-msgstr ""
+msgid "Save a complete hardware report as an HTML page."
+msgstr "Vistaðu heildarskýrslu um vélbúnað sem HTML-síðu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:319
-msgid "Switch between Mesa graphics versions, such as stable or legacy."
-msgstr ""
+msgid "Share a report online when asking for help on a forum."
+msgstr "Deildu skýrslu á netinu þegar þú biður um hjálp á spjallborði."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:323
-msgid "Drivers and kernels for your hardware."
-msgstr ""
+msgid "Your hardware, in detail."
+msgstr "Vélbúnaðurinn þinn í smáatriðum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:327
-msgid "Hardware information"
-msgstr ""
+msgid "Network information"
+msgstr "Netupplýsingar"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:328
-msgid "Get to know your computer's components."
-msgstr ""
+msgid "Diagnose your connection and find devices on your network."
+msgstr "Greindu tenginguna þína og finndu tæki á netinu þínu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:331
-msgid "Check the processor, graphics, memory, disks, and sensors in one place."
-msgstr ""
+msgid "Check your connection, gateway, DNS, and internet access."
+msgstr "Athugaðu tenginguna, gáttina, DNS og netaðganginn."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:332
-msgid "Save a complete hardware report as an HTML page."
-msgstr ""
+msgid "Find devices on your network and the services they offer."
+msgstr "Finndu tæki á netinu þínu og þjónusturnar sem þau bjóða."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:333
-msgid "Share a report online when asking for help on a forum."
-msgstr ""
+msgid "Compare nearby Wi-Fi networks by signal strength."
+msgstr "Berðu saman þráðlaus net í nágrenninu eftir merkisstyrk."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:337
-msgid "Your hardware, in detail."
-msgstr ""
+msgid "Understand your network."
+msgstr "Skildu netið þitt."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:341
-msgid "Network information"
-msgstr ""
+msgid "Parental controls"
+msgstr "Foreldrastýringar"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:342
-msgid "Diagnose your connection and find devices on your network."
-msgstr ""
+msgid "Set up supervised accounts for children and teenagers."
+msgstr "Settu upp aðganga undir eftirliti fyrir börn og unglinga."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:345
-msgid "Check your connection, gateway, DNS, and internet access."
-msgstr ""
+msgid "Create a supervised account or add supervision to an existing one."
+msgstr "Búðu til aðgang undir eftirliti eða bættu eftirliti við fyrirliggjandi aðgang."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:346
-msgid "Find devices on your network and the services they offer."
-msgstr ""
+msgid "Set allowed hours and a daily usage limit."
+msgstr "Stilltu leyfðan tíma og dagleg notkunarmörk."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:347
-msgid "Compare nearby Wi-Fi networks by signal strength."
-msgstr ""
+msgid "Choose which apps a child can open and filter websites."
+msgstr "Veldu hvaða forrit barn má opna og síaðu vefsvæði."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:351
-msgid "Understand your network."
-msgstr ""
+msgid "Safer accounts for children."
+msgstr "Öruggari aðgangar fyrir börn."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:355
-msgid "Parental controls"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:356
-msgid "Set up supervised accounts for children and teenagers."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:359
-msgid "Create a supervised account or add supervision to an existing one."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:357
+msgid "Build a portable AppImage from an executable."
+msgstr "Smíðaðu færanlega AppImage-skrá úr keyrsluskrá."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:360
-msgid "Set allowed hours and a daily usage limit."
-msgstr ""
+msgid "Pick an executable and let it detect the app type, icon, and files."
+msgstr "Veldu keyrsluskrá og láttu greina tegund forrits, táknmynd og skrár."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:361
-msgid "Choose which apps a child can open and filter websites."
-msgstr ""
+msgid "Build in a container so the AppImage runs on more systems."
+msgstr "Smíðaðu í gámi svo AppImage-skráin virki á fleiri kerfum."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:365
-msgid "Safer accounts for children."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:362
+msgid "Offer optional update notifications to the people who use your app."
+msgstr "Bjóddu notendum forritsins þíns valfrjálsar tilkynningar um uppfærslur."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:366
+msgid "Package apps as AppImages."
+msgstr "Pakkaðu forritum sem AppImage."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:371
-msgid "Build a portable AppImage from an executable."
-msgstr ""
+msgid "Build BigCommunity and BigLinux installation images."
+msgstr "Smíðaðu uppsetningardiskmyndir af BigCommunity og BigLinux."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:374
-msgid "Pick an executable and let it detect the app type, icon, and files."
-msgstr ""
+msgid "Choose the distribution, desktop edition, and kernel for the image."
+msgstr "Veldu dreifingu, skjáborðsútgáfu og kjarna fyrir diskmyndina."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:375
-msgid "Build in a container so the AppImage runs on more systems."
-msgstr ""
+msgid "Build the image in an isolated Docker or Podman container."
+msgstr "Smíðaðu diskmyndina í einangruðum Docker- eða Podman-gámi."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:376
-msgid "Offer optional update notifications to the people who use your app."
-msgstr ""
+msgid "Review past builds with their outcome, duration, and log."
+msgstr "Skoðaðu fyrri smíðar með niðurstöðu, tímalengd og atvikaskrá."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:380
-msgid "Package apps as AppImages."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:381
+msgid "Your own installation image."
+msgstr "Þín eigin uppsetningardiskmynd."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:385
-msgid "Build BigCommunity and BigLinux installation images."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:388
-msgid "Choose the distribution, desktop edition, and kernel for the image."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:386
+msgid "Manage Git repositories and build Linux packages."
+msgstr "Stýrðu Git-hugbúnaðarsöfnum og smíðaðu Linux-pakka."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:389
-msgid "Build the image in an isolated Docker or Podman container."
-msgstr ""
+msgid "Review changed files and publish a commit to your branch."
+msgstr "Farðu yfir breyttar skrár og birtu framlag (commit) í greinina þína."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:390
-msgid "Review past builds with their outcome, duration, and log."
-msgstr ""
+msgid "Create, switch, and clean up branches, and open pull requests."
+msgstr "Búðu til, skiptu um og hreinsaðu greinar, og opnaðu sameiningarbeiðnir."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:391
+msgid "Start package builds on GitHub Actions or build one from the AUR."
+msgstr "Ræstu pakkasmíðar á GitHub Actions eða smíðaðu pakka úr AUR."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:395
-msgid "Your own installation image."
-msgstr ""
+msgid "Git and packages, step by step."
+msgstr "Git og pakkar, skref fyrir skref."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:400
-msgid "Manage Git repositories and build Linux packages."
-msgstr ""
+msgid "Translate gettext projects into 29 languages with AI services."
+msgstr "Þýddu gettext-verkefni á 29 tungumál með gervigreindarþjónustum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:403
-msgid "Review changed files and publish a commit to your branch."
-msgstr ""
+msgid "Extract a project's translatable strings into a .pot template."
+msgstr "Dragðu þýðanlega strengi verkefnis út í .pot-sniðmát."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:404
-msgid "Create, switch, and clean up branches, and open pull requests."
-msgstr ""
+msgid "Translate into 29 languages with DeepL, Gemini, Groq, and others."
+msgstr "Þýddu á 29 tungumál með DeepL, Gemini, Groq og fleirum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:405
-msgid "Start package builds on GitHub Actions or build one from the AUR."
-msgstr ""
+msgid "Compile the translations into .mo files ready to ship."
+msgstr "Vistþýddu þýðingarnar í .mo-skrár sem eru tilbúnar til dreifingar."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:409
-msgid "Git and packages, step by step."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:414
-msgid "Translate gettext projects into 29 languages with AI services."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:417
-msgid "Extract a project's translatable strings into a .pot template."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:418
-msgid "Translate into 29 languages with DeepL, Gemini, Groq, and others."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:419
-msgid "Compile the translations into .mo files ready to ship."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:423
 msgid "Translate your project with AI."
-msgstr ""
+msgstr "Þýddu verkefnið þitt með gervigreind."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:455
+#: usr/share/comm-welcome/comm_welcome/catalog.py:441
 msgid "Blocks ads and trackers by default."
-msgstr ""
+msgstr "Lokar sjálfgefið á auglýsingar og rekjara."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:463
+#: usr/share/comm-welcome/comm_welcome/catalog.py:449
 msgid "Mozilla's open-source browser."
-msgstr ""
+msgstr "Opinn hugbúnaðarvafri frá Mozilla."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:471
+#: usr/share/comm-welcome/comm_welcome/catalog.py:457
 msgid "Google's browser, synced with your Google account."
-msgstr ""
+msgstr "Vafri Google, samstilltur við Google-aðganginn þinn."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:480
+#: usr/share/comm-welcome/comm_welcome/catalog.py:466
 msgid "The open-source project behind Chrome."
-msgstr ""
+msgstr "Opna hugbúnaðarverkefnið á bak við Chrome."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:488
+#: usr/share/comm-welcome/comm_welcome/catalog.py:474
 msgid "Highly customizable, with built-in mail and notes."
-msgstr ""
+msgstr "Mjög sérsníðanlegur, með innbyggðum pósti og minnismiðum."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:496
+#: usr/share/comm-welcome/comm_welcome/catalog.py:482
 msgid "Comes with a built-in VPN and ad blocker."
-msgstr ""
+msgstr "Með innbyggðu VPN og auglýsingavörn."
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 17
 #: usr/share/comm-welcome/comm_welcome/donations.py:45
@@ -836,7 +812,7 @@ msgstr "Hjálpaðu til við að viðhalda netþjónum okkar, þróa nýja eiginl
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:78
 msgid "Monthly support"
-msgstr ""
+msgstr "Mánaðarlegur stuðningur"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 71
 #: usr/share/comm-welcome/comm_welcome/donations.py:81
@@ -846,15 +822,15 @@ msgstr "Mánaðarlegur stuðningur. Haltu áfram á Patreon í vafranum þínum.
 #: usr/share/comm-welcome/comm_welcome/donations.py:83
 #: usr/share/comm-welcome/comm_welcome/help_page.py:327
 msgid "Support on Patreon"
-msgstr ""
+msgstr "Styðja á Patreon"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:92
 msgid "One-time donation"
-msgstr ""
+msgstr "Stakt framlag"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:99
 msgid "Email key"
-msgstr ""
+msgstr "Netfangslykill"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 32
 #: usr/share/comm-welcome/comm_welcome/donations.py:101
@@ -873,7 +849,7 @@ msgstr "Límdu þennan lykil inn í bankaappið þitt og veldu upphæðina."
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:109
 msgid "TRC20 network"
-msgstr ""
+msgstr "TRC20-net"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 46
 #: usr/share/comm-welcome/comm_welcome/donations.py:111
@@ -887,7 +863,7 @@ msgstr "USDT-vistfang afritað"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:119
 msgid "BTC network"
-msgstr ""
+msgstr "BTC-net"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 53
 #: usr/share/comm-welcome/comm_welcome/donations.py:121
@@ -913,25 +889,27 @@ msgstr "Halda áfram í Telegram."
 #: usr/share/comm-welcome/comm_welcome/help_page.py:51
 #: usr/share/comm-welcome/comm_welcome/help_page.py:151
 msgid "Inside BigCommunity"
-msgstr ""
+msgstr "Innviðir BigCommunity"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:52
 msgid ""
 "What runs beneath\n"
 "your desktop."
 msgstr ""
+"Það sem keyrir undir\n"
+"skjáborðinu þínu."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:57
 msgid "Every number here was read from this computer, just now."
-msgstr ""
+msgstr "Hver tala hér var lesin úr þessari tölvu rétt í þessu."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:119
 msgid "Technical detail"
-msgstr ""
+msgstr "Tæknileg atriði"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:126
 msgid "On this computer"
-msgstr ""
+msgstr "Á þessari tölvu"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 60
 #: usr/share/comm-welcome/comm_welcome/help_page.py:333
@@ -946,11 +924,11 @@ msgstr "Hjálp"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:348
 msgid "Questions, community, and ways to support the project."
-msgstr ""
+msgstr "Spurningar, samfélag og leiðir til að styðja verkefnið."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:354
 msgid "Talk to the community"
-msgstr ""
+msgstr "Spjallaðu við samfélagið"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 192
 #: usr/share/comm-welcome/comm_welcome/help_page.py:358
@@ -959,7 +937,7 @@ msgstr "Vefsvæði BigCommunity"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:359
 msgid "News, releases, and the project's history."
-msgstr ""
+msgstr "Fréttir, útgáfur og saga verkefnisins."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 198
 #: usr/share/comm-welcome/comm_welcome/help_page.py:365
@@ -978,19 +956,19 @@ msgstr "Spyrðu á spjallborðinu"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:373
 msgid "Support, tips, and news for both editions in one place."
-msgstr ""
+msgstr "Aðstoð, ábendingar og fréttir fyrir báðar útgáfurnar á einum stað."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:381
 msgid "Links open in your browser and need internet access."
-msgstr ""
+msgstr "Tenglar opnast í vafranum þínum og krefjast nettengingar."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:400
 msgid "When asking for help"
-msgstr ""
+msgstr "Þegar þú biður um hjálp"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:403
 msgid "A hardware or network report answers most first questions."
-msgstr ""
+msgstr "Skýrsla um vélbúnað eða net svarar flestum fyrstu spurningum."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 243
 #: usr/share/comm-welcome/comm_welcome/help_page.py:411
@@ -1007,204 +985,204 @@ msgstr "Kynntu þér skjáborðið og forritin"
 msgid "welcome;getting started;community;browser;"
 msgstr "velkomin;að byrja;samfélag;vafri;"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:42
+#: usr/share/comm-welcome/comm_welcome/insights.py:47
 #, python-brace-format
-msgid "Running {kernel}. linux-big is available in the community repository."
-msgstr ""
+msgid "Running {kernel}. linux-big is available in the BigLinux repository."
+msgstr "Keyrir {kernel}. linux-big er fáanlegur í hugbúnaðarsafni BigLinux."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:57
+#: usr/share/comm-welcome/comm_welcome/insights.py:66
 msgid "You are running a snapshot right now."
-msgstr ""
+msgstr "Þú ert að keyra skyndimynd núna."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:62
+#: usr/share/comm-welcome/comm_welcome/insights.py:71
 #, python-brace-format
 msgid "{count} snapshots in the boot menu; latest {date}"
-msgstr ""
+msgstr "{count} skyndimyndir í ræsivalmyndinni; sú nýjasta {date}"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:83
+#: usr/share/comm-welcome/comm_welcome/insights.py:92
 #, python-brace-format
 msgid "{size} of compressed memory, unused right now"
-msgstr ""
+msgstr "{size} af þjöppuðu minni, ónotað núna"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:86
+#: usr/share/comm-welcome/comm_welcome/insights.py:95
 #, python-brace-format
 msgid "{original} kept in {compressed} of RAM"
-msgstr ""
+msgstr "{original} geymt í {compressed} af vinnsluminni"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:100
+#: usr/share/comm-welcome/comm_welcome/insights.py:109
 #, python-brace-format
 msgid "NVIDIA driver {version} loaded"
-msgstr ""
+msgstr "NVIDIA-rekill {version} hlaðinn"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:134
+#: usr/share/comm-welcome/comm_welcome/insights.py:143
 #, python-brace-format
 msgid "{count} BigCommunity extensions installed"
-msgstr ""
+msgstr "{count} BigCommunity-viðbætur uppsettar"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:135
+#: usr/share/comm-welcome/comm_welcome/insights.py:144
 #, python-brace-format
 msgid "{active} of {count} BigCommunity extensions active"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:145
-msgid "linux-big, with BORE active"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:146
-msgid "linux-big in use"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:147
-msgid "kernel in use"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
-msgid "now"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
-msgid "you are running a snapshot"
-msgstr ""
+msgstr "{active} af {count} BigCommunity-viðbótum virkar"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:154
+msgid "linux-big, with BORE active"
+msgstr "linux-big, með BORE virkt"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:155
+msgid "linux-big in use"
+msgstr "linux-big í notkun"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:156
+msgid "kernel in use"
+msgstr "kjarni í notkun"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
+msgid "now"
+msgstr "núna"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
+msgid "you are running a snapshot"
+msgstr "þú ert að keyra skyndimynd"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:163
 msgid "snapshots ready in the boot menu"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:167
-msgid "compression on the system disk"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:168
-msgid "file system of the system disk"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:174
-msgid "how much zram is compressing now"
-msgstr ""
+msgstr "skyndimyndir tilbúnar í ræsivalmyndinni"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:176
+msgid "compression on the system disk"
+msgstr "þjöppun á kerfisdiskinum"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:177
+msgid "file system of the system disk"
+msgstr "skráakerfi kerfisdisksins"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:183
+msgid "how much zram is compressing now"
+msgstr "svona mikið þjappar zram núna"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:185
 msgid "of compressed memory available"
-msgstr ""
+msgstr "af þjöppuðu minni tiltækt"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:182
+#: usr/share/comm-welcome/comm_welcome/insights.py:191
 msgid "network congestion control"
-msgstr ""
+msgstr "umferðarstýring netsins"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:184
+#: usr/share/comm-welcome/comm_welcome/insights.py:193
 msgid "disk scheduler"
-msgstr ""
+msgstr "diskraðari"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:189
+#: usr/share/comm-welcome/comm_welcome/insights.py:198
 msgid "NVIDIA driver loaded"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:199
-msgid "BigLinux and BigCommunity repositories"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:207
-msgid "BigCommunity extensions installed"
-msgstr ""
+msgstr "NVIDIA-rekill hlaðinn"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:208
-msgid "BigCommunity extensions active"
-msgstr ""
+msgid "BigLinux and BigCommunity repositories"
+msgstr "hugbúnaðarsöfn BigLinux og BigCommunity"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:214
-msgid "Kernel"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:215
-msgid "A kernel built by the community"
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/insights.py:216
+msgid "BigCommunity extensions installed"
+msgstr "BigCommunity-viðbætur uppsettar"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:217
-msgid "linux-big is BigCommunity's own kernel. Its BORE scheduler favors what you are interacting with over long background jobs, and it is compiled with Clang and link-time optimization. It installs next to the standard kernel, which stays in the boot menu as a fallback."
-msgstr ""
+msgid "BigCommunity extensions active"
+msgstr "BigCommunity-viðbætur virkar"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:229
+#: usr/share/comm-welcome/comm_welcome/insights.py:223
+msgid "Kernel"
+msgstr "Kjarni"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:224
+msgid "The BigLinux kernel"
+msgstr "BigLinux-kjarninn"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:226
+msgid "linux-big is the BigLinux kernel: the kernel.org sources with Manjaro's configuration, plus what only the build can add. It finds a free CPU faster, keeps the desktop in memory when RAM runs short, is compiled with Clang and link-time optimization and carries BigLinux's fixes for Intel graphics. It installs next to your current kernel, each with its own boot menu entry."
+msgstr "linux-big er kjarni BigLinux: frumkóðinn frá kernel.org með stillingum Manjaro, auk þess sem aðeins smíðin sjálf getur bætt við. Hann finnur lausan örgjörvakjarna hraðar, heldur skjáborðinu í minni þegar vinnsluminnið verður af skornum skammti, er vistþýddur með Clang og bestun við tengingu (LTO) og inniheldur lagfæringar BigLinux fyrir Intel-grafík. Hann er settur upp við hlið núverandi kjarna, hvor með sína eigin færslu í ræsivalmyndinni."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:240
 msgid "Snapshots"
-msgstr ""
+msgstr "Skyndimyndir"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:230
+#: usr/share/comm-welcome/comm_welcome/insights.py:241
 msgid "Go back in time from the boot menu"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:232
-msgid "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
-msgstr ""
+msgstr "Farðu aftur í tímann úr ræsivalmyndinni"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:243
+msgid "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
+msgstr "Timeshift vistar daglegar skyndimyndir af kerfinu og hver þeirra birtist í ræsivalmyndinni. Ef uppfærsla fer úrskeiðis geturðu ræst tölvuna eins og hún var áður; hjálparforrit býðst þá til að endurheimta það ástand til frambúðar."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:254
 msgid "Compression"
-msgstr ""
+msgstr "Þjöppun"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:244
+#: usr/share/comm-welcome/comm_welcome/insights.py:255
 msgid "Files compressed as they are written"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:246
-msgid "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:256
-msgid "Memory"
-msgstr ""
+msgstr "Skrár þjappaðar um leið og þær eru skrifaðar"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:257
-msgid "More room in the same memory"
-msgstr ""
+msgid "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
+msgstr "Kerfissneiðin notar Btrfs með zstd-þjöppun. Skrár taka minna pláss og SSD-diskurinn fær færri skrifaðgerðir, án þess að þú þurfir að stilla nokkuð."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:259
-msgid "There is no swap partition. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. A swapfile on Btrfs covers overflow and hibernation."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/insights.py:267
+msgid "Memory"
+msgstr "Minni"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:268
+msgid "More room in the same memory"
+msgstr "Meira pláss í sama minninu"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:270
+msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk, 512 MB at a time, and removed once they are no longer needed. Hibernation makes its own file when it starts."
+msgstr "Engin swap-sneið er nauðsynleg. Þegar minnið verður af skornum skammti eru síður fyrst þjappaðar í vinnsluminninu með zram, sem er margfalt hraðara en að skrifa þær á disk. Þegar zram dugar ekki er swap-skrám bætt við á diskinum, 512 MB í senn, og þær fjarlægðar þegar þeirra er ekki lengur þörf. Dvali býr til sína eigin skrá þegar hann hefst."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:283
 msgid "Tuning"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:271
-msgid "Tuned for each disk and connection"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:273
-msgid "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
-msgstr ""
+msgstr "Fínstilling"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:284
+msgid "Tuned for each disk and connection"
+msgstr "Stillt fyrir hvern disk og hverja tengingu"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:286
+msgid "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
+msgstr "Litlir BigLinux-pakkar stilla kerfið sjálfkrafa: hver diskur fær viðeigandi I/O-raðara og netið notar BBR-umferðarstýringu. Þetta eru venjulegir pakkar sem þú getur skoðað eða fjarlægt."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:297
 msgid "Drivers"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:285
-msgid "Graphics drivers that follow the kernel"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:287
-msgid "Big Driver Manager installs the graphics drivers your hardware needs. For BigCommunity kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
-msgstr ""
+msgstr "Reklar"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:298
+msgid "Graphics drivers that follow the kernel"
+msgstr "Skjákortsreklar sem fylgja kjarnanum"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:300
+msgid "Big Driver Manager installs the graphics drivers your hardware needs. For linux-big kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
+msgstr "Big Driver Manager setur upp skjákortsreklana sem vélbúnaðurinn þinn þarf. Fyrir linux-big-kjarna koma NVIDIA-einingar tilbúnar og bundnar við sinn kjarna, svo uppfærsla bíður eftir sínum rekli í stað þess að skilja þig eftir án skjámyndar."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:311
 msgid "Software"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:299
-msgid "More software, no extra setup"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:301
-msgid "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
-msgstr ""
+msgstr "Hugbúnaður"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:312
+msgid "More software, no extra setup"
+msgstr "Meiri hugbúnaður, engin aukauppsetning"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:314
+msgid "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
+msgstr "Auk hugbúnaðarsafna Arch og Manjaro færðu hugbúnaðarsöfn BigLinux og BigCommunity. Forritið Hugbúnaður getur einnig notað Flathub og AUR, og Big Pkg Installer umbreytir .deb- og .rpm-pökkum."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:325
 msgid "Desktop"
-msgstr ""
+msgstr "Skjáborð"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:313
+#: usr/share/comm-welcome/comm_welcome/insights.py:326
 msgid "GNOME, curated and ready"
-msgstr ""
+msgstr "GNOME, vandlega valið og tilbúið"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:315
+#: usr/share/comm-welcome/comm_welcome/insights.py:328
 msgid "Big Gnome Center switches between complete desktop layouts in one click. The dock, panel, menu, glass effect, screenshots and clipboard history are BigCommunity's own extensions rather than third-party ones."
-msgstr ""
+msgstr "Big Gnome Center skiptir á milli heildstæðra skjáborðsframsetninga með einum smelli. Dokkan, spjaldið, valmyndin, gleráhrifin, skjámyndirnar og klippispjaldsferillinn eru eigin viðbætur BigCommunity en ekki frá þriðja aðila."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 108
 #: usr/share/comm-welcome/comm_welcome/installer.py:105
@@ -1223,7 +1201,7 @@ msgstr "Önnur pakkavinnsla er í gangi. Reyndu aftur þegar henni lýkur."
 
 #: usr/share/comm-welcome/comm_welcome/installer.py:113
 msgid "Browser installation requires Pamac. Open Software to install a browser."
-msgstr ""
+msgstr "Uppsetning vafra krefst Pamac. Opnaðu Hugbúnað til að setja upp vafra."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 171
 #: usr/share/comm-welcome/comm_welcome/installer.py:135
@@ -1233,7 +1211,7 @@ msgstr "Þessi uppsetning þarfnast frekari yfirferðar. Opnaðu Hugbúnað til 
 #: usr/share/comm-welcome/comm_welcome/installer.py:140
 #, python-brace-format
 msgid "Continue in the Pamac window to install {browser}."
-msgstr ""
+msgstr "Haltu áfram í Pamac-glugganum til að setja upp {browser}."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 143
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 207
@@ -1250,51 +1228,53 @@ msgstr "{browser} uppsettur."
 
 #: usr/share/comm-welcome/comm_welcome/installer.py:168
 msgid "The installation was canceled or did not finish."
-msgstr ""
+msgstr "Hætt var við uppsetninguna eða henni lauk ekki."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:17
 msgid "Built into GNOME. Press Print Screen."
-msgstr ""
+msgstr "Innbyggt í GNOME. Ýttu á Print Screen."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:18
 msgid "GNOME extension, currently disabled."
-msgstr ""
+msgstr "GNOME-viðbót, óvirk eins og er."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:19
 msgid "Not installed. See the project."
-msgstr ""
+msgstr "Ekki uppsett. Sjá verkefnið."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:51
 #: usr/share/comm-welcome/comm_welcome/pages.py:54
 #, python-brace-format
 msgid "Meet {app}"
-msgstr ""
+msgstr "Kynntu þér {app}"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:106
 msgid "GNOME. Made by a community."
-msgstr ""
+msgstr "GNOME. Gert af samfélagi."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:108
 msgid ""
 "Make yourself\n"
 "at home."
 msgstr ""
+"Láttu eins og\n"
+"þú sért heima hjá þér."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:111
 msgid "A GNOME desktop with the community's apps close at hand."
-msgstr ""
+msgstr "GNOME-skjáborð með forritum samfélagsins innan seilingar."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:118
 msgid "Personalize your desktop"
-msgstr ""
+msgstr "Sérsníddu skjáborðið"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:135
 msgid "Made by the community, ready to use."
-msgstr ""
+msgstr "Gert af samfélaginu, tilbúið til notkunar."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:138
 msgid "Explore all apps"
-msgstr ""
+msgstr "Skoða öll forrit"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 119
 #: usr/share/comm-welcome/comm_welcome/pages.py:152
@@ -1313,7 +1293,7 @@ msgstr "Ekki tókst að vista kjörstillinguna þína."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:184
 msgid "Tools from BigLinux and BigCommunity. Open any of them to see what it does."
-msgstr ""
+msgstr "Tól frá BigLinux og BigCommunity. Opnaðu eitthvert þeirra til að sjá hvað það gerir."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 176
 #: usr/share/comm-welcome/comm_welcome/pages.py:203
@@ -1368,7 +1348,7 @@ msgstr "Aðalvalmynd"
 
 #: usr/share/comm-welcome/comm_welcome/window.py:65
 msgid "Inside"
-msgstr ""
+msgstr "Innviðir"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 59
 #: usr/share/comm-welcome/comm_welcome/window.py:66
@@ -1382,11 +1362,11 @@ msgstr "Vafrar"
 
 #: usr/share/comm-welcome/comm_welcome/window.py:85
 msgid "What runs beneath your desktop."
-msgstr ""
+msgstr "Það sem keyrir undir skjáborðinu þínu."
 
 #: usr/share/comm-welcome/comm_welcome/window.py:98
 msgid "Make yourself at home."
-msgstr ""
+msgstr "Láttu eins og þú sért heima hjá þér."
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 86
 #: usr/share/comm-welcome/comm_welcome/window.py:110

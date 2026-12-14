@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: comm-welcome 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/big-comm/comm-welcome/issues\n"
-"POT-Creation-Date: 2026-10-28 20:37-0300\n"
+"POT-Creation-Date: 2026-12-14 15:42-0300\n"
 "PO-Revision-Date: 2026-09-16 23:49-0300\n"
 "Last-Translator: BigCommunity contributors\n"
 "Language-Team: ro <https://github.com/big-comm/comm-welcome>\n"
@@ -18,31 +18,31 @@ msgstr ""
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:10
 msgid "Owl in low light"
-msgstr ""
+msgstr "Bufniță în semiîntuneric"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:11
 msgid "Feather"
-msgstr ""
+msgstr "Pană"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:12
 msgid "Aurora"
-msgstr ""
+msgstr "Auroră"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:49
 msgid "What you can do"
-msgstr ""
+msgstr "Ce puteți face"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:101
 msgid "Big Shot is part of GNOME's screenshot tool. Press Print Screen to use it."
-msgstr ""
+msgstr "Big Shot face parte din instrumentul de capturi de ecran al GNOME. Apăsați Print Screen pentru a-l folosi."
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:104
 msgid "Big Shot is installed as a GNOME extension, but it is disabled. Enable it in Extensions, then press Print Screen."
-msgstr ""
+msgstr "Big Shot este instalat ca extensie GNOME, dar este dezactivat. Activați-l în Extensii, apoi apăsați Print Screen."
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:112
 msgid "This app is not installed. Its project page explains how to get it."
-msgstr ""
+msgstr "Această aplicație nu este instalată. Pagina proiectului explică cum o puteți obține."
 
 # File: usr/share/comm-welcome/comm_welcome/widgets.py, line: 137
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:137
@@ -54,12 +54,12 @@ msgstr "Deschideți {app}"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:140
 msgid "Open Extensions"
-msgstr ""
+msgstr "Deschideți Extensii"
 
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:142
 #: usr/share/comm-welcome/comm_welcome/app_preview.py:148
 msgid "View project"
-msgstr ""
+msgstr "Vedeți proiectul"
 
 # File: usr/share/comm-welcome/comm_welcome/browser_page.py, line: 17
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:37
@@ -93,7 +93,7 @@ msgstr "Deschideți aplicația Software"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:116
 msgid "Your default browser"
-msgstr ""
+msgstr "Browserul dvs. implicit"
 
 # #-#-#-#-#  comm-welcome.pot (comm-welcome)  #-#-#-#-#
 #
@@ -121,44 +121,44 @@ msgstr "Instalat"
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:162
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:257
 msgid "Install"
-msgstr ""
+msgstr "Instalați"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:164
 #, python-brace-format
 msgid "Install {app}"
-msgstr ""
+msgstr "Instalați {app}"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:168
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:258
 msgid "Install from the AUR"
-msgstr ""
+msgstr "Instalați din AUR"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:171
 #, python-brace-format
 msgid "Install {app} from the AUR"
-msgstr ""
+msgstr "Instalați {app} din AUR"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:174
 msgid "Find in Software"
-msgstr ""
+msgstr "Căutați în Software"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:182
 #, python-brace-format
 msgid "Install {app} from the AUR?"
-msgstr ""
+msgstr "Instalați {app} din AUR?"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:184
 #, python-brace-format
 msgid "{app} is not in the official repositories. Pamac will download the build recipe from the AUR, maintained by the Arch community rather than by BigCommunity, and build the package on this computer. Pamac shows the recipe and asks for your password before installing."
-msgstr ""
+msgstr "{app} nu se află în depozitele oficiale. Pamac va descărca rețeta de compilare din AUR, întreținut de comunitatea Arch, nu de BigCommunity, și va compila pachetul pe acest computer. Pamac afișează rețeta și vă cere parola înainte de instalare."
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:191
 msgid "Cancel"
-msgstr ""
+msgstr "Anulați"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:192
 msgid "Continue in Pamac"
-msgstr ""
+msgstr "Continuați în Pamac"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 137
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:212
@@ -179,15 +179,15 @@ msgstr "{browser} este acum browserul implicit."
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:249
 msgid "Available in the official repositories"
-msgstr ""
+msgstr "Disponibil în depozitele oficiale"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:251
 msgid "Available in the AUR, built by Pamac on this computer"
-msgstr ""
+msgstr "Disponibil în AUR, compilat de Pamac pe acest computer"
 
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:253
 msgid "Not in the official repositories; Software can search the AUR"
-msgstr ""
+msgstr "Nu se află în depozitele oficiale; Software poate căuta în AUR"
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 114
 #: usr/share/comm-welcome/comm_welcome/browser_page.py:255
@@ -203,239 +203,239 @@ msgstr "Încercați din nou"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Everyday"
-msgstr ""
+msgstr "Zi de zi"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Audio and video"
-msgstr ""
+msgstr "Audio și video"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "System and family"
-msgstr ""
+msgstr "Sistem și familie"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:21
 msgid "Development"
-msgstr ""
+msgstr "Dezvoltare"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:38
 msgid "Generate passwords and organize them in an encrypted vault."
-msgstr ""
+msgstr "Generați parole și organizați-le într-un seif criptat."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:41
 msgid "Create passwords and passphrases without leaving the desktop."
-msgstr ""
+msgstr "Creați parole și fraze de acces fără să părăsiți desktopul."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:42
 msgid "Keep accounts organized with categories, favorites, and search."
-msgstr ""
+msgstr "Păstrați conturile organizate cu categorii, favorite și căutare."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:43
 msgid "Bring existing passwords with the import tools."
-msgstr ""
+msgstr "Aduceți parolele existente cu ajutorul instrumentelor de import."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:47
 msgid "Your passwords, encrypted."
-msgstr ""
+msgstr "Parolele dvs., criptate."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:52
 msgid "View, convert, and resize images, individually or in batches."
-msgstr ""
+msgstr "Vizualizați, convertiți și redimensionați imagini, individual sau în lot."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:55
 msgid "Browse a folder of photos with zoom and a slideshow."
-msgstr ""
+msgstr "Răsfoiți un dosar de fotografii cu zoom și prezentare de diapozitive."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:56
 msgid "Convert formats and resize several images in one operation."
-msgstr ""
+msgstr "Convertiți formate și redimensionați mai multe imagini într-o singură operație."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:57
 msgid "Access image tools from your file manager."
-msgstr ""
+msgstr "Accesați instrumentele pentru imagini din managerul de fișiere."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:61
 msgid "View and convert images."
-msgstr ""
+msgstr "Vizualizați și convertiți imagini."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:66
 msgid "Find wallpapers and give your desktop a personal touch."
-msgstr ""
+msgstr "Găsiți imagini de fundal și dați desktopului o notă personală."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:70
 msgid "Preview system wallpapers and images from folders you choose."
-msgstr ""
+msgstr "Previzualizați imaginile de fundal ale sistemului și imaginile din dosarele alese de dvs."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:71
 msgid "Organize favorites and collections without duplicating your images."
-msgstr ""
+msgstr "Organizați favorite și colecții fără să vă duplicați imaginile."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:72
 msgid "Choose wallpapers for light and dark styles, or rotate them automatically."
-msgstr ""
+msgstr "Alegeți imagini de fundal pentru stilurile luminos și întunecat sau schimbați-le automat."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:75
 msgid "Wallpapers to your taste."
-msgstr ""
+msgstr "Imagini de fundal pe gustul dvs."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:80
 msgid "Use your favorite websites as apps."
-msgstr ""
+msgstr "Folosiți site-urile preferate ca aplicații."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:83
 msgid "Give a website its own window and application launcher."
-msgstr ""
+msgstr "Oferiți unui site web propria fereastră și propria pictogramă de lansare."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:84
 msgid "Choose which installed browser opens each web app."
-msgstr ""
+msgstr "Alegeți ce browser instalat deschide fiecare aplicație web."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:85
 msgid "Organize your web apps with categories and search."
-msgstr ""
+msgstr "Organizați aplicațiile web cu categorii și căutare."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:89
 msgid "Favorite websites as apps."
-msgstr ""
+msgstr "Site-uri preferate ca aplicații."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:94
 msgid "Make scanned documents searchable and copyable."
-msgstr ""
+msgstr "Faceți ca textul documentelor scanate să poată fi căutat și copiat."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:97
 msgid "Add searchable, copyable text to scanned PDFs and keep the original pages."
-msgstr ""
+msgstr "Adăugați în PDF-urile scanate text care poate fi căutat și copiat, păstrând paginile originale."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:98
 msgid "Export the recognized text as plain text, Markdown, or ODT."
-msgstr ""
+msgstr "Exportați textul recunoscut ca text simplu, Markdown sau ODT."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:99
 msgid "Reorder, rotate, merge, split, and compress pages in the PDF editor."
-msgstr ""
+msgstr "Reordonați, rotiți, îmbinați, divizați și comprimați pagini în editorul PDF."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:103
 msgid "Searchable text in scanned PDFs."
-msgstr ""
+msgstr "Text căutabil în PDF-urile scanate."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:108
 msgid "Extract editable text from images and screenshots."
-msgstr ""
+msgstr "Extrageți text editabil din imagini și capturi de ecran."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:111
 msgid "Open an image, drop it on the window, or paste it from the clipboard."
-msgstr ""
+msgstr "Deschideți o imagine, plasați-o în fereastră sau lipiți-o din clipboard."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:112
 msgid "Capture a region of the screen and read the text in it."
-msgstr ""
+msgstr "Capturați o zonă a ecranului și citiți textul din ea."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:113
 msgid "Edit the recognized text and copy it to the clipboard."
-msgstr ""
+msgstr "Editați textul recunoscut și copiați-l în clipboard."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:117
 msgid "Copy the text from any image."
-msgstr ""
+msgstr "Copiați textul din orice imagine."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:122
 msgid "Use a terminal that saves and organizes your local and SSH sessions."
-msgstr ""
+msgstr "Folosiți un terminal care salvează și organizează sesiunile locale și SSH."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:125
 msgid "Save local and SSH sessions and organize them in folders."
-msgstr ""
+msgstr "Salvați sesiunile locale și SSH și organizați-le în dosare."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:126
 msgid "Split the window into panes and group tabs by color."
-msgstr ""
+msgstr "Împărțiți fereastra în panouri și grupați filele după culoare."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:127
 msgid "See command output colored automatically, without changing your shell."
-msgstr ""
+msgstr "Vedeți ieșirea comenzilor colorată automat, fără să schimbați shellul."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:131
 msgid "Your terminal sessions, organized."
-msgstr ""
+msgstr "Sesiunile de terminal, organizate."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:137
 msgid "Play a falling-block puzzle themed on Linux distributions."
-msgstr ""
+msgstr "Jucați un puzzle cu blocuri care cad, cu tematică de distribuții Linux."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:140
 msgid "Stack pieces themed after seven Linux distributions."
-msgstr ""
+msgstr "Stivuiți piese inspirate de șapte distribuții Linux."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:141
 msgid "Clear lines to charge the BigLinux power, then release it with Space."
-msgstr ""
+msgstr "Completați linii pentru a încărca puterea BigLinux, apoi eliberați-o cu Spațiu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:142
 msgid "Hold a piece for later and chase your top five scores."
-msgstr ""
+msgstr "Păstrați o piesă pentru mai târziu și încercați să vă depășiți cele mai bune cinci scoruri."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:146
 msgid "A block puzzle with Linux pieces."
-msgstr ""
+msgstr "Un puzzle de blocuri cu piese Linux."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:151
 msgid "Play your music, internet radio, and podcasts."
-msgstr ""
+msgstr "Ascultați muzica, radioul pe internet și podcasturile."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:154
 msgid "Play MP3, FLAC, Ogg, Opus, AAC, and WAV from a library with playlists."
-msgstr ""
+msgstr "Redați MP3, FLAC, Ogg, Opus, AAC și WAV dintr-o bibliotecă cu liste de redare."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:155
 msgid "Listen to internet radio and podcasts, with song lyrics on screen."
-msgstr ""
+msgstr "Ascultați radio pe internet și podcasturi, cu versurile melodiilor pe ecran."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:156
 msgid "Control playback with the media keys and from the desktop."
-msgstr ""
+msgstr "Controlați redarea cu tastele multimedia și din desktop."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:160
 msgid "Your music, radio, and podcasts."
-msgstr ""
+msgstr "Muzica, radioul și podcasturile dvs."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:165
 msgid "Watch videos with hardware-accelerated playback."
-msgstr ""
+msgstr "Vizionați videoclipuri cu redare accelerată hardware."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:168
 msgid "Play MP4, MKV, WebM, MOV, and AVI files."
-msgstr ""
+msgstr "Redați fișiere MP4, MKV, WebM, MOV și AVI."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:169
 msgid "Decode video on the graphics card with VA-API, VDPAU, or NVDEC."
-msgstr ""
+msgstr "Decodați videoclipurile pe placa grafică cu VA-API, VDPAU sau NVDEC."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:170
 msgid "Choose subtitle tracks and control playback with the media keys."
-msgstr ""
+msgstr "Alegeți pistele de subtitrare și controlați redarea cu tastele multimedia."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:174
 msgid "Smooth video, decoded by your graphics card."
-msgstr ""
+msgstr "Video fluid, decodat de placa grafică."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:179
 msgid "Watch the IPTV playlists you already have, from M3U or Xtream Codes."
-msgstr ""
+msgstr "Vizionați listele IPTV pe care le aveți deja, din M3U sau Xtream Codes."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:182
 msgid "Browse live channels by category, with favorites and what is on now."
-msgstr ""
+msgstr "Răsfoiți canalele live pe categorii, cu favorite și ce rulează acum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:183
 msgid "Follow the program guide and resume movies and series where you left off."
-msgstr ""
+msgstr "Urmăriți ghidul de programe și reluați filmele și serialele de unde ați rămas."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:184
 msgid "Record and watch in picture-in-picture, with hardware decoding."
-msgstr ""
+msgstr "Înregistrați și vizionați în modul imagine în imagine, cu decodare hardware."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:188
 msgid "Your own IPTV lists, organized."
-msgstr ""
+msgstr "Propriile liste IPTV, organizate."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:193
 msgid "Share your screen with a TV, projector or Chromecast."
@@ -443,379 +443,355 @@ msgstr "Partajează-ți ecranul cu un televizor, proiector sau Chromecast."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:200
 msgid "Annotate and record from GNOME's own screenshot tool."
-msgstr ""
+msgstr "Adnotați și înregistrați direct din instrumentul de capturi de ecran al GNOME."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:203
 msgid "Capture an area, a window, or the entire screen."
-msgstr ""
+msgstr "Capturați o zonă, o fereastră sau întregul ecran."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:204
 msgid "Add arrows, text, and highlights to explain what is on screen."
-msgstr ""
+msgstr "Adăugați săgeți, text și evidențieri pentru a explica ce apare pe ecran."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:205
 msgid "Record the screen with microphone or desktop audio."
-msgstr ""
+msgstr "Înregistrați ecranul cu sunetul microfonului sau al desktopului."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:209
 msgid "Capture, annotate, and record."
-msgstr ""
+msgstr "Capturați, adnotați și înregistrați."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:214
 msgid "Record and edit voice notes on your computer."
-msgstr ""
+msgstr "Înregistrați și editați note vocale pe computer."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:217
 msgid "Record from the microphone and pause or resume at any time."
-msgstr ""
+msgstr "Înregistrați de la microfon și puneți pe pauză sau reluați oricând."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:218
 msgid "Trim, merge, or change the speed and pitch of a recording."
-msgstr ""
+msgstr "Tăiați, îmbinați sau schimbați viteza și tonalitatea unei înregistrări."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:219
 msgid "Export recordings as WAV, MP3, Opus, or FLAC."
-msgstr ""
+msgstr "Exportați înregistrările ca WAV, MP3, Opus sau FLAC."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:223
 msgid "Voice notes, recorded locally."
-msgstr ""
+msgstr "Note vocale, înregistrate local."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:228
-msgid "Use a phone, USB camera, or DSLR as a webcam."
-msgstr ""
+msgid "Fuller sound on any speaker, and a microphone without noise."
+msgstr "Sunet mai plin pe orice difuzor și un microfon fără zgomot."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:231
-msgid "Connect a phone through the browser, Wi-Fi, USB, or AirPlay."
-msgstr ""
+msgid "Fuller bass and clearer treble, tuned to your speakers or headphones."
+msgstr "Bași mai plini și înalte mai clare, adaptate difuzoarelor sau căștilor dvs."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:232
-msgid "Send the image to video calls through a virtual camera."
-msgstr ""
+msgid "Remove background noise and echo from your microphone."
+msgstr "Eliminați zgomotul de fond și ecoul din microfon."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:233
-msgid "Apply real-time effects, take photos, and record videos."
-msgstr ""
+msgid "Set each program's volume and output in one window."
+msgstr "Setați volumul și ieșirea fiecărui program într-o singură fereastră."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:237
-msgid "Any camera as your webcam."
-msgstr ""
+msgid "Better sound, clearer voice."
+msgstr "Sunet mai bun, voce mai clară."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:241
-msgid "Noise filter"
-msgstr ""
+msgid "Audio converter"
+msgstr "Convertor audio"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:242
-msgid "Reduce noise from your microphone and audio."
-msgstr ""
+msgid "Convert audio, cut segments, and remove pauses from speech."
+msgstr "Convertiți audio, tăiați segmente și eliminați pauzele din vorbire."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:245
-msgid "Reduce background noise from your microphone during calls and recordings."
-msgstr ""
+msgid "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
+msgstr "Convertiți în MP3, FLAC, Opus și altele sau extrageți sunetul dintr-un videoclip."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:246
-msgid "Filter playback audio as well as microphone input."
-msgstr ""
+msgid "Mark the parts to keep or remove directly on the waveform."
+msgstr "Marcați direct pe forma de undă părțile de păstrat sau de eliminat."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:247
-msgid "Adjust the filters in a dedicated desktop app."
-msgstr ""
+msgid "Remove pauses from speech and reduce background noise."
+msgstr "Eliminați pauzele din vorbire și reduceți zgomotul de fond."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:251
-msgid "Less noise in your calls."
-msgstr ""
+msgid "Convert and trim your audio."
+msgstr "Convertiți și tăiați fișierele audio."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:255
-msgid "Audio converter"
-msgstr ""
+msgid "Video converter"
+msgstr "Convertor video"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:256
-msgid "Convert audio, cut segments, and remove pauses from speech."
-msgstr ""
+msgid "Convert, trim, and optimize your videos."
+msgstr "Convertiți, tăiați și optimizați videoclipurile."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:259
-msgid "Convert to MP3, FLAC, Opus, and more, or extract the audio from a video."
-msgstr ""
+msgid "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
+msgstr "Convertiți o coadă întreagă de videoclipuri în MP4, MKV, MOV sau WebM."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:260
-msgid "Mark the parts to keep or remove directly on the waveform."
-msgstr ""
+msgid "Trim, crop, and rotate a video, with a preview before exporting."
+msgstr "Tăiați, decupați și rotiți un videoclip, cu previzualizare înainte de export."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:261
-msgid "Remove pauses from speech and reduce background noise."
-msgstr ""
+msgid "Fit a video under a target size or split it into parts."
+msgstr "Reduceți un videoclip sub o dimensiune țintă sau împărțiți-l în părți."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:265
-msgid "Convert and trim your audio."
-msgstr ""
+msgid "Convert and trim your videos."
+msgstr "Convertiți și tăiați videoclipurile."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:269
-msgid "Video converter"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:270
-msgid "Convert, trim, and optimize your videos."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:273
-msgid "Convert a whole queue of videos to MP4, MKV, MOV, or WebM."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:274
-msgid "Trim, crop, and rotate a video, with a preview before exporting."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:271
+msgid "Choose your desktop layout, theme, panels, and effects."
+msgstr "Alegeți aspectul, tema, panourile și efectele desktopului."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:275
-msgid "Fit a video under a target size or split it into parts."
-msgstr ""
+msgid "Switch the desktop layout and undo the change if needed."
+msgstr "Schimbați aspectul desktopului și anulați modificarea dacă este nevoie."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:279
-msgid "Convert and trim your videos."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:276
+msgid "Choose fonts, accent colors, and icon themes."
+msgstr "Alegeți fonturi, culori de accent și teme de pictograme."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:277
+msgid "Find and install GNOME extensions without opening a browser."
+msgstr "Găsiți și instalați extensii GNOME fără să deschideți un browser."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:281
+msgid "Your GNOME, your layout."
+msgstr "GNOME-ul dvs., așa cum vi-l doriți."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:285
-msgid "Choose your desktop layout, theme, panels, and effects."
-msgstr ""
+msgid "General settings"
+msgstr "Setări generale"
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:286
+msgid "Adjust power, performance, devices, and services in one place."
+msgstr "Ajustați alimentarea, performanța, dispozitivele și serviciile într-un singur loc."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:289
-msgid "Switch the desktop layout and undo the change if needed."
-msgstr ""
+msgid "Turn common system tweaks on or off with a single switch."
+msgstr "Activați sau dezactivați ajustările obișnuite ale sistemului cu un singur comutator."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:290
-msgid "Choose fonts, accent colors, and icon themes."
-msgstr ""
+msgid "Read what each option does before you change it."
+msgstr "Citiți ce face fiecare opțiune înainte de a o modifica."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:291
-msgid "Find and install GNOME extensions without opening a browser."
-msgstr ""
+msgid "Search settings with everyday words and jump straight to them."
+msgstr "Căutați setări cu cuvinte obișnuite și ajungeți direct la ele."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:295
-msgid "Your GNOME, your layout."
-msgstr ""
+msgid "System tweaks, one switch each."
+msgstr "Ajustări de sistem, câte un comutator pentru fiecare."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:299
-msgid "General settings"
-msgstr ""
+msgid "Hardware management"
+msgstr "Gestionarea hardware-ului"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:300
-msgid "Adjust power, performance, devices, and services in one place."
-msgstr ""
+msgid "Install drivers, kernels, and Mesa versions for your hardware."
+msgstr "Instalați drivere, kerneluri și versiuni Mesa pentru hardware-ul dvs."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:303
-msgid "Turn common system tweaks on or off with a single switch."
-msgstr ""
+msgid "Detect your hardware and install the drivers it needs."
+msgstr "Detectați hardware-ul și instalați driverele de care are nevoie."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:304
-msgid "Read what each option does before you change it."
-msgstr ""
+msgid "Install a kernel together with the modules your system already uses."
+msgstr "Instalați un kernel împreună cu modulele pe care sistemul le folosește deja."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:305
-msgid "Search settings with everyday words and jump straight to them."
-msgstr ""
+msgid "Switch between Mesa graphics versions, such as stable or legacy."
+msgstr "Comutați între versiuni grafice Mesa, cum ar fi cea stabilă sau cea veche."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:309
-msgid "System tweaks, one switch each."
-msgstr ""
+msgid "Drivers and kernels for your hardware."
+msgstr "Drivere și kerneluri pentru hardware-ul dvs."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:313
-msgid "Hardware management"
-msgstr ""
+msgid "Hardware information"
+msgstr "Informații despre hardware"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:314
-msgid "Install drivers, kernels, and Mesa versions for your hardware."
-msgstr ""
+msgid "Get to know your computer's components."
+msgstr "Cunoașteți componentele computerului."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:317
-msgid "Detect your hardware and install the drivers it needs."
-msgstr ""
+msgid "Check the processor, graphics, memory, disks, and sensors in one place."
+msgstr "Verificați procesorul, placa grafică, memoria, discurile și senzorii într-un singur loc."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:318
-msgid "Install a kernel together with the modules your system already uses."
-msgstr ""
+msgid "Save a complete hardware report as an HTML page."
+msgstr "Salvați un raport hardware complet ca pagină HTML."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:319
-msgid "Switch between Mesa graphics versions, such as stable or legacy."
-msgstr ""
+msgid "Share a report online when asking for help on a forum."
+msgstr "Partajați online un raport când cereți ajutor pe un forum."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:323
-msgid "Drivers and kernels for your hardware."
-msgstr ""
+msgid "Your hardware, in detail."
+msgstr "Hardware-ul dvs., în detaliu."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:327
-msgid "Hardware information"
-msgstr ""
+msgid "Network information"
+msgstr "Informații despre rețea"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:328
-msgid "Get to know your computer's components."
-msgstr ""
+msgid "Diagnose your connection and find devices on your network."
+msgstr "Diagnosticați conexiunea și găsiți dispozitivele din rețea."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:331
-msgid "Check the processor, graphics, memory, disks, and sensors in one place."
-msgstr ""
+msgid "Check your connection, gateway, DNS, and internet access."
+msgstr "Verificați conexiunea, gateway-ul, DNS-ul și accesul la internet."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:332
-msgid "Save a complete hardware report as an HTML page."
-msgstr ""
+msgid "Find devices on your network and the services they offer."
+msgstr "Găsiți dispozitivele din rețea și serviciile pe care le oferă."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:333
-msgid "Share a report online when asking for help on a forum."
-msgstr ""
+msgid "Compare nearby Wi-Fi networks by signal strength."
+msgstr "Comparați rețelele Wi-Fi din apropiere după puterea semnalului."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:337
-msgid "Your hardware, in detail."
-msgstr ""
+msgid "Understand your network."
+msgstr "Înțelegeți-vă rețeaua."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:341
-msgid "Network information"
-msgstr ""
+msgid "Parental controls"
+msgstr "Control parental"
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:342
-msgid "Diagnose your connection and find devices on your network."
-msgstr ""
+msgid "Set up supervised accounts for children and teenagers."
+msgstr "Configurați conturi supravegheate pentru copii și adolescenți."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:345
-msgid "Check your connection, gateway, DNS, and internet access."
-msgstr ""
+msgid "Create a supervised account or add supervision to an existing one."
+msgstr "Creați un cont supravegheat sau adăugați supraveghere unui cont existent."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:346
-msgid "Find devices on your network and the services they offer."
-msgstr ""
+msgid "Set allowed hours and a daily usage limit."
+msgstr "Stabiliți orele permise și o limită zilnică de utilizare."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:347
-msgid "Compare nearby Wi-Fi networks by signal strength."
-msgstr ""
+msgid "Choose which apps a child can open and filter websites."
+msgstr "Alegeți ce aplicații poate deschide un copil și filtrați site-urile web."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:351
-msgid "Understand your network."
-msgstr ""
+msgid "Safer accounts for children."
+msgstr "Conturi mai sigure pentru copii."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:355
-msgid "Parental controls"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:356
-msgid "Set up supervised accounts for children and teenagers."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:359
-msgid "Create a supervised account or add supervision to an existing one."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:357
+msgid "Build a portable AppImage from an executable."
+msgstr "Creați un AppImage portabil dintr-un executabil."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:360
-msgid "Set allowed hours and a daily usage limit."
-msgstr ""
+msgid "Pick an executable and let it detect the app type, icon, and files."
+msgstr "Alegeți un executabil și lăsați instrumentul să detecteze tipul aplicației, pictograma și fișierele."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:361
-msgid "Choose which apps a child can open and filter websites."
-msgstr ""
+msgid "Build in a container so the AppImage runs on more systems."
+msgstr "Compilați într-un container, astfel încât AppImage-ul să ruleze pe mai multe sisteme."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:365
-msgid "Safer accounts for children."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:362
+msgid "Offer optional update notifications to the people who use your app."
+msgstr "Oferiți notificări opționale de actualizare persoanelor care vă folosesc aplicația."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:366
+msgid "Package apps as AppImages."
+msgstr "Împachetați aplicații ca AppImage."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:371
-msgid "Build a portable AppImage from an executable."
-msgstr ""
+msgid "Build BigCommunity and BigLinux installation images."
+msgstr "Creați imagini de instalare BigCommunity și BigLinux."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:374
-msgid "Pick an executable and let it detect the app type, icon, and files."
-msgstr ""
+msgid "Choose the distribution, desktop edition, and kernel for the image."
+msgstr "Alegeți distribuția, ediția de desktop și kernelul pentru imagine."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:375
-msgid "Build in a container so the AppImage runs on more systems."
-msgstr ""
+msgid "Build the image in an isolated Docker or Podman container."
+msgstr "Creați imaginea într-un container Docker sau Podman izolat."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:376
-msgid "Offer optional update notifications to the people who use your app."
-msgstr ""
+msgid "Review past builds with their outcome, duration, and log."
+msgstr "Revedeți compilările anterioare, cu rezultatul, durata și jurnalul lor."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:380
-msgid "Package apps as AppImages."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:381
+msgid "Your own installation image."
+msgstr "Propria imagine de instalare."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:385
-msgid "Build BigCommunity and BigLinux installation images."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:388
-msgid "Choose the distribution, desktop edition, and kernel for the image."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/catalog.py:386
+msgid "Manage Git repositories and build Linux packages."
+msgstr "Gestionați depozite Git și compilați pachete Linux."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:389
-msgid "Build the image in an isolated Docker or Podman container."
-msgstr ""
+msgid "Review changed files and publish a commit to your branch."
+msgstr "Revizuiți fișierele modificate și publicați un commit în ramura dvs."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:390
-msgid "Review past builds with their outcome, duration, and log."
-msgstr ""
+msgid "Create, switch, and clean up branches, and open pull requests."
+msgstr "Creați, comutați și curățați ramuri și deschideți pull requesturi."
+
+#: usr/share/comm-welcome/comm_welcome/catalog.py:391
+msgid "Start package builds on GitHub Actions or build one from the AUR."
+msgstr "Porniți compilări de pachete pe GitHub Actions sau compilați unul din AUR."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:395
-msgid "Your own installation image."
-msgstr ""
+msgid "Git and packages, step by step."
+msgstr "Git și pachete, pas cu pas."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:400
-msgid "Manage Git repositories and build Linux packages."
-msgstr ""
+msgid "Translate gettext projects into 29 languages with AI services."
+msgstr "Traduceți proiecte gettext în 29 de limbi cu servicii de IA."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:403
-msgid "Review changed files and publish a commit to your branch."
-msgstr ""
+msgid "Extract a project's translatable strings into a .pot template."
+msgstr "Extrageți șirurile traductibile ale unui proiect într-un șablon .pot."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:404
-msgid "Create, switch, and clean up branches, and open pull requests."
-msgstr ""
+msgid "Translate into 29 languages with DeepL, Gemini, Groq, and others."
+msgstr "Traduceți în 29 de limbi cu DeepL, Gemini, Groq și altele."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:405
-msgid "Start package builds on GitHub Actions or build one from the AUR."
-msgstr ""
+msgid "Compile the translations into .mo files ready to ship."
+msgstr "Compilați traducerile în fișiere .mo gata de distribuit."
 
 #: usr/share/comm-welcome/comm_welcome/catalog.py:409
-msgid "Git and packages, step by step."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:414
-msgid "Translate gettext projects into 29 languages with AI services."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:417
-msgid "Extract a project's translatable strings into a .pot template."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:418
-msgid "Translate into 29 languages with DeepL, Gemini, Groq, and others."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:419
-msgid "Compile the translations into .mo files ready to ship."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/catalog.py:423
 msgid "Translate your project with AI."
-msgstr ""
+msgstr "Traduceți-vă proiectul cu IA."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:455
+#: usr/share/comm-welcome/comm_welcome/catalog.py:441
 msgid "Blocks ads and trackers by default."
-msgstr ""
+msgstr "Blochează implicit reclamele și elementele de urmărire."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:463
+#: usr/share/comm-welcome/comm_welcome/catalog.py:449
 msgid "Mozilla's open-source browser."
-msgstr ""
+msgstr "Browserul open source de la Mozilla."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:471
+#: usr/share/comm-welcome/comm_welcome/catalog.py:457
 msgid "Google's browser, synced with your Google account."
-msgstr ""
+msgstr "Browserul Google, sincronizat cu contul dvs. Google."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:480
+#: usr/share/comm-welcome/comm_welcome/catalog.py:466
 msgid "The open-source project behind Chrome."
-msgstr ""
+msgstr "Proiectul open source din spatele Chrome."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:488
+#: usr/share/comm-welcome/comm_welcome/catalog.py:474
 msgid "Highly customizable, with built-in mail and notes."
-msgstr ""
+msgstr "Foarte personalizabil, cu e-mail și notițe integrate."
 
-#: usr/share/comm-welcome/comm_welcome/catalog.py:496
+#: usr/share/comm-welcome/comm_welcome/catalog.py:482
 msgid "Comes with a built-in VPN and ad blocker."
-msgstr ""
+msgstr "Include VPN și blocare de reclame integrate."
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 17
 #: usr/share/comm-welcome/comm_welcome/donations.py:45
@@ -837,7 +813,7 @@ msgstr "Ajutați la întreținerea serverelor, la dezvoltarea de funcții noi ș
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:78
 msgid "Monthly support"
-msgstr ""
+msgstr "Sprijin lunar"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 71
 #: usr/share/comm-welcome/comm_welcome/donations.py:81
@@ -847,15 +823,15 @@ msgstr "Sprijin lunar. Continuați pe Patreon în browser."
 #: usr/share/comm-welcome/comm_welcome/donations.py:83
 #: usr/share/comm-welcome/comm_welcome/help_page.py:327
 msgid "Support on Patreon"
-msgstr ""
+msgstr "Susțineți pe Patreon"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:92
 msgid "One-time donation"
-msgstr ""
+msgstr "Donație unică"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:99
 msgid "Email key"
-msgstr ""
+msgstr "Cheie e-mail"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 32
 #: usr/share/comm-welcome/comm_welcome/donations.py:101
@@ -874,7 +850,7 @@ msgstr "Inserați această cheie în aplicația bancară și alegeți suma."
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:109
 msgid "TRC20 network"
-msgstr ""
+msgstr "Rețea TRC20"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 46
 #: usr/share/comm-welcome/comm_welcome/donations.py:111
@@ -888,7 +864,7 @@ msgstr "Adresa USDT a fost copiată"
 
 #: usr/share/comm-welcome/comm_welcome/donations.py:119
 msgid "BTC network"
-msgstr ""
+msgstr "Rețea BTC"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 53
 #: usr/share/comm-welcome/comm_welcome/donations.py:121
@@ -914,25 +890,27 @@ msgstr "Continuați în Telegram."
 #: usr/share/comm-welcome/comm_welcome/help_page.py:51
 #: usr/share/comm-welcome/comm_welcome/help_page.py:151
 msgid "Inside BigCommunity"
-msgstr ""
+msgstr "Sub capota BigCommunity"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:52
 msgid ""
 "What runs beneath\n"
 "your desktop."
 msgstr ""
+"Ce rulează sub\n"
+"desktopul dvs."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:57
 msgid "Every number here was read from this computer, just now."
-msgstr ""
+msgstr "Fiecare cifră de aici a fost citită de pe acest computer chiar acum."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:119
 msgid "Technical detail"
-msgstr ""
+msgstr "Detalii tehnice"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:126
 msgid "On this computer"
-msgstr ""
+msgstr "Pe acest computer"
 
 # File: usr/share/comm-welcome/comm_welcome/donations.py, line: 60
 #: usr/share/comm-welcome/comm_welcome/help_page.py:333
@@ -947,11 +925,11 @@ msgstr "Ajutor"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:348
 msgid "Questions, community, and ways to support the project."
-msgstr ""
+msgstr "Întrebări, comunitate și moduri de a susține proiectul."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:354
 msgid "Talk to the community"
-msgstr ""
+msgstr "Discutați cu comunitatea"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 192
 #: usr/share/comm-welcome/comm_welcome/help_page.py:358
@@ -960,7 +938,7 @@ msgstr "Site-ul BigCommunity"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:359
 msgid "News, releases, and the project's history."
-msgstr ""
+msgstr "Noutăți, versiuni și istoria proiectului."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 198
 #: usr/share/comm-welcome/comm_welcome/help_page.py:365
@@ -979,19 +957,19 @@ msgstr "Întrebați pe forum"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:373
 msgid "Support, tips, and news for both editions in one place."
-msgstr ""
+msgstr "Asistență, sfaturi și noutăți pentru ambele ediții într-un singur loc."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:381
 msgid "Links open in your browser and need internet access."
-msgstr ""
+msgstr "Linkurile se deschid în browser și necesită acces la internet."
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:400
 msgid "When asking for help"
-msgstr ""
+msgstr "Când cereți ajutor"
 
 #: usr/share/comm-welcome/comm_welcome/help_page.py:403
 msgid "A hardware or network report answers most first questions."
-msgstr ""
+msgstr "Un raport hardware sau de rețea răspunde la majoritatea primelor întrebări."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 243
 #: usr/share/comm-welcome/comm_welcome/help_page.py:411
@@ -1008,204 +986,204 @@ msgstr "Descoperiți desktopul și aplicațiile"
 msgid "welcome;getting started;community;browser;"
 msgstr "bun venit;noțiuni de bază;comunitate;browser;"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:42
+#: usr/share/comm-welcome/comm_welcome/insights.py:47
 #, python-brace-format
-msgid "Running {kernel}. linux-big is available in the community repository."
-msgstr ""
+msgid "Running {kernel}. linux-big is available in the BigLinux repository."
+msgstr "Kernel în uz: {kernel}. linux-big este disponibil în depozitul BigLinux."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:57
+#: usr/share/comm-welcome/comm_welcome/insights.py:66
 msgid "You are running a snapshot right now."
-msgstr ""
+msgstr "În acest moment rulați un instantaneu."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:62
+#: usr/share/comm-welcome/comm_welcome/insights.py:71
 #, python-brace-format
 msgid "{count} snapshots in the boot menu; latest {date}"
-msgstr ""
+msgstr "{count} instantanee în meniul de pornire; cel mai recent: {date}"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:83
+#: usr/share/comm-welcome/comm_welcome/insights.py:92
 #, python-brace-format
 msgid "{size} of compressed memory, unused right now"
-msgstr ""
+msgstr "{size} de memorie comprimată, neutilizată în acest moment"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:86
+#: usr/share/comm-welcome/comm_welcome/insights.py:95
 #, python-brace-format
 msgid "{original} kept in {compressed} of RAM"
-msgstr ""
+msgstr "{original} încap în {compressed} de RAM"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:100
+#: usr/share/comm-welcome/comm_welcome/insights.py:109
 #, python-brace-format
 msgid "NVIDIA driver {version} loaded"
-msgstr ""
+msgstr "Driver NVIDIA {version} încărcat"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:134
+#: usr/share/comm-welcome/comm_welcome/insights.py:143
 #, python-brace-format
 msgid "{count} BigCommunity extensions installed"
-msgstr ""
+msgstr "{count} extensii BigCommunity instalate"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:135
+#: usr/share/comm-welcome/comm_welcome/insights.py:144
 #, python-brace-format
 msgid "{active} of {count} BigCommunity extensions active"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:145
-msgid "linux-big, with BORE active"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:146
-msgid "linux-big in use"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:147
-msgid "kernel in use"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
-msgid "now"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:152
-msgid "you are running a snapshot"
-msgstr ""
+msgstr "{active} din {count} extensii BigCommunity active"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:154
+msgid "linux-big, with BORE active"
+msgstr "linux-big, cu BORE activ"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:155
+msgid "linux-big in use"
+msgstr "linux-big în uz"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:156
+msgid "kernel in use"
+msgstr "kernel în uz"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
+msgid "now"
+msgstr "acum"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:161
+msgid "you are running a snapshot"
+msgstr "rulați un instantaneu"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:163
 msgid "snapshots ready in the boot menu"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:167
-msgid "compression on the system disk"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:168
-msgid "file system of the system disk"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:174
-msgid "how much zram is compressing now"
-msgstr ""
+msgstr "instantanee pregătite în meniul de pornire"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:176
+msgid "compression on the system disk"
+msgstr "compresie pe discul de sistem"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:177
+msgid "file system of the system disk"
+msgstr "sistemul de fișiere al discului de sistem"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:183
+msgid "how much zram is compressing now"
+msgstr "cât comprimă zram acum"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:185
 msgid "of compressed memory available"
-msgstr ""
+msgstr "de memorie comprimată disponibilă"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:182
+#: usr/share/comm-welcome/comm_welcome/insights.py:191
 msgid "network congestion control"
-msgstr ""
+msgstr "controlul congestiei rețelei"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:184
+#: usr/share/comm-welcome/comm_welcome/insights.py:193
 msgid "disk scheduler"
-msgstr ""
+msgstr "planificator de disc"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:189
+#: usr/share/comm-welcome/comm_welcome/insights.py:198
 msgid "NVIDIA driver loaded"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:199
-msgid "BigLinux and BigCommunity repositories"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:207
-msgid "BigCommunity extensions installed"
-msgstr ""
+msgstr "driver NVIDIA încărcat"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:208
-msgid "BigCommunity extensions active"
-msgstr ""
+msgid "BigLinux and BigCommunity repositories"
+msgstr "depozite BigLinux și BigCommunity"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:214
-msgid "Kernel"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:215
-msgid "A kernel built by the community"
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/insights.py:216
+msgid "BigCommunity extensions installed"
+msgstr "extensii BigCommunity instalate"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:217
-msgid "linux-big is BigCommunity's own kernel. Its BORE scheduler favors what you are interacting with over long background jobs, and it is compiled with Clang and link-time optimization. It installs next to the standard kernel, which stays in the boot menu as a fallback."
-msgstr ""
+msgid "BigCommunity extensions active"
+msgstr "extensii BigCommunity active"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:229
+#: usr/share/comm-welcome/comm_welcome/insights.py:223
+msgid "Kernel"
+msgstr "Kernel"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:224
+msgid "The BigLinux kernel"
+msgstr "Kernelul BigLinux"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:226
+msgid "linux-big is the BigLinux kernel: the kernel.org sources with Manjaro's configuration, plus what only the build can add. It finds a free CPU faster, keeps the desktop in memory when RAM runs short, is compiled with Clang and link-time optimization and carries BigLinux's fixes for Intel graphics. It installs next to your current kernel, each with its own boot menu entry."
+msgstr "linux-big este kernelul BigLinux: sursele de pe kernel.org cu configurația Manjaro, plus ce poate adăuga doar compilarea. Găsește mai repede un procesor liber, păstrează desktopul în memorie când RAM-ul nu mai ajunge, este compilat cu Clang și optimizare la editarea legăturilor și include remedierile BigLinux pentru grafica Intel. Se instalează lângă kernelul actual, fiecare cu propria intrare în meniul de pornire."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:240
 msgid "Snapshots"
-msgstr ""
+msgstr "Instantanee"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:230
+#: usr/share/comm-welcome/comm_welcome/insights.py:241
 msgid "Go back in time from the boot menu"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:232
-msgid "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
-msgstr ""
+msgstr "Întoarceți-vă în timp din meniul de pornire"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:243
+msgid "Timeshift saves daily snapshots of the system, and each one appears in the boot menu. If an update goes wrong, start the computer as it was before; a helper then offers to restore that state for good."
+msgstr "Timeshift salvează zilnic instantanee ale sistemului, iar fiecare apare în meniul de pornire. Dacă o actualizare nu reușește, porniți computerul așa cum era înainte; apoi un asistent vă propune să restaurați definitiv acea stare."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:254
 msgid "Compression"
-msgstr ""
+msgstr "Compresie"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:244
+#: usr/share/comm-welcome/comm_welcome/insights.py:255
 msgid "Files compressed as they are written"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:246
-msgid "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:256
-msgid "Memory"
-msgstr ""
+msgstr "Fișiere comprimate pe măsură ce sunt scrise"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:257
-msgid "More room in the same memory"
-msgstr ""
+msgid "The system partition uses Btrfs with zstd compression. Files take less room and the SSD receives fewer writes, with nothing to configure."
+msgstr "Partiția de sistem folosește Btrfs cu compresie zstd. Fișierele ocupă mai puțin spațiu, iar SSD-ul primește mai puține scrieri, fără nimic de configurat."
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:259
-msgid "There is no swap partition. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. A swapfile on Btrfs covers overflow and hibernation."
-msgstr ""
+#: usr/share/comm-welcome/comm_welcome/insights.py:267
+msgid "Memory"
+msgstr "Memorie"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:268
+msgid "More room in the same memory"
+msgstr "Mai mult spațiu în aceeași memorie"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:270
+msgid "No swap partition is needed. When memory runs short, pages are first compressed inside the RAM with zram, which is far faster than writing them to disk. When zram is not enough, swap files are added on disk, 512 MB at a time, and removed once they are no longer needed. Hibernation makes its own file when it starts."
+msgstr "Nu este nevoie de o partiție swap. Când memoria nu mai ajunge, paginile sunt mai întâi comprimate în RAM cu zram, ceea ce este mult mai rapid decât scrierea lor pe disc. Când zram nu este suficient, se adaugă fișiere swap pe disc, câte 512 MB, care sunt eliminate imediat ce nu mai sunt necesare. Hibernarea își creează propriul fișier când pornește."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:283
 msgid "Tuning"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:271
-msgid "Tuned for each disk and connection"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:273
-msgid "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
-msgstr ""
+msgstr "Optimizare"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:284
+msgid "Tuned for each disk and connection"
+msgstr "Optimizat pentru fiecare disc și conexiune"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:286
+msgid "Small BigLinux packages adjust the system automatically: each disk gets a suitable I/O scheduler and the network uses the BBR congestion algorithm. They are ordinary packages you can inspect or remove."
+msgstr "Pachete mici BigLinux ajustează sistemul automat: fiecare disc primește un planificator I/O potrivit, iar rețeaua folosește algoritmul de congestie BBR. Sunt pachete obișnuite pe care le puteți inspecta sau elimina."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:297
 msgid "Drivers"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:285
-msgid "Graphics drivers that follow the kernel"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:287
-msgid "Big Driver Manager installs the graphics drivers your hardware needs. For BigCommunity kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
-msgstr ""
+msgstr "Drivere"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:298
+msgid "Graphics drivers that follow the kernel"
+msgstr "Drivere grafice care urmează kernelul"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:300
+msgid "Big Driver Manager installs the graphics drivers your hardware needs. For linux-big kernels, NVIDIA modules come prebuilt and pinned to their kernel, so an update waits for its driver instead of leaving you without graphics."
+msgstr "Big Driver Manager instalează driverele grafice de care are nevoie hardware-ul dvs. Pentru kernelurile linux-big, modulele NVIDIA vin precompilate și legate de kernelul lor, astfel încât o actualizare își așteaptă driverul în loc să vă lase fără grafică."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:311
 msgid "Software"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:299
-msgid "More software, no extra setup"
-msgstr ""
-
-#: usr/share/comm-welcome/comm_welcome/insights.py:301
-msgid "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
-msgstr ""
+msgstr "Software"
 
 #: usr/share/comm-welcome/comm_welcome/insights.py:312
+msgid "More software, no extra setup"
+msgstr "Mai mult software, fără configurare suplimentară"
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:314
+msgid "Besides the Arch and Manjaro repositories, you get BigLinux and BigCommunity repositories. The Software app can also use Flathub and the AUR, and Big Pkg Installer converts .deb and .rpm packages."
+msgstr "Pe lângă depozitele Arch și Manjaro, aveți la dispoziție depozitele BigLinux și BigCommunity. Aplicația Software poate folosi și Flathub și AUR, iar Big Pkg Installer convertește pachetele .deb și .rpm."
+
+#: usr/share/comm-welcome/comm_welcome/insights.py:325
 msgid "Desktop"
-msgstr ""
+msgstr "Desktop"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:313
+#: usr/share/comm-welcome/comm_welcome/insights.py:326
 msgid "GNOME, curated and ready"
-msgstr ""
+msgstr "GNOME, îngrijit și gata de folosit"
 
-#: usr/share/comm-welcome/comm_welcome/insights.py:315
+#: usr/share/comm-welcome/comm_welcome/insights.py:328
 msgid "Big Gnome Center switches between complete desktop layouts in one click. The dock, panel, menu, glass effect, screenshots and clipboard history are BigCommunity's own extensions rather than third-party ones."
-msgstr ""
+msgstr "Big Gnome Center comută între aspecte complete de desktop cu un singur clic. Dockul, panoul, meniul, efectul de sticlă, capturile de ecran și istoricul clipboardului sunt extensii proprii BigCommunity, nu ale terților."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 108
 #: usr/share/comm-welcome/comm_welcome/installer.py:105
@@ -1224,7 +1202,7 @@ msgstr "Este în curs o altă operație cu pachete. Încercați din nou după ce
 
 #: usr/share/comm-welcome/comm_welcome/installer.py:113
 msgid "Browser installation requires Pamac. Open Software to install a browser."
-msgstr ""
+msgstr "Instalarea browserelor necesită Pamac. Deschideți Software pentru a instala un browser."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 171
 #: usr/share/comm-welcome/comm_welcome/installer.py:135
@@ -1234,7 +1212,7 @@ msgstr "Această instalare necesită o verificare suplimentară. Deschideți Sof
 #: usr/share/comm-welcome/comm_welcome/installer.py:140
 #, python-brace-format
 msgid "Continue in the Pamac window to install {browser}."
-msgstr ""
+msgstr "Continuați în fereastra Pamac pentru a instala {browser}."
 
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 143
 # File: usr/share/comm-welcome/comm_welcome/installer.py, line: 207
@@ -1251,51 +1229,53 @@ msgstr "{browser} instalat."
 
 #: usr/share/comm-welcome/comm_welcome/installer.py:168
 msgid "The installation was canceled or did not finish."
-msgstr ""
+msgstr "Instalarea a fost anulată sau nu s-a finalizat."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:17
 msgid "Built into GNOME. Press Print Screen."
-msgstr ""
+msgstr "Integrat în GNOME. Apăsați Print Screen."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:18
 msgid "GNOME extension, currently disabled."
-msgstr ""
+msgstr "Extensie GNOME, dezactivată în prezent."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:19
 msgid "Not installed. See the project."
-msgstr ""
+msgstr "Neinstalată. Consultați proiectul."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:51
 #: usr/share/comm-welcome/comm_welcome/pages.py:54
 #, python-brace-format
 msgid "Meet {app}"
-msgstr ""
+msgstr "Descoperiți {app}"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:106
 msgid "GNOME. Made by a community."
-msgstr ""
+msgstr "GNOME. Creat de o comunitate."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:108
 msgid ""
 "Make yourself\n"
 "at home."
 msgstr ""
+"Simțiți-vă\n"
+"ca acasă."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:111
 msgid "A GNOME desktop with the community's apps close at hand."
-msgstr ""
+msgstr "Un desktop GNOME cu aplicațiile comunității la îndemână."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:118
 msgid "Personalize your desktop"
-msgstr ""
+msgstr "Personalizați-vă desktopul"
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:135
 msgid "Made by the community, ready to use."
-msgstr ""
+msgstr "Creat de comunitate, gata de folosit."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:138
 msgid "Explore all apps"
-msgstr ""
+msgstr "Explorați toate aplicațiile"
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 119
 #: usr/share/comm-welcome/comm_welcome/pages.py:152
@@ -1314,7 +1294,7 @@ msgstr "Preferința nu a putut fi salvată."
 
 #: usr/share/comm-welcome/comm_welcome/pages.py:184
 msgid "Tools from BigLinux and BigCommunity. Open any of them to see what it does."
-msgstr ""
+msgstr "Instrumente de la BigLinux și BigCommunity. Deschideți oricare dintre ele pentru a vedea ce face."
 
 # File: usr/share/comm-welcome/comm_welcome/pages.py, line: 176
 #: usr/share/comm-welcome/comm_welcome/pages.py:203
@@ -1369,7 +1349,7 @@ msgstr "Meniul principal"
 
 #: usr/share/comm-welcome/comm_welcome/window.py:65
 msgid "Inside"
-msgstr ""
+msgstr "Sub capotă"
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 59
 #: usr/share/comm-welcome/comm_welcome/window.py:66
@@ -1383,11 +1363,11 @@ msgstr "Browsere"
 
 #: usr/share/comm-welcome/comm_welcome/window.py:85
 msgid "What runs beneath your desktop."
-msgstr ""
+msgstr "Ce rulează sub desktopul dvs."
 
 #: usr/share/comm-welcome/comm_welcome/window.py:98
 msgid "Make yourself at home."
-msgstr ""
+msgstr "Simțiți-vă ca acasă."
 
 # File: usr/share/comm-welcome/comm_welcome/window.py, line: 86
 #: usr/share/comm-welcome/comm_welcome/window.py:110
